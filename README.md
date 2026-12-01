@@ -1,4 +1,6 @@
-# Flight Model Rollout
+<h1 align="center">Flight Model Rollout</h1>
+
+<p align="center"><a href="https://limingrui679-design.github.io/flight-model-rollout/"><strong>Open the results explorer</strong></a> · <a href="comparisons/README.md">Reference comparison</a> · <a href=".github/workflows/verify.yml">Verification</a></p>
 
 A release team must decide whether to activate a new delay model before all of yesterday's flights have arrived. This repository provides a runnable prediction service, an airport-by-airport release policy and a point-in-time replay using 2024 U.S. Bureau of Transportation Statistics records. Each daily review sees only labels that would have reached a simulated airline feed by that review.
 
