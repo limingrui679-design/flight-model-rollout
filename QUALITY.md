@@ -14,3 +14,5 @@
 | Reproduction and use | Complete retraining and replay, two Python versions, HTTP schema checks, staged routing and measured loopback service latency |
 
 The cross-platform refit compares every flight ID, timestamp, label, baseline probability, assignment, release action and exposure count exactly. Fitted probability differences are printed and must stay within 0.00001 (0.001 percentage points). The native-to-JSON port of a given fit has a separate tolerance of 1e-11.
+
+The independent Linux refit exposed solver-stopping differences in correlated route features. For each tested regularization strength a Newton refinement now solves the identical L2-penalised likelihood to a maximum absolute gradient below 2e-8, including liblinear's intercept penalty. Training rows, features, candidate selection and release rules retain their registered definitions. Across the 151,907 predictions made in the two periods, the refinement changed the earlier fits' probabilities by less than 0.00000023 and preserved every one of the 7,776 historical and incident gate decisions.

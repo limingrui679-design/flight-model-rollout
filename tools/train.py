@@ -9,6 +9,9 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 import numpy as np
+from scipy import sparse
+from scipy.linalg import solve
+from scipy.special import expit
 from sklearn.feature_extraction import DictVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import log_loss
@@ -16,6 +19,26 @@ from threadpoolctl import threadpool_limits
 
 from flight_rollout.design import ROOT
 from flight_rollout.model import estimates, features, row_features
+
+
+def refine_solution(clf, design, labels, regularization):
+    """Polish the same liblinear L2 objective, including its penalised intercept."""
+    augmented = sparse.hstack([np.ones((design.shape[0], 1)), design], format="csr")
+    target = np.asarray(labels, dtype=float)
+    coefficients = np.r_[clf.intercept_, clf.coef_[0]]
+    for _ in range(6):
+        probability = expit(augmented @ coefficients)
+        gradient = augmented.T @ (probability - target) + coefficients / regularization
+        if np.linalg.norm(gradient, ord=np.inf) < 2e-8:
+            break
+        curvature = probability * (1 - probability)
+        hessian = (augmented.T @ augmented.multiply(curvature[:, None])).toarray()
+        hessian.flat[:: len(coefficients) + 1] += 1 / regularization
+        coefficients -= solve(hessian, gradient, assume_a="pos")
+    else:
+        raise ValueError("penalized likelihood stationarity check failed")
+    clf.intercept_ = coefficients[:1].copy()
+    clf.coef_ = coefficients[None, 1:].copy()
 
 
 def freeze(out, seasonal=True):
@@ -63,6 +86,7 @@ def freeze(out, seasonal=True):
                 C=c, solver="liblinear", random_state=731, tol=1e-8, max_iter=1000
             )
             clf.fit(X, y)
+            refine_solution(clf, X, y, c)
             pred = clf.predict_proba(V)[:, 1]
         if clf.n_iter_[0] >= 1000:
             raise ValueError("estimation did not converge")
