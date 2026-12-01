@@ -55,16 +55,24 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--cache", type=Path, default=ROOT / ".cache/raw")
     p.add_argument("--record", action="store_true")
+    p.add_argument(
+        "--q4",
+        action="store_true",
+        help="use the separately registered October–December archive",
+    )
     a = p.parse_args()
     a.cache.mkdir(parents=True, exist_ok=True)
-    manifest = ROOT / "data/sources.json"
-    manifest.parent.mkdir(exist_ok=True)
+    manifest = ROOT / ("data/q4/sources.json" if a.q4 else "data/sources.json")
+    manifest.parent.mkdir(exist_ok=True, parents=True)
     if a.record and manifest.exists():
         p.error("source manifest already exists")
     pins = {} if a.record else json.loads(manifest.read_text())
     with concurrent.futures.ThreadPoolExecutor(4) as pool:
         files = dict(
-            pool.map(lambda m: get(m, a.cache, pins.get(str(m))), range(1, 10))
+            pool.map(
+                lambda m: get(m, a.cache, pins.get(str(m))),
+                range(10, 13) if a.q4 else range(1, 10),
+            )
         )
     if pins and pins != files:
         raise ValueError("source manifest differs")

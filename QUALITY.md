@@ -1,0 +1,14 @@
+# Internal release acceptance
+
+| Ten-point criterion | Evidence |
+|---|---|
+| Provenance | All twelve source ZIPs checked against recorded SHA-256 checksums, with a projection ledger in each data directory |
+| Information timing | UTC decisions, recorded arrival reconstruction, freeze cutoffs and three simulated label delays |
+| Cohort integrity | Cancellations, diversions, empty labels, clock inconsistencies and new airports separated |
+| Honest predictive comparison | Public simple rate and two models compared on identical fourth-quarter completed flights |
+| Registered iteration | Revised hypothesis committed before pulling the independent fourth-quarter sources |
+| Engineering portability | Frozen JSON classifier and standalone HTTP service, native-to-portable predictions verified on all May validation rows |
+| Rollout and intervention | Twelve simulations, explicit per-airport exposure, recovery paths, control-trace comparison and false alerts |
+| Independent verification | Vectorized reconstruction of every daily release gate and every served prediction in the primary lag setting |
+| Decision uncertainty | Paired bootstrap over 92 dates, disaggregated airport comparisons, interval and point estimates |
+| Reproduction and use | Complete retraining and replay, two Python versions, HTTP schema checks, staged routing and measured loopback service latency |

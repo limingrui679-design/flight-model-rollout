@@ -1,0 +1,14 @@
+{
+  "conflicting_keys": 0,
+  "sha256_uncompressed": "6e898d6502c8a9f47fdfd528e321d10b9d1917ef590705817c63174c641df76a",
+  "source": {
+    "all_source_rows": 1781482,
+    "selected_source_rows": 63778
+  },
+  "statuses": {
+    "cancelled": 457,
+    "completed": 63226,
+    "diverted": 95
+  },
+  "unique_flight_keys": 63778
+}

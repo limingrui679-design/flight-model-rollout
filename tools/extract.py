@@ -142,13 +142,13 @@ def event(row):
     ]
 
 
-def extract(raw, out):
-    manifest = json.loads((ROOT / "data/sources.json").read_text())
+def extract(raw, out, source_dir=None):
+    manifest = json.loads(((source_dir or ROOT / "data") / "sources.json").read_text())
     out.mkdir(parents=True, exist_ok=True)
     stats = Counter()
     unique = {}
     conflicts = set()
-    for month in range(1, 10):
+    for month in sorted(map(int, manifest)):
         path = raw / f"2024-{month:02}.zip"
         if (
             hashlib.sha256(path.read_bytes()).hexdigest()
@@ -220,5 +220,8 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--cache", type=Path, default=ROOT / ".cache/raw")
     p.add_argument("--out", type=Path, default=ROOT / "data")
+    p.add_argument("--q4", action="store_true")
     a = p.parse_args()
-    extract(a.cache, a.out)
+    extract(
+        a.cache, a.out / "q4" if a.q4 else a.out, ROOT / "data/q4" if a.q4 else None
+    )

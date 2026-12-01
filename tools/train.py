@@ -15,10 +15,11 @@ from sklearn.metrics import log_loss
 from threadpoolctl import threadpool_limits
 
 from flight_rollout.design import ROOT
-from flight_rollout.model import features, row_features
+from flight_rollout.model import estimates, features, row_features
 
 
-def freeze(out):
+def freeze(out, seasonal=True):
+    validation_inputs = []
     train = []
     valid = []
     y = []
@@ -39,6 +40,9 @@ def freeze(out):
                 continue
             x = row_features(r)
             feats = features(x)
+            if not seasonal:
+                feats.pop("season_sin")
+                feats.pop("season_cos")
             label = int(r["delay15"])
             if m < 5:
                 train.append(feats)
@@ -47,6 +51,7 @@ def freeze(out):
             else:
                 valid.append(feats)
                 yv.append(label)
+                validation_inputs.append(x)
     vec = DictVectorizer()
     X = vec.fit_transform(train)
     V = vec.transform(valid)
@@ -85,12 +90,19 @@ def freeze(out):
             zip(vec.get_feature_names_out(), map(float, clf.coef_[0]), strict=True)
         ),
         "C": best,
+        "variant": "annual-terms" if seasonal else "month-invariant",
         "validation_loss": losses,
         "training_completed": len(y),
         "validation_completed": len(yv),
         "origins": sorted({x[0] for x in raw}),
         "excluded_labels_after_freeze": dict(reject),
     }
+    native = clf.predict_proba(V)[:, 1]
+    portable = np.array([estimates(m, x)[1] for x in validation_inputs])
+    error = float(np.max(np.abs(native - portable)))
+    if error > 1e-11:
+        raise ValueError("portable service differs from fitted classifier")
+    m["max_export_error"] = error
     out.mkdir(parents=True, exist_ok=True)
     (out / "model.json").write_text(json.dumps(m, sort_keys=True, indent=2) + "\n")
     print(
@@ -101,4 +113,6 @@ def freeze(out):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out", type=Path, default=ROOT / "artifacts")
-    freeze(p.parse_args().out)
+    p.add_argument("--robust", action="store_true")
+    a = p.parse_args()
+    freeze(a.out, seasonal=not a.robust)

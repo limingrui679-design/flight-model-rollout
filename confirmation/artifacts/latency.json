@@ -1,0 +1,10 @@
+{
+  "requests": 500,
+  "warmups": 25,
+  "median_ms": 0.324229,
+  "p95_ms": 0.37990415000000005,
+  "platform": "Darwin",
+  "machine": "arm64",
+  "python": "3.13.5",
+  "concurrency": 1
+}

@@ -32,10 +32,10 @@ class Flight:
     status: str
 
 
-def assemble(model):
+def assemble(model, data_path=ROOT / "data/flights.csv.gz"):
     flights = []
     counts = Counter()
-    with gzip.open(ROOT / "data/flights.csv.gz", "rt") as f:
+    with gzip.open(data_path, "rt") as f:
         for row in csv.DictReader(f):
             if int(row["month"]) < 6:
                 continue
@@ -102,7 +102,7 @@ class Metrics:
         }
 
 
-def replay(flights, lag, drill, ledger=None):
+def replay(flights, lag, drill, ledger=None, shock=SHOCK):
     by = defaultdict(list)
     for f in flights:
         by[f.t // 1440].append(f)
@@ -126,6 +126,9 @@ def replay(flights, lag, drill, ledger=None):
         for o in ZONES:
             recent[o] = [v for v in recent[o] if v[0] >= start]
             known = recent[o]
+            damaged_matured = bool(
+                drill and o == "ORD" and any(v[0] >= shock for v in known)
+            )
             before = stage[o]
             reason = "insufficient_labels"
             gap = sum(v[2] for v in known) / len(known) if known else None
@@ -136,15 +139,9 @@ def replay(flights, lag, drill, ledger=None):
                     if before:
                         stage[o] = 0.0
                         changed[o] = day
-                    if drill and o == "ORD" and now >= SHOCK and first_bad is None:
+                    if damaged_matured and first_bad is None:
                         first_bad = now
-                    if (
-                        drill
-                        and o == "ORD"
-                        and now >= SHOCK
-                        and before
-                        and first_rollback is None
-                    ):
+                    if damaged_matured and before and first_rollback is None:
                         first_rollback = now
                 elif gap <= PROMOTE and before < 1 and day - changed[o] >= 3:
                     stage[o] = 0.25 if before == 0 else 1.0
@@ -165,7 +162,7 @@ def replay(flights, lag, drill, ledger=None):
                 ]
             )
         for f in cohort:
-            altered = bool(drill and f.origin == "ORD" and f.t >= SHOCK)
+            altered = bool(drill and f.origin == "ORD" and f.t >= shock)
             new = 1 - f.candidate if altered else f.candidate
             use = f.hash_fraction < stage[f.origin]
             served = new if use else f.base
@@ -215,10 +212,10 @@ def replay(flights, lag, drill, ledger=None):
             "injected_predictions_served": shock_exposure,
             "hours_to_adverse_gate": None
             if first_bad is None
-            else (first_bad - SHOCK) / 60,
+            else (first_bad - shock) / 60,
             "hours_to_rollback": None
             if first_rollback is None
-            else (first_rollback - SHOCK) / 60,
+            else (first_rollback - shock) / 60,
             "metrics": {
                 s: {
                     m: metrics[s, m].summary()
@@ -231,9 +228,9 @@ def replay(flights, lag, drill, ledger=None):
     )
 
 
-def main(model_path, out):
+def main(model_path, out, data_path=ROOT / "data/flights.csv.gz", shock=SHOCK):
     model = json.loads(model_path.read_text())
-    flights, cohort = assemble(model)
+    flights, cohort = assemble(model, data_path)
     out.mkdir(parents=True, exist_ok=True)
     studies = []
     gates = []
@@ -244,24 +241,68 @@ def main(model_path, out):
     ):
         w = csv.writer(f, lineterminator="\n")
         w.writerow(
-            ["flight_id", "origin", "decision_utc_min", "arrival_utc_min", "label_available_utc_min", "status", "delay15", "baseline", "challenger", "rollout_share", "served_challenger", "served_probability"]
+            [
+                "flight_id",
+                "origin",
+                "decision_utc_min",
+                "arrival_utc_min",
+                "label_available_utc_min",
+                "status",
+                "delay15",
+                "baseline",
+                "challenger",
+                "rollout_share",
+                "served_challenger",
+                "served_probability",
+            ]
         )
         for lag in (0, 30, 1440):
             for drill in (0, 1):
                 values, reviews = replay(
-                    flights, lag, drill, w if (lag, drill) == (30, 0) else None
+                    flights, lag, drill, w if (lag, drill) == (30, 0) else None, shock
                 )
                 studies.append(values)
                 gates.extend(reviews)
+    healthy = {(r[0], r[2], r[3]): r for r in gates if not r[1]}
+    for study in studies:
+        lag = study["label_lag_minutes"]
+        earlier = study["hours_to_adverse_gate"]
+        incremental = [
+            r[3]
+            for r in gates
+            if r[0] == lag
+            and r[1]
+            and r[2] == "ORD"
+            and earlier is not None
+            and r[3] >= shock + 60 * earlier
+            and r[-1] in ("rollback", "adverse_shadow")
+            and healthy[(lag, r[2], r[3])][-1] not in ("rollback", "adverse_shadow")
+        ]
+        study["hours_to_incremental_alarm"] = (
+            (min(incremental) - shock) / 60
+            if incremental and study["injected_incident"]
+            else None
+        )
     with (out / "gates.csv").open("w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(
-            ["lag_minutes", "incident", "origin", "review_utc_min", "matured_count", "last_label_utc_min", "paired_brier_delta", "share_before", "share_after", "action"]
+            [
+                "lag_minutes",
+                "incident",
+                "origin",
+                "review_utc_min",
+                "matured_count",
+                "last_label_utc_min",
+                "paired_brier_delta",
+                "share_before",
+                "share_after",
+                "action",
+            ]
         )
         w.writerows(gates)
     (out / "summary.json").write_text(
         json.dumps(
-            {"cohort": dict(cohort), "studies": studies},
+            {"cohort": dict(cohort), "studies": studies, "shock_utc_min": shock},
             indent=2,
             sort_keys=True,
             allow_nan=False,
@@ -284,5 +325,11 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--model", type=Path, default=ROOT / "artifacts/model.json")
     p.add_argument("--out", type=Path, default=ROOT / "results")
+    p.add_argument("--q4", action="store_true")
     a = p.parse_args()
-    main(a.model, a.out)
+    main(
+        a.model,
+        a.out,
+        ROOT / "data/q4/flights.csv.gz" if a.q4 else ROOT / "data/flights.csv.gz",
+        int(datetime(2024, 11, 15, tzinfo=UTC).timestamp() // 60) if a.q4 else SHOCK,
+    )

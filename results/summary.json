@@ -1,0 +1,1721 @@
+{
+  "cohort": {
+    "cancelled": 1296,
+    "completed": 86582,
+    "diverted": 250,
+    "inconsistent_clock": 1
+  },
+  "shock_utc_min": 28683360,
+  "studies": [
+    {
+      "exposed": {
+        "ATL": 1334,
+        "DEN": 473,
+        "DFW": 1551,
+        "JFK": 1329,
+        "ORD": 1564,
+        "SFO": 27
+      },
+      "forecasted": 88129,
+      "hours_to_adverse_gate": null,
+      "hours_to_incremental_alarm": null,
+      "hours_to_rollback": null,
+      "injected_incident": false,
+      "injected_predictions_served": 0,
+      "label_lag_minutes": 0,
+      "metrics": {
+        "ATL": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.19233655264068916,
+            "ece_10": 0.05088110233483514,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.5691091689926245,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 13092,
+            "alerts_per_100": 90.04126547455296,
+            "brier": 0.27435977536285344,
+            "ece_10": 0.279163347950819,
+            "false_alerts": 9293,
+            "false_alerts_per_100": 63.91334250343879,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.7490147811673614,
+            "true_alerts": 3799
+          },
+          "staged": {
+            "alerts": 1159,
+            "alerts_per_100": 7.97111416781293,
+            "brier": 0.1909351256230171,
+            "ece_10": 0.044299469299036755,
+            "false_alerts": 649,
+            "false_alerts_per_100": 4.463548830811554,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.5659359847324376,
+            "true_alerts": 510
+          }
+        },
+        "DEN": {
+          "historical": {
+            "alerts": 1157,
+            "alerts_per_100": 7.368018849901293,
+            "brier": 0.1829339977920123,
+            "ece_10": 0.03641065945838659,
+            "false_alerts": 735,
+            "false_alerts_per_100": 4.680634273705661,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.5476355196527719,
+            "true_alerts": 422
+          },
+          "immediate": {
+            "alerts": 14404,
+            "alerts_per_100": 91.72769534483857,
+            "brier": 0.2919701956950324,
+            "ece_10": 0.3148907742862733,
+            "false_alerts": 10509,
+            "false_alerts_per_100": 66.92351779914667,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.7957896422305976,
+            "true_alerts": 3895
+          },
+          "staged": {
+            "alerts": 1524,
+            "alerts_per_100": 9.705151881806025,
+            "brier": 0.1848020073022734,
+            "ece_10": 0.040972298490846396,
+            "false_alerts": 995,
+            "false_alerts_per_100": 6.336368846717188,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.5518078853089626,
+            "true_alerts": 529
+          }
+        },
+        "DFW": {
+          "historical": {
+            "alerts": 3495,
+            "alerts_per_100": 23.94327601561965,
+            "brier": 0.20206792591649325,
+            "ece_10": 0.028802803260946627,
+            "false_alerts": 1874,
+            "false_alerts_per_100": 12.838254435842982,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.5901684099325796,
+            "true_alerts": 1621
+          },
+          "immediate": {
+            "alerts": 13842,
+            "alerts_per_100": 94.82770432280606,
+            "brier": 0.29573382176538393,
+            "ece_10": 0.2947453773995344,
+            "false_alerts": 9466,
+            "false_alerts_per_100": 64.84894156333493,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.8006832144525964,
+            "true_alerts": 4376
+          },
+          "staged": {
+            "alerts": 4453,
+            "alerts_per_100": 30.506268411317393,
+            "brier": 0.20423141103427989,
+            "ece_10": 0.028132145275536386,
+            "false_alerts": 2541,
+            "false_alerts_per_100": 17.407686510926904,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.5950559921061522,
+            "true_alerts": 1912
+          }
+        },
+        "JFK": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.1865295966663964,
+            "ece_10": 0.056997807343427936,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.558693986955862,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 9457,
+            "alerts_per_100": 82.16333622936577,
+            "brier": 0.266393846370474,
+            "ece_10": 0.26493025254243396,
+            "false_alerts": 6824,
+            "false_alerts_per_100": 59.28757602085143,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.7324138870525077,
+            "true_alerts": 2633
+          },
+          "staged": {
+            "alerts": 1081,
+            "alerts_per_100": 9.391833188531711,
+            "brier": 0.1884199245145789,
+            "ece_10": 0.06263120003614896,
+            "false_alerts": 691,
+            "false_alerts_per_100": 6.003475238922676,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.5609668457308362,
+            "true_alerts": 390
+          }
+        },
+        "ORD": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.19784849311824826,
+            "ece_10": 0.06805560853746298,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.5817603740229595,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 13902,
+            "alerts_per_100": 91.62327819152442,
+            "brier": 0.28043006972569523,
+            "ece_10": 0.27388603469391143,
+            "false_alerts": 9797,
+            "false_alerts_per_100": 64.56864166611744,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.7642555161108008,
+            "true_alerts": 4105
+          },
+          "staged": {
+            "alerts": 1347,
+            "alerts_per_100": 8.8776115468266,
+            "brier": 0.20101825047766964,
+            "ece_10": 0.06933873423475563,
+            "false_alerts": 887,
+            "false_alerts_per_100": 5.845910498912542,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.5888719207373577,
+            "true_alerts": 460
+          }
+        },
+        "SFO": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.17217992808970192,
+            "ece_10": 0.029486171130804477,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.5246559383028251,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 9512,
+            "alerts_per_100": 63.164884786506406,
+            "brier": 0.2992336407082874,
+            "ece_10": 0.2899731667055973,
+            "false_alerts": 7277,
+            "false_alerts_per_100": 48.32326183677535,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.8231116305394055,
+            "true_alerts": 2235
+          },
+          "staged": {
+            "alerts": 14,
+            "alerts_per_100": 0.0929676605352281,
+            "brier": 0.1723236952809093,
+            "ece_10": 0.03002314081118269,
+            "false_alerts": 12,
+            "false_alerts_per_100": 0.07968656617305266,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.5249560618043092,
+            "true_alerts": 2
+          }
+        },
+        "all": {
+          "historical": {
+            "alerts": 4652,
+            "alerts_per_100": 5.372941257998198,
+            "brier": 0.18896006026820134,
+            "ece_10": 0.0343251637425149,
+            "false_alerts": 2609,
+            "false_alerts_per_100": 3.01332840544224,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.5618658368004759,
+            "true_alerts": 2043
+          },
+          "immediate": {
+            "alerts": 74209,
+            "alerts_per_100": 85.70950082003188,
+            "brier": 0.28548825077016526,
+            "ece_10": 0.28713089888850374,
+            "false_alerts": 53166,
+            "false_alerts_per_100": 61.405372941258,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.7795604557725623,
+            "true_alerts": 21043
+          },
+          "staged": {
+            "alerts": 9578,
+            "alerts_per_100": 11.06234552216396,
+            "brier": 0.19026003472994232,
+            "ece_10": 0.03753249834400202,
+            "false_alerts": 5775,
+            "false_alerts_per_100": 6.669977593495184,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.5645142886536456,
+            "true_alerts": 3803
+          }
+        }
+      }
+    },
+    {
+      "exposed": {
+        "ATL": 1334,
+        "DEN": 473,
+        "DFW": 1551,
+        "JFK": 1329,
+        "ORD": 937,
+        "SFO": 27
+      },
+      "forecasted": 88129,
+      "hours_to_adverse_gate": 24.0,
+      "hours_to_incremental_alarm": 120.0,
+      "hours_to_rollback": null,
+      "injected_incident": true,
+      "injected_predictions_served": 0,
+      "label_lag_minutes": 0,
+      "metrics": {
+        "ATL": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.19233655264068916,
+            "ece_10": 0.05088110233483514,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.5691091689926245,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 13092,
+            "alerts_per_100": 90.04126547455296,
+            "brier": 0.27435977536285344,
+            "ece_10": 0.279163347950819,
+            "false_alerts": 9293,
+            "false_alerts_per_100": 63.91334250343879,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.7490147811673614,
+            "true_alerts": 3799
+          },
+          "staged": {
+            "alerts": 1159,
+            "alerts_per_100": 7.97111416781293,
+            "brier": 0.1909351256230171,
+            "ece_10": 0.044299469299036755,
+            "false_alerts": 649,
+            "false_alerts_per_100": 4.463548830811554,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.5659359847324376,
+            "true_alerts": 510
+          }
+        },
+        "DEN": {
+          "historical": {
+            "alerts": 1157,
+            "alerts_per_100": 7.368018849901293,
+            "brier": 0.1829339977920123,
+            "ece_10": 0.03641065945838659,
+            "false_alerts": 735,
+            "false_alerts_per_100": 4.680634273705661,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.5476355196527719,
+            "true_alerts": 422
+          },
+          "immediate": {
+            "alerts": 14404,
+            "alerts_per_100": 91.72769534483857,
+            "brier": 0.2919701956950324,
+            "ece_10": 0.3148907742862733,
+            "false_alerts": 10509,
+            "false_alerts_per_100": 66.92351779914667,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.7957896422305976,
+            "true_alerts": 3895
+          },
+          "staged": {
+            "alerts": 1524,
+            "alerts_per_100": 9.705151881806025,
+            "brier": 0.1848020073022734,
+            "ece_10": 0.040972298490846396,
+            "false_alerts": 995,
+            "false_alerts_per_100": 6.336368846717188,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.5518078853089626,
+            "true_alerts": 529
+          }
+        },
+        "DFW": {
+          "historical": {
+            "alerts": 3495,
+            "alerts_per_100": 23.94327601561965,
+            "brier": 0.20206792591649325,
+            "ece_10": 0.028802803260946627,
+            "false_alerts": 1874,
+            "false_alerts_per_100": 12.838254435842982,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.5901684099325796,
+            "true_alerts": 1621
+          },
+          "immediate": {
+            "alerts": 13842,
+            "alerts_per_100": 94.82770432280606,
+            "brier": 0.29573382176538393,
+            "ece_10": 0.2947453773995344,
+            "false_alerts": 9466,
+            "false_alerts_per_100": 64.84894156333493,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.8006832144525964,
+            "true_alerts": 4376
+          },
+          "staged": {
+            "alerts": 4453,
+            "alerts_per_100": 30.506268411317393,
+            "brier": 0.20423141103427989,
+            "ece_10": 0.028132145275536386,
+            "false_alerts": 2541,
+            "false_alerts_per_100": 17.407686510926904,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.5950559921061522,
+            "true_alerts": 1912
+          }
+        },
+        "JFK": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.1865295966663964,
+            "ece_10": 0.056997807343427936,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.558693986955862,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 9457,
+            "alerts_per_100": 82.16333622936577,
+            "brier": 0.266393846370474,
+            "ece_10": 0.26493025254243396,
+            "false_alerts": 6824,
+            "false_alerts_per_100": 59.28757602085143,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.7324138870525077,
+            "true_alerts": 2633
+          },
+          "staged": {
+            "alerts": 1081,
+            "alerts_per_100": 9.391833188531711,
+            "brier": 0.1884199245145789,
+            "ece_10": 0.06263120003614896,
+            "false_alerts": 691,
+            "false_alerts_per_100": 6.003475238922676,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.5609668457308362,
+            "true_alerts": 390
+          }
+        },
+        "ORD": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.19784849311824826,
+            "ece_10": 0.06805560853746298,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.5817603740229595,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 10793,
+            "alerts_per_100": 71.13293350029657,
+            "brier": 0.2483170940772735,
+            "ece_10": 0.18809806579218835,
+            "false_alerts": 7878,
+            "false_alerts_per_100": 51.92117577275423,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.6949468489950144,
+            "true_alerts": 2915
+          },
+          "staged": {
+            "alerts": 791,
+            "alerts_per_100": 5.213207671521782,
+            "brier": 0.19955197111241085,
+            "ece_10": 0.06830371630864833,
+            "false_alerts": 529,
+            "false_alerts_per_100": 3.4864562051011667,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.5855328110770517,
+            "true_alerts": 262
+          }
+        },
+        "SFO": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.17217992808970192,
+            "ece_10": 0.029486171130804477,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.5246559383028251,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 9512,
+            "alerts_per_100": 63.164884786506406,
+            "brier": 0.2992336407082874,
+            "ece_10": 0.2899731667055973,
+            "false_alerts": 7277,
+            "false_alerts_per_100": 48.32326183677535,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.8231116305394055,
+            "true_alerts": 2235
+          },
+          "staged": {
+            "alerts": 14,
+            "alerts_per_100": 0.0929676605352281,
+            "brier": 0.1723236952809093,
+            "ece_10": 0.03002314081118269,
+            "false_alerts": 12,
+            "false_alerts_per_100": 0.07968656617305266,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.5249560618043092,
+            "true_alerts": 2
+          }
+        },
+        "all": {
+          "historical": {
+            "alerts": 4652,
+            "alerts_per_100": 5.372941257998198,
+            "brier": 0.18896006026820134,
+            "ece_10": 0.0343251637425149,
+            "false_alerts": 2609,
+            "false_alerts_per_100": 3.01332840544224,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.5618658368004759,
+            "true_alerts": 2043
+          },
+          "immediate": {
+            "alerts": 71100,
+            "alerts_per_100": 82.11868517705759,
+            "brier": 0.27986063556708146,
+            "ece_10": 0.269240138740078,
+            "false_alerts": 51247,
+            "false_alerts_per_100": 59.188976923609985,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.7674145085069958,
+            "true_alerts": 19853
+          },
+          "staged": {
+            "alerts": 9022,
+            "alerts_per_100": 10.42017971402832,
+            "brier": 0.19000307766255076,
+            "ece_10": 0.037351117375754105,
+            "false_alerts": 5417,
+            "false_alerts_per_100": 6.256496731422236,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.5639291287950596,
+            "true_alerts": 3605
+          }
+        }
+      }
+    },
+    {
+      "exposed": {
+        "ATL": 1334,
+        "DEN": 473,
+        "DFW": 1421,
+        "JFK": 1329,
+        "ORD": 1564,
+        "SFO": 27
+      },
+      "forecasted": 88129,
+      "hours_to_adverse_gate": null,
+      "hours_to_incremental_alarm": null,
+      "hours_to_rollback": null,
+      "injected_incident": false,
+      "injected_predictions_served": 0,
+      "label_lag_minutes": 30,
+      "metrics": {
+        "ATL": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.19233655264068916,
+            "ece_10": 0.05088110233483514,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.5691091689926245,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 13092,
+            "alerts_per_100": 90.04126547455296,
+            "brier": 0.27435977536285344,
+            "ece_10": 0.279163347950819,
+            "false_alerts": 9293,
+            "false_alerts_per_100": 63.91334250343879,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.7490147811673614,
+            "true_alerts": 3799
+          },
+          "staged": {
+            "alerts": 1159,
+            "alerts_per_100": 7.97111416781293,
+            "brier": 0.1909351256230171,
+            "ece_10": 0.044299469299036755,
+            "false_alerts": 649,
+            "false_alerts_per_100": 4.463548830811554,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.5659359847324376,
+            "true_alerts": 510
+          }
+        },
+        "DEN": {
+          "historical": {
+            "alerts": 1157,
+            "alerts_per_100": 7.368018849901293,
+            "brier": 0.1829339977920123,
+            "ece_10": 0.03641065945838659,
+            "false_alerts": 735,
+            "false_alerts_per_100": 4.680634273705661,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.5476355196527719,
+            "true_alerts": 422
+          },
+          "immediate": {
+            "alerts": 14404,
+            "alerts_per_100": 91.72769534483857,
+            "brier": 0.2919701956950324,
+            "ece_10": 0.3148907742862733,
+            "false_alerts": 10509,
+            "false_alerts_per_100": 66.92351779914667,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.7957896422305976,
+            "true_alerts": 3895
+          },
+          "staged": {
+            "alerts": 1524,
+            "alerts_per_100": 9.705151881806025,
+            "brier": 0.1848020073022734,
+            "ece_10": 0.040972298490846396,
+            "false_alerts": 995,
+            "false_alerts_per_100": 6.336368846717188,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.5518078853089626,
+            "true_alerts": 529
+          }
+        },
+        "DFW": {
+          "historical": {
+            "alerts": 3495,
+            "alerts_per_100": 23.94327601561965,
+            "brier": 0.20206792591649325,
+            "ece_10": 0.028802803260946627,
+            "false_alerts": 1874,
+            "false_alerts_per_100": 12.838254435842982,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.5901684099325796,
+            "true_alerts": 1621
+          },
+          "immediate": {
+            "alerts": 13842,
+            "alerts_per_100": 94.82770432280606,
+            "brier": 0.29573382176538393,
+            "ece_10": 0.2947453773995344,
+            "false_alerts": 9466,
+            "false_alerts_per_100": 64.84894156333493,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.8006832144525964,
+            "true_alerts": 4376
+          },
+          "staged": {
+            "alerts": 4367,
+            "alerts_per_100": 29.91710625470987,
+            "brier": 0.2045597520048816,
+            "ece_10": 0.027462921857521343,
+            "false_alerts": 2490,
+            "false_alerts_per_100": 17.05829965061314,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.5958109777311367,
+            "true_alerts": 1877
+          }
+        },
+        "JFK": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.1865295966663964,
+            "ece_10": 0.056997807343427936,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.558693986955862,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 9457,
+            "alerts_per_100": 82.16333622936577,
+            "brier": 0.266393846370474,
+            "ece_10": 0.26493025254243396,
+            "false_alerts": 6824,
+            "false_alerts_per_100": 59.28757602085143,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.7324138870525077,
+            "true_alerts": 2633
+          },
+          "staged": {
+            "alerts": 1081,
+            "alerts_per_100": 9.391833188531711,
+            "brier": 0.1884199245145789,
+            "ece_10": 0.06263120003614896,
+            "false_alerts": 691,
+            "false_alerts_per_100": 6.003475238922676,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.5609668457308362,
+            "true_alerts": 390
+          }
+        },
+        "ORD": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.19784849311824826,
+            "ece_10": 0.06805560853746298,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.5817603740229595,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 13902,
+            "alerts_per_100": 91.62327819152442,
+            "brier": 0.28043006972569523,
+            "ece_10": 0.27388603469391143,
+            "false_alerts": 9797,
+            "false_alerts_per_100": 64.56864166611744,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.7642555161108008,
+            "true_alerts": 4105
+          },
+          "staged": {
+            "alerts": 1347,
+            "alerts_per_100": 8.8776115468266,
+            "brier": 0.20101825047766964,
+            "ece_10": 0.06933873423475563,
+            "false_alerts": 887,
+            "false_alerts_per_100": 5.845910498912542,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.5888719207373577,
+            "true_alerts": 460
+          }
+        },
+        "SFO": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.17217992808970192,
+            "ece_10": 0.029486171130804477,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.5246559383028251,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 9512,
+            "alerts_per_100": 63.164884786506406,
+            "brier": 0.2992336407082874,
+            "ece_10": 0.2899731667055973,
+            "false_alerts": 7277,
+            "false_alerts_per_100": 48.32326183677535,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.8231116305394055,
+            "true_alerts": 2235
+          },
+          "staged": {
+            "alerts": 14,
+            "alerts_per_100": 0.0929676605352281,
+            "brier": 0.1723236952809093,
+            "ece_10": 0.03002314081118269,
+            "false_alerts": 12,
+            "false_alerts_per_100": 0.07968656617305266,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.5249560618043092,
+            "true_alerts": 2
+          }
+        },
+        "all": {
+          "historical": {
+            "alerts": 4652,
+            "alerts_per_100": 5.372941257998198,
+            "brier": 0.18896006026820134,
+            "ece_10": 0.0343251637425149,
+            "false_alerts": 2609,
+            "false_alerts_per_100": 3.01332840544224,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.5618658368004759,
+            "true_alerts": 2043
+          },
+          "immediate": {
+            "alerts": 74209,
+            "alerts_per_100": 85.70950082003188,
+            "brier": 0.28548825077016526,
+            "ece_10": 0.28713089888850374,
+            "false_alerts": 53166,
+            "false_alerts_per_100": 61.405372941258,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.7795604557725623,
+            "true_alerts": 21043
+          },
+          "staged": {
+            "alerts": 9492,
+            "alerts_per_100": 10.963017717308448,
+            "brier": 0.19031539026744285,
+            "ece_10": 0.03741967288105639,
+            "false_alerts": 5724,
+            "false_alerts_per_100": 6.611073895266915,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.5646415729063538,
+            "true_alerts": 3768
+          }
+        }
+      }
+    },
+    {
+      "exposed": {
+        "ATL": 1334,
+        "DEN": 473,
+        "DFW": 1421,
+        "JFK": 1329,
+        "ORD": 937,
+        "SFO": 27
+      },
+      "forecasted": 88129,
+      "hours_to_adverse_gate": 24.0,
+      "hours_to_incremental_alarm": 120.0,
+      "hours_to_rollback": null,
+      "injected_incident": true,
+      "injected_predictions_served": 0,
+      "label_lag_minutes": 30,
+      "metrics": {
+        "ATL": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.19233655264068916,
+            "ece_10": 0.05088110233483514,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.5691091689926245,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 13092,
+            "alerts_per_100": 90.04126547455296,
+            "brier": 0.27435977536285344,
+            "ece_10": 0.279163347950819,
+            "false_alerts": 9293,
+            "false_alerts_per_100": 63.91334250343879,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.7490147811673614,
+            "true_alerts": 3799
+          },
+          "staged": {
+            "alerts": 1159,
+            "alerts_per_100": 7.97111416781293,
+            "brier": 0.1909351256230171,
+            "ece_10": 0.044299469299036755,
+            "false_alerts": 649,
+            "false_alerts_per_100": 4.463548830811554,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.5659359847324376,
+            "true_alerts": 510
+          }
+        },
+        "DEN": {
+          "historical": {
+            "alerts": 1157,
+            "alerts_per_100": 7.368018849901293,
+            "brier": 0.1829339977920123,
+            "ece_10": 0.03641065945838659,
+            "false_alerts": 735,
+            "false_alerts_per_100": 4.680634273705661,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.5476355196527719,
+            "true_alerts": 422
+          },
+          "immediate": {
+            "alerts": 14404,
+            "alerts_per_100": 91.72769534483857,
+            "brier": 0.2919701956950324,
+            "ece_10": 0.3148907742862733,
+            "false_alerts": 10509,
+            "false_alerts_per_100": 66.92351779914667,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.7957896422305976,
+            "true_alerts": 3895
+          },
+          "staged": {
+            "alerts": 1524,
+            "alerts_per_100": 9.705151881806025,
+            "brier": 0.1848020073022734,
+            "ece_10": 0.040972298490846396,
+            "false_alerts": 995,
+            "false_alerts_per_100": 6.336368846717188,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.5518078853089626,
+            "true_alerts": 529
+          }
+        },
+        "DFW": {
+          "historical": {
+            "alerts": 3495,
+            "alerts_per_100": 23.94327601561965,
+            "brier": 0.20206792591649325,
+            "ece_10": 0.028802803260946627,
+            "false_alerts": 1874,
+            "false_alerts_per_100": 12.838254435842982,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.5901684099325796,
+            "true_alerts": 1621
+          },
+          "immediate": {
+            "alerts": 13842,
+            "alerts_per_100": 94.82770432280606,
+            "brier": 0.29573382176538393,
+            "ece_10": 0.2947453773995344,
+            "false_alerts": 9466,
+            "false_alerts_per_100": 64.84894156333493,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.8006832144525964,
+            "true_alerts": 4376
+          },
+          "staged": {
+            "alerts": 4367,
+            "alerts_per_100": 29.91710625470987,
+            "brier": 0.2045597520048816,
+            "ece_10": 0.027462921857521343,
+            "false_alerts": 2490,
+            "false_alerts_per_100": 17.05829965061314,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.5958109777311367,
+            "true_alerts": 1877
+          }
+        },
+        "JFK": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.1865295966663964,
+            "ece_10": 0.056997807343427936,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.558693986955862,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 9457,
+            "alerts_per_100": 82.16333622936577,
+            "brier": 0.266393846370474,
+            "ece_10": 0.26493025254243396,
+            "false_alerts": 6824,
+            "false_alerts_per_100": 59.28757602085143,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.7324138870525077,
+            "true_alerts": 2633
+          },
+          "staged": {
+            "alerts": 1081,
+            "alerts_per_100": 9.391833188531711,
+            "brier": 0.1884199245145789,
+            "ece_10": 0.06263120003614896,
+            "false_alerts": 691,
+            "false_alerts_per_100": 6.003475238922676,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.5609668457308362,
+            "true_alerts": 390
+          }
+        },
+        "ORD": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.19784849311824826,
+            "ece_10": 0.06805560853746298,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.5817603740229595,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 10793,
+            "alerts_per_100": 71.13293350029657,
+            "brier": 0.2483170940772735,
+            "ece_10": 0.18809806579218835,
+            "false_alerts": 7878,
+            "false_alerts_per_100": 51.92117577275423,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.6949468489950144,
+            "true_alerts": 2915
+          },
+          "staged": {
+            "alerts": 791,
+            "alerts_per_100": 5.213207671521782,
+            "brier": 0.19955197111241085,
+            "ece_10": 0.06830371630864833,
+            "false_alerts": 529,
+            "false_alerts_per_100": 3.4864562051011667,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.5855328110770517,
+            "true_alerts": 262
+          }
+        },
+        "SFO": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.17217992808970192,
+            "ece_10": 0.029486171130804477,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.5246559383028251,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 9512,
+            "alerts_per_100": 63.164884786506406,
+            "brier": 0.2992336407082874,
+            "ece_10": 0.2899731667055973,
+            "false_alerts": 7277,
+            "false_alerts_per_100": 48.32326183677535,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.8231116305394055,
+            "true_alerts": 2235
+          },
+          "staged": {
+            "alerts": 14,
+            "alerts_per_100": 0.0929676605352281,
+            "brier": 0.1723236952809093,
+            "ece_10": 0.03002314081118269,
+            "false_alerts": 12,
+            "false_alerts_per_100": 0.07968656617305266,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.5249560618043092,
+            "true_alerts": 2
+          }
+        },
+        "all": {
+          "historical": {
+            "alerts": 4652,
+            "alerts_per_100": 5.372941257998198,
+            "brier": 0.18896006026820134,
+            "ece_10": 0.0343251637425149,
+            "false_alerts": 2609,
+            "false_alerts_per_100": 3.01332840544224,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.5618658368004759,
+            "true_alerts": 2043
+          },
+          "immediate": {
+            "alerts": 71100,
+            "alerts_per_100": 82.11868517705759,
+            "brier": 0.27986063556708146,
+            "ece_10": 0.269240138740078,
+            "false_alerts": 51247,
+            "false_alerts_per_100": 59.188976923609985,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.7674145085069958,
+            "true_alerts": 19853
+          },
+          "staged": {
+            "alerts": 8936,
+            "alerts_per_100": 10.320851909172807,
+            "brier": 0.19005843320005128,
+            "ece_10": 0.037238291912808474,
+            "false_alerts": 5366,
+            "false_alerts_per_100": 6.197593033193966,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.5640564130477668,
+            "true_alerts": 3570
+          }
+        }
+      }
+    },
+    {
+      "exposed": {
+        "ATL": 1465,
+        "DEN": 614,
+        "DFW": 1428,
+        "JFK": 1514,
+        "ORD": 1046,
+        "SFO": 26
+      },
+      "forecasted": 88129,
+      "hours_to_adverse_gate": null,
+      "hours_to_incremental_alarm": null,
+      "hours_to_rollback": null,
+      "injected_incident": false,
+      "injected_predictions_served": 0,
+      "label_lag_minutes": 1440,
+      "metrics": {
+        "ATL": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.19233655264068916,
+            "ece_10": 0.05088110233483514,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.5691091689926245,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 13092,
+            "alerts_per_100": 90.04126547455296,
+            "brier": 0.27435977536285344,
+            "ece_10": 0.279163347950819,
+            "false_alerts": 9293,
+            "false_alerts_per_100": 63.91334250343879,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.7490147811673614,
+            "true_alerts": 3799
+          },
+          "staged": {
+            "alerts": 1314,
+            "alerts_per_100": 9.037138927097661,
+            "brier": 0.19248538722394795,
+            "ece_10": 0.04650601032074599,
+            "false_alerts": 770,
+            "false_alerts_per_100": 5.295735900962861,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.5694634491632315,
+            "true_alerts": 544
+          }
+        },
+        "DEN": {
+          "historical": {
+            "alerts": 1157,
+            "alerts_per_100": 7.368018849901293,
+            "brier": 0.1829339977920123,
+            "ece_10": 0.03641065945838659,
+            "false_alerts": 735,
+            "false_alerts_per_100": 4.680634273705661,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.5476355196527719,
+            "true_alerts": 422
+          },
+          "immediate": {
+            "alerts": 14404,
+            "alerts_per_100": 91.72769534483857,
+            "brier": 0.2919701956950324,
+            "ece_10": 0.3148907742862733,
+            "false_alerts": 10509,
+            "false_alerts_per_100": 66.92351779914667,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.7957896422305976,
+            "true_alerts": 3895
+          },
+          "staged": {
+            "alerts": 1618,
+            "alerts_per_100": 10.303763612048654,
+            "brier": 0.18585724072739265,
+            "ece_10": 0.04288110546918895,
+            "false_alerts": 1072,
+            "false_alerts_per_100": 6.826721008724448,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.5542089499033932,
+            "true_alerts": 546
+          }
+        },
+        "DFW": {
+          "historical": {
+            "alerts": 3495,
+            "alerts_per_100": 23.94327601561965,
+            "brier": 0.20206792591649325,
+            "ece_10": 0.028802803260946627,
+            "false_alerts": 1874,
+            "false_alerts_per_100": 12.838254435842982,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.5901684099325796,
+            "true_alerts": 1621
+          },
+          "immediate": {
+            "alerts": 13842,
+            "alerts_per_100": 94.82770432280606,
+            "brier": 0.29573382176538393,
+            "ece_10": 0.2947453773995344,
+            "false_alerts": 9466,
+            "false_alerts_per_100": 64.84894156333493,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.8006832144525964,
+            "true_alerts": 4376
+          },
+          "staged": {
+            "alerts": 4390,
+            "alerts_per_100": 30.07467287798863,
+            "brier": 0.20577239436565076,
+            "ece_10": 0.03048331576869435,
+            "false_alerts": 2515,
+            "false_alerts_per_100": 17.229567719394396,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.5984925571121418,
+            "true_alerts": 1875
+          }
+        },
+        "JFK": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.1865295966663964,
+            "ece_10": 0.056997807343427936,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.558693986955862,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 9457,
+            "alerts_per_100": 82.16333622936577,
+            "brier": 0.266393846370474,
+            "ece_10": 0.26493025254243396,
+            "false_alerts": 6824,
+            "false_alerts_per_100": 59.28757602085143,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.7324138870525077,
+            "true_alerts": 2633
+          },
+          "staged": {
+            "alerts": 1244,
+            "alerts_per_100": 10.807993049522155,
+            "brier": 0.19007704987948665,
+            "ece_10": 0.06616429515148944,
+            "false_alerts": 812,
+            "false_alerts_per_100": 7.054735013032146,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.5641949610012361,
+            "true_alerts": 432
+          }
+        },
+        "ORD": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.19784849311824826,
+            "ece_10": 0.06805560853746298,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.5817603740229595,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 13902,
+            "alerts_per_100": 91.62327819152442,
+            "brier": 0.28043006972569523,
+            "ece_10": 0.27388603469391143,
+            "false_alerts": 9797,
+            "false_alerts_per_100": 64.56864166611744,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.7642555161108008,
+            "true_alerts": 4105
+          },
+          "staged": {
+            "alerts": 889,
+            "alerts_per_100": 5.859091807816516,
+            "brier": 0.1996128304911674,
+            "ece_10": 0.06738246906437843,
+            "false_alerts": 584,
+            "false_alerts_per_100": 3.8489421999604563,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.5857970275771761,
+            "true_alerts": 305
+          }
+        },
+        "SFO": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.17217992808970192,
+            "ece_10": 0.029486171130804477,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.5246559383028251,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 9512,
+            "alerts_per_100": 63.164884786506406,
+            "brier": 0.2992336407082874,
+            "ece_10": 0.2899731667055973,
+            "false_alerts": 7277,
+            "false_alerts_per_100": 48.32326183677535,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.8231116305394055,
+            "true_alerts": 2235
+          },
+          "staged": {
+            "alerts": 14,
+            "alerts_per_100": 0.0929676605352281,
+            "brier": 0.17229184536905212,
+            "ece_10": 0.029524932058786084,
+            "false_alerts": 10,
+            "false_alerts_per_100": 0.06640547181087722,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.524983191177548,
+            "true_alerts": 4
+          }
+        },
+        "all": {
+          "historical": {
+            "alerts": 4652,
+            "alerts_per_100": 5.372941257998198,
+            "brier": 0.18896006026820134,
+            "ece_10": 0.0343251637425149,
+            "false_alerts": 2609,
+            "false_alerts_per_100": 3.01332840544224,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.5618658368004759,
+            "true_alerts": 2043
+          },
+          "immediate": {
+            "alerts": 74209,
+            "alerts_per_100": 85.70950082003188,
+            "brier": 0.28548825077016526,
+            "ece_10": 0.28713089888850374,
+            "false_alerts": 53166,
+            "false_alerts_per_100": 61.405372941258,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.7795604557725623,
+            "true_alerts": 21043
+          },
+          "staged": {
+            "alerts": 9469,
+            "alerts_per_100": 10.936453304381972,
+            "brier": 0.1909400180464813,
+            "ece_10": 0.03920103116744756,
+            "false_alerts": 5763,
+            "false_alerts_per_100": 6.656117899794414,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.5660165129452625,
+            "true_alerts": 3706
+          }
+        }
+      }
+    },
+    {
+      "exposed": {
+        "ATL": 1465,
+        "DEN": 614,
+        "DFW": 1428,
+        "JFK": 1514,
+        "ORD": 806,
+        "SFO": 26
+      },
+      "forecasted": 88129,
+      "hours_to_adverse_gate": 48.0,
+      "hours_to_incremental_alarm": 144.0,
+      "hours_to_rollback": null,
+      "injected_incident": true,
+      "injected_predictions_served": 0,
+      "label_lag_minutes": 1440,
+      "metrics": {
+        "ATL": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.19233655264068916,
+            "ece_10": 0.05088110233483514,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.5691091689926245,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 13092,
+            "alerts_per_100": 90.04126547455296,
+            "brier": 0.27435977536285344,
+            "ece_10": 0.279163347950819,
+            "false_alerts": 9293,
+            "false_alerts_per_100": 63.91334250343879,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.7490147811673614,
+            "true_alerts": 3799
+          },
+          "staged": {
+            "alerts": 1314,
+            "alerts_per_100": 9.037138927097661,
+            "brier": 0.19248538722394795,
+            "ece_10": 0.04650601032074599,
+            "false_alerts": 770,
+            "false_alerts_per_100": 5.295735900962861,
+            "labeled": 14540,
+            "late": 3995,
+            "log_loss": 0.5694634491632315,
+            "true_alerts": 544
+          }
+        },
+        "DEN": {
+          "historical": {
+            "alerts": 1157,
+            "alerts_per_100": 7.368018849901293,
+            "brier": 0.1829339977920123,
+            "ece_10": 0.03641065945838659,
+            "false_alerts": 735,
+            "false_alerts_per_100": 4.680634273705661,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.5476355196527719,
+            "true_alerts": 422
+          },
+          "immediate": {
+            "alerts": 14404,
+            "alerts_per_100": 91.72769534483857,
+            "brier": 0.2919701956950324,
+            "ece_10": 0.3148907742862733,
+            "false_alerts": 10509,
+            "false_alerts_per_100": 66.92351779914667,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.7957896422305976,
+            "true_alerts": 3895
+          },
+          "staged": {
+            "alerts": 1618,
+            "alerts_per_100": 10.303763612048654,
+            "brier": 0.18585724072739265,
+            "ece_10": 0.04288110546918895,
+            "false_alerts": 1072,
+            "false_alerts_per_100": 6.826721008724448,
+            "labeled": 15703,
+            "late": 4063,
+            "log_loss": 0.5542089499033932,
+            "true_alerts": 546
+          }
+        },
+        "DFW": {
+          "historical": {
+            "alerts": 3495,
+            "alerts_per_100": 23.94327601561965,
+            "brier": 0.20206792591649325,
+            "ece_10": 0.028802803260946627,
+            "false_alerts": 1874,
+            "false_alerts_per_100": 12.838254435842982,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.5901684099325796,
+            "true_alerts": 1621
+          },
+          "immediate": {
+            "alerts": 13842,
+            "alerts_per_100": 94.82770432280606,
+            "brier": 0.29573382176538393,
+            "ece_10": 0.2947453773995344,
+            "false_alerts": 9466,
+            "false_alerts_per_100": 64.84894156333493,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.8006832144525964,
+            "true_alerts": 4376
+          },
+          "staged": {
+            "alerts": 4390,
+            "alerts_per_100": 30.07467287798863,
+            "brier": 0.20577239436565076,
+            "ece_10": 0.03048331576869435,
+            "false_alerts": 2515,
+            "false_alerts_per_100": 17.229567719394396,
+            "labeled": 14597,
+            "late": 4507,
+            "log_loss": 0.5984925571121418,
+            "true_alerts": 1875
+          }
+        },
+        "JFK": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.1865295966663964,
+            "ece_10": 0.056997807343427936,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.558693986955862,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 9457,
+            "alerts_per_100": 82.16333622936577,
+            "brier": 0.266393846370474,
+            "ece_10": 0.26493025254243396,
+            "false_alerts": 6824,
+            "false_alerts_per_100": 59.28757602085143,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.7324138870525077,
+            "true_alerts": 2633
+          },
+          "staged": {
+            "alerts": 1244,
+            "alerts_per_100": 10.807993049522155,
+            "brier": 0.19007704987948665,
+            "ece_10": 0.06616429515148944,
+            "false_alerts": 812,
+            "false_alerts_per_100": 7.054735013032146,
+            "labeled": 11510,
+            "late": 2932,
+            "log_loss": 0.5641949610012361,
+            "true_alerts": 432
+          }
+        },
+        "ORD": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.19784849311824826,
+            "ece_10": 0.06805560853746298,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.5817603740229595,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 10793,
+            "alerts_per_100": 71.13293350029657,
+            "brier": 0.2483170940772735,
+            "ece_10": 0.18809806579218835,
+            "false_alerts": 7878,
+            "false_alerts_per_100": 51.92117577275423,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.6949468489950144,
+            "true_alerts": 2915
+          },
+          "staged": {
+            "alerts": 689,
+            "alerts_per_100": 4.5409609174191,
+            "brier": 0.19933065295191518,
+            "ece_10": 0.06861100411216038,
+            "false_alerts": 463,
+            "false_alerts_per_100": 3.0514730112700192,
+            "labeled": 15173,
+            "late": 4353,
+            "log_loss": 0.5850731377703707,
+            "true_alerts": 226
+          }
+        },
+        "SFO": {
+          "historical": {
+            "alerts": 0,
+            "alerts_per_100": 0.0,
+            "brier": 0.17217992808970192,
+            "ece_10": 0.029486171130804477,
+            "false_alerts": 0,
+            "false_alerts_per_100": 0.0,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.5246559383028251,
+            "true_alerts": 0
+          },
+          "immediate": {
+            "alerts": 9512,
+            "alerts_per_100": 63.164884786506406,
+            "brier": 0.2992336407082874,
+            "ece_10": 0.2899731667055973,
+            "false_alerts": 7277,
+            "false_alerts_per_100": 48.32326183677535,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.8231116305394055,
+            "true_alerts": 2235
+          },
+          "staged": {
+            "alerts": 14,
+            "alerts_per_100": 0.0929676605352281,
+            "brier": 0.17229184536905212,
+            "ece_10": 0.029524932058786084,
+            "false_alerts": 10,
+            "false_alerts_per_100": 0.06640547181087722,
+            "labeled": 15059,
+            "late": 3418,
+            "log_loss": 0.524983191177548,
+            "true_alerts": 4
+          }
+        },
+        "all": {
+          "historical": {
+            "alerts": 4652,
+            "alerts_per_100": 5.372941257998198,
+            "brier": 0.18896006026820134,
+            "ece_10": 0.0343251637425149,
+            "false_alerts": 2609,
+            "false_alerts_per_100": 3.01332840544224,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.5618658368004759,
+            "true_alerts": 2043
+          },
+          "immediate": {
+            "alerts": 71100,
+            "alerts_per_100": 82.11868517705759,
+            "brier": 0.27986063556708146,
+            "ece_10": 0.269240138740078,
+            "false_alerts": 51247,
+            "false_alerts_per_100": 59.188976923609985,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.7674145085069958,
+            "true_alerts": 19853
+          },
+          "staged": {
+            "alerts": 9269,
+            "alerts_per_100": 10.705458409369154,
+            "brier": 0.19089056804760082,
+            "ece_10": 0.03941632490378975,
+            "false_alerts": 5642,
+            "false_alerts_per_100": 6.516365988311659,
+            "labeled": 86582,
+            "late": 23268,
+            "log_loss": 0.5658896553993679,
+            "true_alerts": 3627
+          }
+        }
+      }
+    }
+  ]
+}
