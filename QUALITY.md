@@ -12,3 +12,5 @@
 | Independent verification | Vectorized reconstruction of every daily release gate and every served prediction in the primary lag setting |
 | Decision uncertainty | Paired bootstrap over 92 dates, disaggregated airport comparisons, interval and point estimates |
 | Reproduction and use | Complete retraining and replay, two Python versions, HTTP schema checks, staged routing and measured loopback service latency |
+
+The cross-platform refit compares every flight ID, timestamp, label, baseline probability, assignment, release action and exposure count exactly. Fitted probability differences are printed and must stay within 0.00001 (0.001 percentage points). The native-to-JSON port of a given fit has a separate tolerance of 1e-11.

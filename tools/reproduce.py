@@ -16,17 +16,17 @@ from tools.train import freeze
 from tools.verify import check
 
 
-def equivalent(a, b):
+def equivalent(a, b, *, atol=2e-6):
     if isinstance(a, dict):
         assert set(a) == set(b)
         for k in a:
-            equivalent(a[k], b[k])
+            equivalent(a[k], b[k], atol=atol)
     elif isinstance(a, list):
         assert len(a) == len(b)
         for x, y in zip(a, b, strict=True):
-            equivalent(x, y)
-    elif isinstance(a, (int, float)):
-        assert np.isclose(a, b, atol=2e-6, rtol=1e-7), (a, b)
+            equivalent(x, y, atol=atol)
+    elif isinstance(a, float):
+        assert np.isclose(a, b, atol=atol, rtol=1e-7), (a, b)
     else:
         assert a == b
 
@@ -37,10 +37,16 @@ def compare_files(ref, out):
         b = pd.read_csv(out / name)
         assert list(a) == list(b) and len(a) == len(b)
         for col in a:
-            if pd.api.types.is_numeric_dtype(a[col]):
-                assert np.allclose(
-                    a[col], b[col], atol=3e-7, rtol=1.0e-10, equal_nan=True
-                ), (name, col)
+            if col in {"challenger", "served_probability", "paired_brier_delta"}:
+                # Independent fits on ARM and x86 can converge to slightly
+                # different coefficients. Operational decisions must match exactly.
+                worst = (a[col] - b[col]).abs().max()
+                print(f"{name}/{col}: largest absolute difference {worst:.3g}")
+                assert np.allclose(a[col], b[col], atol=1e-5, rtol=0, equal_nan=True), (
+                    name,
+                    col,
+                    worst,
+                )
             else:
                 assert a[col].equals(b[col]), (name, col)
     equivalent(
@@ -64,6 +70,7 @@ def reproduce():
             equivalent(
                 json.loads((base / "artifacts/model.json").read_text()),
                 json.loads(model.read_text()),
+                atol=1e-5,
             )
             shock = (
                 int(datetime(2024, 11, 15, tzinfo=UTC).timestamp() // 60)
