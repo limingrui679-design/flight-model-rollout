@@ -13,3 +13,7 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r comparisons/requirements.txt
       - run: python -m comparisons.check
+      - name: Compare deployment policies at explicit costs of missed delay alerts
+        run: |
+          python -m comparisons.alert_cost > "$RUNNER_TEMP/comparison.csv"
+          diff -u comparisons/alert-cost.csv "$RUNNER_TEMP/comparison.csv"

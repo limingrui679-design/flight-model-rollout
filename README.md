@@ -19,6 +19,12 @@ The initial model fit annual calendar terms using four months of training. We re
 
 In a separate **deliberately injected** Chicago O’Hare incident, 30-minute reporting latency led to a rollback after 24 hours and 121 altered predictions served. With a one-day reporting lag, rollback took 48 hours and 233 altered predictions were served. Historical results and incident results have separate output records. A simultaneous adverse signal also occurred in the ordinary November replay; the first alarm unique to the injected trace arrived after 48 hours at the 30-minute lag.
 
+## Which forecast should trigger a delay alert?
+
+The out-of-time replay assigns a cost to missing a delay relative to a false alert, then applies the same corresponding probability threshold to the frozen baseline, challenger and served forecasts. Resampling whole flight dates in pairs preserves the common traffic exposure across policies.
+
+On 63,226 completed flights over 92 dates, at equal costs the challenger incurred 6.02 additional cost units per 100 flights versus the baseline. When a missed delay cost four false alerts, the challenger saved 2.72 units per 100 flights (paired 95% interval 1.21–4.10 saved). At a nine-to-one cost ratio its loss again exceeded the baseline. These scenarios use observed delays and hypothetical alert costs. [All thresholds and policies](comparisons/alert-cost.csv) · [Decision-loss replay](comparisons/alert_cost.py)
+
 ## Run the service
 
 ```sh

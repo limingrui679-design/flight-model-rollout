@@ -1,0 +1,13 @@
+miss_to_false_alert_cost,decision_threshold,policy,flight_dates,completed_flights,cost_per_100,delta_vs_baseline_per_100,date_bootstrap_low,date_bootstrap_high
+1,0.500,baseline,92,63226,17.8708,0.0000,0.0000,0.0000
+1,0.500,challenger,92,63226,23.8905,6.0197,5.3400,6.6578
+1,0.500,served_probability,92,63226,18.0132,0.1423,0.0425,0.2461
+2,0.333,baseline,92,63226,38.4114,0.0000,0.0000,0.0000
+2,0.333,challenger,92,63226,42.2896,3.8782,2.3941,5.3223
+2,0.333,served_probability,92,63226,38.3782,-0.0332,-0.5378,0.4050
+4,0.200,baseline,92,63226,70.7510,0.0000,0.0000,0.0000
+4,0.200,challenger,92,63226,68.0274,-2.7236,-4.0997,-1.2057
+4,0.200,served_probability,92,63226,69.6138,-1.1372,-1.7222,-0.5903
+9,0.100,baseline,92,63226,82.1292,0.0000,0.0000,0.0000
+9,0.100,challenger,92,63226,86.7191,4.5899,2.5221,6.7814
+9,0.100,served_probability,92,63226,82.2304,0.1012,-0.3628,0.6218
