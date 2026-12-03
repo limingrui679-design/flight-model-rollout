@@ -8,6 +8,8 @@ A release team must decide whether to activate a new delay model before all of y
 
 ![O'Hare challenger exposure in the fourth-quarter replay and deliberately impaired scenario](confirmation/results/ord-rollout.png)
 
+The Q4 loss table includes two constant actions on the same 63,226 completed flights over 92 dates. At a missed-delay cost twice the false-alert cost, the lowest observed loss came from issuing no alerts (35.74 units per 100 flights), compared with 38.41 for the baseline and 42.29 for the challenger. At a ratio of four, the challenger scored 68.03 against 71.48 for no alerts and 82.13 for alerting on all flights. These are scenario losses under specified costs. [Constant actions in the delay-alert cost comparison](comparisons/alert-cost.csv)
+
 ## How the challenger earned or lost traffic
 
 | Observed period | Completed flights | Baseline Brier | Immediate challenger | Staged rollout |

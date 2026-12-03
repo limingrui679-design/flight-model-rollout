@@ -19,7 +19,8 @@ def loss(probability, delayed, missed_cost):
 
 
 def main():
-    daily = defaultdict(lambda: np.zeros((4, 4), dtype=int))
+    policies = (*MODELS, "never_alert", "always_alert")
+    daily = defaultdict(lambda: np.zeros((4, 1 + len(policies)), dtype=int))
     costs = (1, 2, 4, 9)
     with gzip.open(ROOT / "confirmation/results/predictions.csv.gz", "rt") as stream:
         for row in csv.DictReader(stream):
@@ -27,10 +28,11 @@ def main():
                 continue
             by_cost = daily[row["flight_id"].split("|")[0]]
             delayed = int(row["delay15"])
+            probabilities = [*(float(row[model]) for model in MODELS), 0.0, 1.0]
             for i, ratio in enumerate(costs):
                 by_cost[i, 0] += 1
-                for j, model in enumerate(MODELS, start=1):
-                    by_cost[i, j] += loss(float(row[model]), delayed, ratio)
+                for j, probability in enumerate(probabilities, start=1):
+                    by_cost[i, j] += loss(probability, delayed, ratio)
     days = np.stack([daily[day] for day in sorted(daily)])
     # Paired resampling keeps the same whole flight dates for each policy.
     rng = np.random.default_rng(42017)
@@ -49,18 +51,31 @@ def main():
             "delta_vs_baseline_per_100",
             "date_bootstrap_low",
             "date_bootstrap_high",
+            "delta_vs_never_alert_per_100",
+            "never_alert_low",
+            "never_alert_high",
+            "delta_vs_always_alert_per_100",
+            "always_alert_low",
+            "always_alert_high",
         )
     )
     for i, (ratio, row) in enumerate(zip(costs, totals, strict=True)):
-        for j, model in enumerate(MODELS, start=1):
-            diff = 100 * (sampled[:, i, j] - sampled[:, i, 1]) / sampled[:, i, 0]
-            low, high = np.quantile(diff, [0.025, 0.975])
-            values = (
-                100 * row[j] / row[0],
-                100 * (row[j] - row[1]) / row[0],
-                low,
-                high,
+        # The misses under silence and false alerts under universal alerts
+        # exhaust the completed cohort, independently of either prediction model.
+        if row[-2] % ratio or row[-2] // ratio + row[-1] != row[0]:
+            raise ValueError(
+                "Constant-policy losses do not reconcile with observed labels"
             )
+        for j, model in enumerate(policies, start=1):
+            values = [100 * row[j] / row[0]]
+            for reference in (1, len(policies) - 1, len(policies)):
+                diff = (
+                    100
+                    * (sampled[:, i, j] - sampled[:, i, reference])
+                    / sampled[:, i, 0]
+                )
+                low, high = np.quantile(diff, [0.025, 0.975])
+                values.extend((100 * (row[j] - row[reference]) / row[0], low, high))
             out.writerow(
                 (
                     ratio,

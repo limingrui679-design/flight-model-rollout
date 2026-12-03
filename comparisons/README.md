@@ -25,3 +25,7 @@ Rebuild the [published results](alert-cost.csv) from the repository root.
 ```sh
 python -m comparisons.alert_cost
 ```
+
+### Constant actions in the delay-alert cost comparison
+
+The Q4 loss table includes two constant actions on the same 63,226 completed flights over 92 dates. At a missed-delay cost twice the false-alert cost, the lowest observed loss came from issuing no alerts (35.74 units per 100 flights), compared with 38.41 for the baseline and 42.29 for the challenger. At a ratio of four, the challenger scored 68.03 against 71.48 for no alerts and 82.13 for alerting on all flights. At a cost ratio of four the challenger saved 3.46 units per 100 relative to silence, with a paired 95% date-bootstrap interval ranging from a saving of 9.56 to an increase of 1.97. The advantage over blanket alerts was 14.10 units (95% interval for savings 11.34–16.70). These are scenario losses under specified costs. [Measured table](alert-cost.csv) · [Reproduction code](alert_cost.py)
