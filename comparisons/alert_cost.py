@@ -51,6 +51,12 @@ def main():
             "delta_vs_baseline_per_100",
             "date_bootstrap_low",
             "date_bootstrap_high",
+            "delta_vs_never_alert_per_100",
+            "never_alert_low",
+            "never_alert_high",
+            "delta_vs_always_alert_per_100",
+            "always_alert_low",
+            "always_alert_high",
         )
     )
     for i, (ratio, row) in enumerate(zip(costs, totals, strict=True)):
@@ -61,14 +67,15 @@ def main():
                 "Constant-policy losses do not reconcile with observed labels"
             )
         for j, model in enumerate(policies, start=1):
-            diff = 100 * (sampled[:, i, j] - sampled[:, i, 1]) / sampled[:, i, 0]
-            low, high = np.quantile(diff, [0.025, 0.975])
-            values = (
-                100 * row[j] / row[0],
-                100 * (row[j] - row[1]) / row[0],
-                low,
-                high,
-            )
+            values = [100 * row[j] / row[0]]
+            for reference in (1, len(policies) - 1, len(policies)):
+                diff = (
+                    100
+                    * (sampled[:, i, j] - sampled[:, i, reference])
+                    / sampled[:, i, 0]
+                )
+                low, high = np.quantile(diff, [0.025, 0.975])
+                values.extend((100 * (row[j] - row[reference]) / row[0], low, high))
             out.writerow(
                 (
                     ratio,
