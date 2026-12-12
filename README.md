@@ -1,5 +1,18 @@
 # Flight Model Rollout
 
+**[Live Demo · Release desk](https://flight-rollout.limingrui2.chatgpt.site/#release)**  ·  [Source](product/public/)  ·  [Architecture & walkthrough](product/README.md)  ·  [Test runs](https://github.com/limingrui679-design/flight-model-rollout/actions/workflows/product.yml)
+
+Divide a fixed number of daily alerts across six airports. Reveal the delays and trace which flights changed sides.
+
+<details>
+<summary>Preview on desktop and mobile</summary>
+
+[![Flight Model Rollout · Release desk on desktop](product/screens/desktop.png)](https://flight-rollout.limingrui2.chatgpt.site/#release)
+
+[Mobile view](product/screens/mobile.png) · [Reproduce these results](product/README.md#verification)
+
+</details>
+
 A flight-operations desk can flag only a fraction of tomorrow's schedule. Should it pool alert slots across airports or reserve a share for each origin? This project compares frozen delay forecasts on **63,778 scheduled flights**, alongside a runnable model service and point-in-time release gates. [Open the alert desk →](https://limingrui679-design.github.io/flight-model-rollout/)
 
 [![Delays captured under two equal-budget allocation rules. The challenger catches 1,435 delays under a shared budget and 1,716 using airport quotas.](comparisons/alert-capacity.png)](https://limingrui679-design.github.io/flight-model-rollout/)

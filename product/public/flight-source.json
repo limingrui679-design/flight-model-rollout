@@ -1,0 +1,231 @@
+{
+  "source": "U.S. DOT Bureau of Transportation Statistics, Reporting Carrier On-Time Performance",
+  "repository": "https://github.com/limingrui679-design/flight-model-rollout/tree/7e5a78044f94c179537437f21494b469e6791501",
+  "upstream": {
+    "2024-01": {
+      "bytes": 27573265,
+      "members": [
+        "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_1.csv",
+        "readme.html"
+      ],
+      "sha256": "fe089b45523f9d4ac0ccd0e176a543d274e914ee5ae5bd384dbaafc7dc06ebfd",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_1.zip"
+    },
+    "2024-02": {
+      "bytes": 25086854,
+      "members": [
+        "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_2.csv",
+        "readme.html"
+      ],
+      "sha256": "8463683d100504a97847497d2f2281008fd9add9639bf7436a9747032df15f9a",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_2.zip"
+    },
+    "2024-03": {
+      "bytes": 29313663,
+      "members": [
+        "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_3.csv",
+        "readme.html"
+      ],
+      "sha256": "e2c5021406f480e813a52a2ed795c251eb1169613da6a416daf88236db8c9013",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_3.zip"
+    },
+    "2024-04": {
+      "bytes": 28540589,
+      "members": [
+        "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_4.csv",
+        "readme.html"
+      ],
+      "sha256": "d8b1e88626a7375d351962917fe5ec132660c1636dc8b91f778627c769e0e15a",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_4.zip"
+    },
+    "2024-05": {
+      "bytes": 31139902,
+      "members": [
+        "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_5.csv",
+        "readme.html"
+      ],
+      "sha256": "03e4ae26c2d1247de02d0b9a4d87160f8021718abf475a1421de9c45b7d68b04",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_5.zip"
+    },
+    "2024-06": {
+      "bytes": 31226761,
+      "members": [
+        "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_6.csv",
+        "readme.html"
+      ],
+      "sha256": "4f329439fd6892aaf89b32908191b2a007e70f775e2551181a22e704ef28a0ab",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_6.zip"
+    },
+    "2024-07": {
+      "bytes": 34427174,
+      "members": [
+        "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_7.csv",
+        "readme.html"
+      ],
+      "sha256": "4d992fee134137b3fa43094d7e8cf4a8e6feaa6a422cffb4063f1ed6c7f3f731",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_7.zip"
+    },
+    "2024-08": {
+      "bytes": 30854511,
+      "members": [
+        "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_8.csv",
+        "readme.html"
+      ],
+      "sha256": "58d651379af90cc44635657e95fe098567ff954046aec21d6d2cd18424a317f9",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_8.zip"
+    },
+    "2024-09": {
+      "bytes": 28433978,
+      "members": [
+        "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_9.csv",
+        "readme.html"
+      ],
+      "sha256": "c0df7503b0050ca46099dab1edfffa33464a0a1031ad712c542af6a4ecece24c",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_9.zip"
+    },
+    "2024-10": {
+      "bytes": 29418453,
+      "members": [
+        "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_10.csv",
+        "readme.html"
+      ],
+      "sha256": "a417136d6c1663736437dfeeacefa5b93b82e9db322c863c2f57b19bdd3f04fb",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_10.zip"
+    },
+    "2024-11": {
+      "bytes": 28149354,
+      "members": [
+        "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_11.csv",
+        "readme.html"
+      ],
+      "sha256": "26b6e89e7c1f66163a412380c743c648eb470a9017074de4efbd209f1e09860a",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_11.zip"
+    },
+    "2024-12": {
+      "bytes": 30150370,
+      "members": [
+        "On_Time_Reporting_Carrier_On_Time_Performance_(1987_present)_2024_12.csv",
+        "readme.html"
+      ],
+      "sha256": "a324577aa76d1f0aa36239f8010b6b5270fea0ff5ac846177753b76a42c5d01c",
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2024_12.zip"
+    },
+    "2025-01": {
+      "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_1.zip",
+      "sha256": "868387dcedaef1b8d8392e608e642219fde50d594c3cf2094aec858167629ccf"
+    }
+  },
+  "repository_sha256": {
+    "results/predictions.csv.gz": "7139309ffe5cf8cdd3e64efda5fd54ad3ea8af87c49dd58789f41278f4b4ec89",
+    "results/gates.csv": "30469fd77146411dae2ede6a4f239e45d5231cfe3d6bd1bfd3c4ba7cfeb05717",
+    "confirmation/results/predictions.csv.gz": "c247b35bbeb4d582f420e476df326049067ad4a615aa02baeaac48dd30cf389d",
+    "confirmation/results/gates.csv": "8839c4484df3b2a2e401ca891e4816c10b8da2ca34f34cdbb6d2fa3cce3a23f0",
+    "confirmation/artifacts/model.json": "96520a640ea581bce863d07d0678ecb62f51a23ef1e785ac548fe51992013b18",
+    "data/january-2025/flights.csv.gz": "59f35be798bafc04c190497803d749d907e292734c20148b1a180e2ccdf07fbd"
+  },
+  "assets": [
+    {
+      "month": "2024-06",
+      "scheduled": 21506,
+      "completed": 21221,
+      "delays": 6437,
+      "cancelled": 202,
+      "diverted": 83,
+      "inconsistent": 0,
+      "file": "bts-2024-06.json",
+      "sha256": "7b2000ea180a39c385aa73957721e189349960b0ac0ccc7765ad619e12d985dd",
+      "bytes": 833553
+    },
+    {
+      "month": "2024-07",
+      "scheduled": 22719,
+      "completed": 21932,
+      "delays": 7197,
+      "cancelled": 706,
+      "diverted": 80,
+      "inconsistent": 1,
+      "file": "bts-2024-07.json",
+      "sha256": "ff6b5f34399b6e026440e31d69c5fbe06181a903d4633e17f435bd732e51baeb",
+      "bytes": 881939
+    },
+    {
+      "month": "2024-08",
+      "scheduled": 22393,
+      "completed": 22003,
+      "delays": 5951,
+      "cancelled": 332,
+      "diverted": 58,
+      "inconsistent": 0,
+      "file": "bts-2024-08.json",
+      "sha256": "cfcf876b761b69176749310352edcd71b1e6380fd62adcf58cc71053063370cf",
+      "bytes": 865044
+    },
+    {
+      "month": "2024-09",
+      "scheduled": 21511,
+      "completed": 21426,
+      "delays": 3683,
+      "cancelled": 56,
+      "diverted": 29,
+      "inconsistent": 0,
+      "file": "bts-2024-09.json",
+      "sha256": "e4b0938baa9601cd5d15777c871723ff4c7333c8f0c4c28cece4d60da1325780",
+      "bytes": 829517
+    },
+    {
+      "month": "2024-10",
+      "scheduled": 22107,
+      "completed": 21895,
+      "delays": 2999,
+      "cancelled": 198,
+      "diverted": 14,
+      "inconsistent": 0,
+      "file": "bts-2024-10.json",
+      "sha256": "36ea8665c10e758d3729d431e0ee92f9bb7062afbc1b6d77ac33480a382a4d5b",
+      "bytes": 848515
+    },
+    {
+      "month": "2024-11",
+      "scheduled": 20671,
+      "completed": 20506,
+      "delays": 3867,
+      "cancelled": 132,
+      "diverted": 33,
+      "inconsistent": 0,
+      "file": "bts-2024-11.json",
+      "sha256": "94505a96dff42aa48afddfe95258c5cfcfcb8063bae94e1de7b2327cab38a7aa",
+      "bytes": 802129
+    },
+    {
+      "month": "2024-12",
+      "scheduled": 21000,
+      "completed": 20825,
+      "delays": 4433,
+      "cancelled": 127,
+      "diverted": 48,
+      "inconsistent": 0,
+      "file": "bts-2024-12.json",
+      "sha256": "c15ddfd689a0e9c3aee2d64291eb4b683bc082a0ce14f78a5e3f0dfc979bd379",
+      "bytes": 826592
+    },
+    {
+      "month": "2025-01",
+      "scheduled": 19131,
+      "completed": 18598,
+      "delays": 3708,
+      "cancelled": 501,
+      "diverted": 32,
+      "inconsistent": 0,
+      "file": "bts-2025-01.json",
+      "sha256": "4a2fa7ddac3ada379030c223e514987fe112c1e4a704174080efdc8e1d1f593d",
+      "bytes": 748344
+    }
+  ],
+  "transformations": [
+    "June through September use original model scores and gates. October through December use the revised challenger and new gates. January uses the frozen revised challenger with a fresh gate in shadow on January 1.",
+    "The historical 30-minute simulated reporting lag drives staged decisions. Each UTC review uses at least 150 completed labels from the past seven days for promotion or rollback.",
+    "A delay means a completed arrival at least 15 minutes late. Cancellations, diversions and clock errors remain scheduled with no completed outcome.",
+    "Daily arrays are ordered by SHA-256 of alert-desk-v1| plus flight key, then flight key. SHA-256 of the key alone sets a separate rollout bucket. Scores are preserved to ten decimal places.",
+    "This retrospective allocation exercise changes alert selections only. It cannot estimate passenger delays prevented or cash savings."
+  ]
+}

@@ -1,0 +1,160 @@
+:root {
+  --ink: #09293c;
+  --nav: white;
+  --head: #091f30;
+  --muted: #466174;
+  --line: #c8d6df;
+  --accent: #006e7b;
+  --pale: #d9eff1;
+  --bg: #f0f5f8;
+  --radius: 7px;
+  --max: 1250px;
+}
+#nav .active {
+  color: #65e3ed;
+  border-color: #65e3ed;
+}
+.identity {
+  letter-spacing: -0.04em;
+}
+#nav .ops button {
+  color: #eefbff;
+  background: transparent;
+  border-color: #4c6a7d;
+}
+h1 {
+  letter-spacing: -0.055em;
+}
+.tools {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0 auto 1rem;
+  gap: 0.8rem;
+  background: #fff;
+  padding: 1rem 1.3rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.tools h2 {
+  margin: 0;
+}
+.tools label {
+  flex-grow: 1;
+  max-width: 260px;
+}
+.flightgrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(376px, 1fr);
+  gap: 1rem;
+}
+.atc {
+  background: var(--head);
+  color: #e4ffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.7rem;
+}
+.atc small {
+  color: #b9d1df;
+}
+.atc .chart text {
+  font: 600 14px var(--mono);
+  fill: white;
+}
+.atc [role="button"] {
+  cursor: pointer;
+}
+.atc [role="button"]:hover circle {
+  stroke: #ffc459;
+}
+.atc .route {
+  fill: none;
+  stroke: #7fdbed;
+  stroke-dasharray: 5 5;
+  stroke-width: 1.6;
+  animation: fly 9s linear infinite;
+}
+@keyframes fly {
+  to {
+    stroke-dashoffset: -120;
+  }
+}
+.ports button {
+  flex: 1;
+  background: #1c394e;
+  border-color: #456578;
+  font-family: var(--mono);
+}
+.ports button.chosen {
+  background: #ffbe59;
+  color: #0c2130;
+}
+.dates {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+.dates input {
+  padding: 0.38rem;
+  font-size: 0.95rem;
+  min-width: 0;
+}
+.stack .apart h2 {
+  margin: 0;
+}
+.stack {
+  min-width: 0;
+}
+#result {
+  margin-top: 1.1rem;
+  scroll-margin: 1rem;
+}
+.gates {
+  max-height: 510px;
+}
+.gates thead {
+  position: sticky;
+  top: 0;
+  background: white;
+}
+.intro p {
+  max-width: 76ch;
+}
+@media (max-width: 955px) {
+  .flightgrid {
+    grid-template-columns: 1fr;
+  }
+  .tools {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .ports button {
+    padding: 0.5rem;
+  }
+  .atc .chart {
+    max-width: 600px;
+    align-self: center;
+  }
+}
+@media (max-width: 560px) {
+  .tools {
+    display: flex;
+    padding: 0.8rem;
+  }
+  .tools .seg button {
+    font-size: 0.88rem;
+  }
+  .dates {
+    grid-template-columns: 1fr;
+  }
+  .atc .chart text {
+    font-size: 16px;
+  }
+  .ports {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

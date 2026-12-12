@@ -1,0 +1,73 @@
+# Flight Model Rollout · Interactive edition
+
+[Release desk](https://flight-rollout.limingrui2.chatgpt.site/#release)  ·  [Alert ledger](https://flight-rollout.limingrui2.chatgpt.site/#audit)  ·  [Calibration](https://flight-rollout.limingrui2.chatgpt.site/#calibration)
+
+Divide a fixed number of daily alerts across six airports. Reveal the delays and trace which flights changed sides.
+
+[![Release desk · desktop screenshot](screens/desktop.png)](https://flight-rollout.limingrui2.chatgpt.site/#release)
+
+## Try it
+
+Use 10% daily capacity in the Q4 replay. With the same 6,331 alert slots, the challenger captures 258 additional delays under airport quotas and 52 fewer under one pooled queue. Inspect the alert ledger to see which flights account for the reversal.
+
+The counts describe alternative alert allocations on historical forecasts. Delays captured measure selection performance. The experiment leaves actual aircraft operations unchanged.
+
+<details>
+<summary>Mobile view</summary>
+
+<a href="https://flight-rollout.limingrui2.chatgpt.site/#release"><img src="screens/mobile.png" alt="Release desk on a phone" width="315"></a>
+
+</details>
+
+## Architecture
+
+```mermaid
+flowchart TD
+  A["Eight months of flight forecasts"] --> B["Set capacity and rollout policy"]
+  B --> C["Match selected flights to delayed labels"]
+  C --> D["Audit changed alerts and calibration"]
+  D --> E["Save locally, compare runs or export JSON"]
+```
+
+| Component | Responsibility |
+| --- | --- |
+| [Release manifest](release.json) | Maps each experiment to its research revision and records SHA-256 for every publicly served file. |
+| [Engine](public/flight.js) | Runs the calculations used in the experiment. |
+| [Screen logic](public/app.js) | Maps input and scenario selections to the results shown on screen. |
+| [Browser controls](public/studio.js) | Handles navigation, reset, local run history, comparisons, source links and export. |
+| [Interaction tests](exercise.cjs) | Exercises this product’s controls and checks exported values. |
+
+Open the [entry view](https://flight-rollout.limingrui2.chatgpt.site/#release) and change one setting. Use **Save** to keep a run in this browser, then **Compare** to inspect a second configuration. **Export report** downloads settings, results and research revisions. The header’s **GitHub** link follows the active experiment.
+
+## Verification
+
+Tests scan 171,038 flights over 245 days, match 48 archived comparisons and run 42 calibration and exposure checks. Replaying January with rollback on day one must reduce the challenger difference to zero.
+
+[Algorithm checks](test.mjs) · [Technical notes](METHODS.md) · [Browser checks](browser.cjs) · [GitHub Actions](https://github.com/limingrui679-design/flight-model-rollout/actions/workflows/product.yml)
+
+From the repository root, start the app with the Python standard library. Serve the public directory only.
+
+```sh
+python3 -m http.server 8080 --bind 127.0.0.1 --directory product/public
+```
+
+Open [the local experiment](http://127.0.0.1:8080/#release). The static site runs without an application server. For verification use Node.js 22 or later and Chrome in a separate terminal.
+
+```sh
+cd product
+npm test
+npm ci --ignore-scripts --no-audit --no-fund
+npm run test:browser
+```
+
+`npm test` works offline with the checked-in references. Browser tests launch a temporary loopback server, check five widths from 320 to 1,440 pixels and open each tab in a fresh 414-pixel context. They exercise exports, saved runs and repository links. The [workflow](../.github/workflows/product.yml) runs on pull requests and pushes to `main`. Run `npm run verify:live` after deployment to repeat the browser checks and compare every published file with this snapshot.
+
+## Rebuild the research inputs
+
+The full release is already in [public/](public/). To regenerate research data, run `python3 restore.py` from this directory in a clean working copy. It checks out the revisions below into the ignored `.inputs/` directory, using the local Git object store when possible. Additional repositories or missing revisions require access to GitHub.
+
+- [flight-model-rollout at `7e5a7804`](https://github.com/limingrui679-design/flight-model-rollout/tree/7e5a78044f94c179537437f21494b469e6791501)
+
+Run `python3 -B build.py` with Python 3.11+ to regenerate the monthly ledgers and verify their original row order.
+
+Review any regenerated data and reference changes before running `npm run record`. Rerun both local checks before publishing the contents of `public/`. The checksum file identifies the release under test. Updating it does not publish a site.
