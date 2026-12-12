@@ -1,7 +1,113 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Compare delay-alert rankings on a fixed schedule of US flights."><title>Delay alert desk · Flight Model Rollout</title><link rel="stylesheet" href="style.css"></head><body><header><b>Flight Model Rollout</b><nav><a href="scorecards/">Model scorecards</a><a href="https://github.com/limingrui679-design/flight-model-rollout">Repository ↗</a></nav></header>
-<main><section class="hero"><div><p class="eyebrow">US flight operations / Q4 2024</p><h1>Which flights get an alert?</h1><p>A desk with a fixed number of alerts must choose which flights to flag. Compare two frozen forecasts and a shuffled control on the same daily roster.</p></div><aside><small>Scheduled flights</small><strong>63,778</strong><div>92 service dates <span>Oct — Dec</span></div></aside></section>
-<section class="board"><div class="heading"><h2>Alert desk</h2><div class="inputs"><label>Daily capacity<select id="cap"><option value="5">5%</option><option value="10" selected>10%</option><option value="20">20%</option></select></label><label>Distribution<select id="scope"><option value="airport">Airport quotas</option><option value="pooled">Shared across airports</option></select></label></div></div>
-<p id="budget" class="context">Loading flight records…</p><div class="key"><i class="hit"></i>Delay captured <i class="false"></i>False alert <i class="unknown"></i>Incomplete</div><div id="rows" role="group" aria-label="Model alert outcomes"></div></section>
-<section class="detail" aria-live="polite"><div><small>Selected ranking</small><h3 id="selected">—</h3></div><div><small>Delays captured</small><strong id="count">—</strong></div><div><small>Recall of all delays</small><strong id="recall">—</strong></div><div><small>Hits per 100 slots</small><strong id="yield">—</strong></div></section>
-<p id="contrast"></p><details><summary>View exact alert counts</summary><div class="scroll"><table><thead><tr><th>Ranking</th><th>Alert slots</th><th>Delays</th><th>False alerts</th><th>Incomplete</th></tr></thead><tbody id="table"></tbody></table></div></details>
-<footer><p>Archived US Bureau of Transportation Statistics schedules and outcomes. A delay is an arrival at least 15 minutes late. Capacity and allocations are simulated.</p><nav><a href="alert-capacity.csv">Download data ↓</a><a href="https://github.com/limingrui679-design/flight-model-rollout/blob/main/CONFIRMATION.md">Evaluation design ↗</a></nav></footer><p id="status" role="status"></p></main><script src="app.js" defer></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Compare delay-alert rankings on a fixed schedule of US flights."
+    />
+    <title>Delay alert desk · Flight Model Rollout</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <b>Flight Model Rollout</b>
+      <nav>
+        <a href="scorecards/">Model scorecards</a
+        ><a href="https://github.com/limingrui679-design/flight-model-rollout"
+          >Repository ↗</a
+        >
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">US flight operations / Q4 2024</p>
+          <h1>Which flights get an alert?</h1>
+          <p>
+            A desk with a fixed number of alerts must choose which flights to
+            flag. Compare two frozen forecasts and a shuffled control on the
+            same daily roster.
+          </p>
+        </div>
+        <aside>
+          <small>Scheduled flights</small><strong>63,778</strong>
+          <div>92 service dates <span>Oct — Dec</span></div>
+        </aside>
+      </section>
+      <section class="board">
+        <div class="heading">
+          <h2>Alert desk</h2>
+          <div class="inputs">
+            <label
+              >Daily capacity<select id="cap">
+                <option value="5">5%</option>
+                <option value="10" selected>10%</option>
+                <option value="20">20%</option>
+              </select></label
+            ><label
+              >Distribution<select id="scope">
+                <option value="airport">Airport quotas</option>
+                <option value="pooled">Shared across airports</option>
+              </select></label
+            >
+          </div>
+        </div>
+        <p id="budget" class="context">Loading flight records…</p>
+        <div class="key">
+          <i class="hit"></i>Delay captured <i class="false"></i>False alert
+          <i class="unknown"></i>Incomplete
+        </div>
+        <div id="rows" role="group" aria-label="Model alert outcomes"></div>
+      </section>
+      <section class="detail" aria-live="polite">
+        <div>
+          <small>Selected ranking</small>
+          <h3 id="selected">—</h3>
+        </div>
+        <div><small>Delays captured</small><strong id="count">—</strong></div>
+        <div>
+          <small>Recall of all delays</small><strong id="recall">—</strong>
+        </div>
+        <div>
+          <small>Hits per 100 slots</small><strong id="yield">—</strong>
+        </div>
+      </section>
+      <p id="contrast"></p>
+      <details>
+        <summary>View exact alert counts</summary>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Ranking</th>
+                <th>Alert slots</th>
+                <th>Delays</th>
+                <th>False alerts</th>
+                <th>Incomplete</th>
+              </tr>
+            </thead>
+            <tbody id="table"></tbody>
+          </table>
+        </div>
+      </details>
+      <footer>
+        <p>
+          Archived US Bureau of Transportation Statistics schedules and
+          outcomes. A delay is an arrival at least 15 minutes late. Capacity and
+          allocations are simulated.
+        </p>
+        <nav>
+          <a href="alert-capacity.csv">Download data ↓</a
+          ><a
+            href="https://github.com/limingrui679-design/flight-model-rollout/blob/main/CONFIRMATION.md"
+            >Evaluation design ↗</a
+          >
+        </nav>
+      </footer>
+      <p id="status" role="status"></p>
+    </main>
+    <script src="app.js" defer></script>
+  </body>
+</html>
