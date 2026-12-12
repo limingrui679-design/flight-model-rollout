@@ -160,6 +160,11 @@ select:focus-visible {
   gap: 6px;
   flex-wrap: wrap;
 }
+.key span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
 .key i {
   height: 0.65rem;
   width: 0.65rem;
