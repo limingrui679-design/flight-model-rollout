@@ -17,3 +17,8 @@ jobs:
         run: |
           python -m comparisons.alert_cost > "$RUNNER_TEMP/comparison.csv"
           diff -u comparisons/alert-cost.csv "$RUNNER_TEMP/comparison.csv"
+      - name: Replay a fixed daily delay-alert budget
+        run: |
+          python -m unittest discover -s tests
+          python -m comparisons.alert_capacity > "$RUNNER_TEMP/capacity.csv"
+          diff -u comparisons/alert-capacity.csv "$RUNNER_TEMP/capacity.csv"
