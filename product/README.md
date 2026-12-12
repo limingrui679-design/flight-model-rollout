@@ -85,3 +85,9 @@ Save a baseline in the relevant view, change one input and open **Compare**. Eac
 In the fourth quarter, airport quotas let the challenger flag 258 more delayed flights than the baseline. Pool the same 6,331 slots and it flags 52 fewer.
 
 [Open the comparison](https://flight-rollout.limingrui2.chatgpt.site/?study=airport-quotas) · [Data and method](validation/README.md) · [Recomputed results](validation/results.json)
+
+### Reopen a rollout alongside its evidence
+
+Set the release and rollback dates, change an airport share and choose the queue rule. Open **Study** and select **Copy chart and run link**. The link restores the chart and its reference line. Close the chart to inspect the saved rollout, including the active tab, airport settings, date range and outcome visibility. This lets a reviewer compare an exploratory run against the fixed historical benchmark. The chart always reports the original benchmark conditions.
+
+**Compare → Copy run link** shares just the current scenario. Saved runs stay in this browser. Invalid settings revert to the original example.

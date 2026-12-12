@@ -291,6 +291,8 @@ function layoutPlots(root) {
     plotObserver.observe(svg);
   }
 }
+// Share the current controls only. Saved comparisons remain in this browser.
+export let runFragment = () => "";
 export function start(opts) {
   const { defaults, tabs, act, render } = opts,
     id = "scenario-v1-" + cfg.key;
@@ -299,6 +301,7 @@ export function start(opts) {
     recent = [],
     run = 0,
     changed = false;
+  runFragment = () => opts.validState(S, S.tab) ? S.tab + "?s=" + encode(S) : "";
   // Treat saved runs as local input. A partial write must never break boot.
   function usable(r) {
     return (
@@ -609,7 +612,9 @@ export function start(opts) {
       return;
     }
     if (a === "_share") {
-      const link = location.href.split("#")[0] + "#" + S.tab + "?s=" + encode(S);
+      const fragment = runFragment();
+      if (!fragment) return toast("Check the run settings before copying.");
+      const link = location.origin + location.pathname + "#" + fragment;
       if (link.length > 27000) return toast("Use Export report for this large scenario.");
       dlg.close();
       try {

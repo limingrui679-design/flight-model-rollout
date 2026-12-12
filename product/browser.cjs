@@ -180,6 +180,82 @@ async function test(b, w) {
       await p.reload();
       await view("deep-link");
       A.equal(await l("nav .active").getAttribute("data-v"), tabs[1]);
+      await click("_tab", tabs[0]);
+      // Round-trip a non-default plan. The study retains its published benchmark.
+      await p.evaluate(() => {
+        Object.defineProperty(navigator, "clipboard", {
+          configurable: true,
+          value: {
+            writeText: async (v) => {
+              window.sharedRun = v;
+            },
+          },
+        });
+        history.replaceState(history.state, "", "?unrelated=omit");
+      });
+      await click("port", "JFK");
+      await click("weight", 150);
+      await click("share", 25);
+      await click("allocation", "pooled");
+      await fill("input[data-a=start]", "2024-11-03");
+      await delay();
+      await fill("input[data-a=rollback]", "2024-12-18");
+      await delay();
+      await click("reveal");
+      const run = await dl();
+      A.equal(run.state.start, "2024-11-03");
+      A.equal(run.state.rollback, "2024-12-18");
+      A.equal(run.state.allocation, "pooled");
+      A.equal(run.state.shares.JFK, 25);
+      await click("_vault");
+      await click("_share");
+      const simple = new URL(await p.evaluate(() => window.sharedRun));
+      A.equal(simple.search, "");
+      A.equal(simple.origin, new URL(url).origin);
+      A(simple.hash.startsWith("#release?s="));
+      await l("[data-study-open=head]").click();
+      await l("[data-sheet]").last().click();
+      await l("#trial-cut").press("End");
+      const target = await l("#trial-cut").inputValue();
+      await l("[data-set=copy]").click();
+      const combined = new URL(await p.evaluate(() => window.sharedRun));
+      A.equal(combined.hash, simple.hash);
+      A.deepEqual([...combined.searchParams.keys()].sort(), ["study", "target"]);
+      A.equal(combined.searchParams.get("study"), "block-length");
+      await p.goto(combined.href, { waitUntil: "domcontentloaded", timeout: 45000 });
+      await l("#validation-study").waitFor();
+      A.equal(await l("#trial-cut").inputValue(), target);
+      await p.keyboard.press("Escape");
+      await view("restored study");
+      const roundTrip = await dl();
+      A.deepEqual(roundTrip.state, run.state);
+      A.deepEqual(roundTrip.metrics, run.metrics);
+      A.deepEqual(roundTrip.results, run.results);
+      rec.linkedRun = {
+        target,
+        slots: run.results.slots,
+        delta: run.results.delta,
+        settings: run.state,
+      };
+      for (const override of [
+        { port: "ZZZ" },
+        { shares: { JFK: 101 } },
+        { start: "2024-11-31" },
+        { start: "2024-12-28" },
+        { page: -1 },
+        { extra: true },
+      ]) {
+        const code = Buffer.from(JSON.stringify({ ...run.state, ...override })).toString(
+          "base64url",
+        );
+        await p.evaluate((hash) => {
+          location.hash = hash;
+        }, "release?s=" + code);
+        await p.waitForFunction(() => document.querySelector("[data-a=start]")?.value === "");
+        await delay();
+        A.equal((await dl()).metrics.Outcome, "Hidden");
+      }
+      rec.invalidRunChecks = 6;
     }
     if (w === 1024) {
       const names = fs

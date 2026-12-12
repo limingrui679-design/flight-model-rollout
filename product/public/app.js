@@ -144,8 +144,9 @@ function outcome(s, r, alt) {
  <small>Observed delayed arrivals flagged, with no assumed impact from acting on an alert. The range assigns opposite extremes to missing labels in the two sets of changed alerts.</small></section>`;
 }
 function audit(s, r) {
-  let list = r[s.side].filter((x) => s.filter === "all" || x.origin === s.filter),
-    p = list.slice(s.page * 12, s.page * 12 + 12);
+  const list = r[s.side].filter((x) => s.filter === "all" || x.origin === s.filter);
+  if (s.page && s.page * 12 >= list.length) s.page = 0;
+  const p = list.slice(s.page * 12, s.page * 12 + 12);
   return `<div class="stack panel"><div class="apart"><h2>Which flights crossed the cutoff?</h2>${sel("Origin", "filter", s.filter, ["all", ...ports])}</div>${seg(
     "Change relative to baseline",
     "side",
@@ -214,7 +215,65 @@ const defaults = {
   filter: "all",
   page: 0,
 };
+// Run links contain only values that can be set on the release desk or ledger.
+// Reject a partial configuration as a whole instead of mixing it with defaults.
+function validState(v, tab) {
+  if (!v || typeof v !== "object" || Array.isArray(v)) return false;
+  const keys = Object.keys(defaults);
+  if (Object.keys(v).length !== keys.length || !keys.every((k) => Object.hasOwn(v, k)))
+    return false;
+  if (
+    v.tab !== tab ||
+    !["release", "audit", "calibration"].includes(tab) ||
+    !PERIODS.includes(v.period) ||
+    !ports.includes(v.port) ||
+    !["airport", "pooled"].includes(v.allocation) ||
+    !mt.includes(v.mode) ||
+    typeof v.show !== "boolean" ||
+    !Number.isInteger(v.budget) ||
+    v.budget < 1 ||
+    v.budget > 50 ||
+    !["added", "removed"].includes(v.side) ||
+    !["all", ...ports].includes(v.filter) ||
+    !Number.isSafeInteger(v.page) ||
+    v.page < 0 ||
+    v.page > 100000
+  )
+    return false;
+  for (const [map, choices] of [
+    [v.shares, [0, 25, 50, 75, 100]],
+    [v.weights, [0, 50, 100, 150, 200]],
+  ]) {
+    if (
+      !map ||
+      typeof map !== "object" ||
+      Array.isArray(map) ||
+      Object.entries(map).some(([k, n]) => !ports.includes(k) || !choices.includes(n))
+    )
+      return false;
+  }
+  const span = {
+    Q4: ["2024-10", "2024-12"],
+    Q3: ["2024-07", "2024-09"],
+    JJAS: ["2024-06", "2024-09"],
+  };
+  const [first, last] = span[v.period] || [v.period, v.period];
+  for (const day of [v.start, v.rollback]) {
+    if (day === null) continue;
+    if (typeof day !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(day)) return false;
+    const when = new Date(day + "T00:00:00Z");
+    if (
+      !Number.isFinite(when.getTime()) ||
+      when.toISOString().slice(0, 10) !== day ||
+      day.slice(0, 7) < first ||
+      day.slice(0, 7) > last
+    )
+      return false;
+  }
+  return !v.start || !v.rollback || v.start <= v.rollback;
+}
 start({
+  validState,
   brand: "Flight Model Rollout",
   icon: svg(
     34,
