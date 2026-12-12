@@ -30,9 +30,9 @@ const airports = {
   ATL: [423, 205, "Atlanta"],
   DEN: [212, 139, "Denver"],
   DFW: [284, 222, "Dallas–Fort Worth"],
-  JFK: [529, 119, "New York"],
+  JFK: [526, 119, "New York"],
   ORD: [387, 111, "Chicago"],
-  SFO: [49, 134, "San Francisco"],
+  SFO: [58, 134, "San Francisco"],
 };
 const mt = ["route", "blend", "staged"],
   periods = PERIODS.map((p) => [
@@ -63,7 +63,7 @@ function airMap(r, s) {
       .map(([k, [x, y, name]]) => {
         let a = r.airports[k],
           on = s.port === k;
-        return `<g data-a="port" data-v="${k}" role="button" tabindex="0" aria-label="${name}" transform="translate(${x} ${y})"><circle r="${Math.sqrt(a.scheduled / r.scheduled) * 53}" fill="${on ? "#fcb63a" : "#51d1de"}" opacity=".28"/><circle r="7" fill="${on ? "#ffc459" : "#77e2f4"}" stroke="#07202e" stroke-width="3"/><rect x="-36" y="14" rx="3" width="72" height="27" fill="#061826"/><text text-anchor="middle" y="33">${k} ${s.show ? delta(a.delta) : (s.shares[k] ?? 100) + "%"}</text></g>`;
+        return `<g data-a="port" data-v="${k}" role="button" tabindex="0" aria-pressed="${on}" transform="translate(${x} ${y})"><circle r="${Math.sqrt(a.scheduled / r.scheduled) * 53}" fill="${on ? "#fcb63a" : "#51d1de"}" opacity=".28"/><circle r="7" fill="${on ? "#ffc459" : "#77e2f4"}" stroke="#07202e" stroke-width="3"/><title>${name}</title><rect x="-55" y="14" rx="3" width="110" height="29" fill="#061826"/><text text-anchor="middle" y="35">${k} ${s.show ? delta(a.delta) : (s.shares[k] ?? 100) + "%"}</text></g>`;
       })
       .join("")}`,
     "Schematic US map. Select an airport to change deployment settings.",

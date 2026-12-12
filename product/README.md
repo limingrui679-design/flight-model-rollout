@@ -71,3 +71,11 @@ The full release is already in [public/](public/). To regenerate research data, 
 Run `python3 -B build.py` with Python 3.11+ to regenerate the monthly ledgers and verify their original row order.
 
 Review any regenerated data and reference changes before running `npm run record`. Rerun both local checks before publishing the contents of `public/`. The checksum file identifies the release under test. Updating it does not publish a site.
+
+## How to compare runs
+
+Save a baseline in the relevant view, change one input and open **Compare**. Each saved column shows current minus saved for eligible measurements. Percentages use percentage points. A change in the comparison scope suppresses the arithmetic while retaining both observations. The exported JSON includes the reading guide, the relevant input changes and the signed differences.
+
+- **Does the new model spend the same number of alerts?** Save a revealed run, change the rollout and keep daily capacity fixed. Compare slots as well as extra delayed flights flagged. The replay leaves actual delays unchanged.
+- **Who moved into the queue?** Keep the dates and alert budget fixed. Check both added and removed flights. Count a gained hit only after accounting for the flight displaced from the queue.
+- **Do better probabilities pick better alerts?** Compare Brier scores with extra hits at the same capacity. Calibration and the ranking near a fixed cutoff answer different questions.
