@@ -11,15 +11,56 @@
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="./core.css" />
     <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./study.css" />
+    <meta name="theme-color" content="#0a2539" />
+    <meta property="og:site_name" content="Flight Model Rollout" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Flight Model Rollout · The same alerts. A different winner."
+    />
+    <meta
+      property="og:description"
+      content="In the fourth quarter, airport quotas let the challenger flag 258 more delayed flights than the baseline. Pool the same 6,331 slots and it flags 52 fewer."
+    />
+    <meta property="og:image" content="https://flight-rollout.limingrui2.chatgpt.site/og.png" />
+    <meta
+      property="og:image:alt"
+      content="Delay detections: challenger minus baseline. In the fourth quarter, airport quotas let the challenger flag 258 more delayed flights than the baseline. Pool the same 6,331 slots and it flags 52 fewer."
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body data-product="flight">
     <a href="#work" class="skip">Skip to experiment</a>
     <header id="nav"></header>
     <main id="work" tabindex="-1"><p role="status">Loading the experiment…</p></main>
+    <section class="study-shelf" aria-labelledby="study-entry">
+      <img
+        loading="lazy"
+        width="1200"
+        height="630"
+        src="/og.png"
+        alt="Delay detections: challenger minus baseline. In the fourth quarter, airport quotas let the challenger flag 258 more delayed flights than the baseline. Pool the same 6,331 slots and it flags 52 fewer."
+      />
+      <div>
+        <span class="study-kicker">Six airports · 10% daily capacity</span>
+        <h2 id="study-entry">Where does a better ranking pay off?</h2>
+        <p>
+          In the fourth quarter, airport quotas let the challenger flag 258 more delayed flights
+          than the baseline. Pool the same 6,331 slots and it flags 52 fewer.
+        </p>
+        <button type="button" data-study-open="entry" aria-haspopup="dialog">
+          Explore the evidence
+        </button>
+      </div>
+    </section>
     <footer id="sources"></footer>
     <dialog id="library" aria-labelledby="libtitle"></dialog>
     <div id="toast" role="status"></div>
     <noscript>Enable JavaScript to run these experiments in your browser.</noscript>
     <script type="module" src="./app.js"></script>
+    <script type="module" src="./study.js"></script>
   </body>
 </html>

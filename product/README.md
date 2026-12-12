@@ -79,3 +79,9 @@ Save a baseline in the relevant view, change one input and open **Compare**. Eac
 - **Does the new model spend the same number of alerts?** Save a revealed run, change the rollout and keep daily capacity fixed. Compare slots as well as extra delayed flights flagged. The replay leaves actual delays unchanged.
 - **Who moved into the queue?** Keep the dates and alert budget fixed. Check both added and removed flights. Count a gained hit only after accounting for the flight displaced from the queue.
 - **Do better probabilities pick better alerts?** Compare Brier scores with extra hits at the same capacity. Calibration and the ranking near a fixed cutoff answer different questions.
+
+## Where does a better ranking pay off?
+
+In the fourth quarter, airport quotas let the challenger flag 258 more delayed flights than the baseline. Pool the same 6,331 slots and it flags 52 fewer.
+
+[Open the comparison](https://flight-rollout.limingrui2.chatgpt.site/?study=airport-quotas) · [Data and method](validation/README.md) · [Recomputed results](validation/results.json)

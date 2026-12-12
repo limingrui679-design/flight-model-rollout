@@ -1,0 +1,207 @@
+{
+  "name": "Flight Model Rollout",
+  "key": "flight",
+  "ink": "#005d70",
+  "pale": "#e0f2f3",
+  "bg": "#0a2539",
+  "accent": "#53edee",
+  "headline": "The same alerts. A different winner.",
+  "context": "6,331 slots  /  Q4 2024",
+  "cap": "Delay detections: challenger minus baseline",
+  "nav": "Airline alerts",
+  "repo": "https://github.com/limingrui679-design/flight-model-rollout/tree/main/product/validation",
+  "tag": "Six airports · 10% daily capacity",
+  "title": "Where does a better ranking pay off?",
+  "lead": "In the fourth quarter, airport quotas let the challenger flag 258 more delayed flights than the baseline. Pool the same 6,331 slots and it flags 52 fewer.",
+  "source": "US DOT · BTS on-time records · October 2024 to January 2025",
+  "method": "Each day, both scorecards rank the same scheduled flights before arrival outcomes are revealed. We keep the four queues together and resample consecutive dates 10,000 times, wrapping at the end of the period.",
+  "scope": "A hit means a completed flight arrived at least 15 minutes late. If incomplete flights could also qualify, the January quota difference ranges from −7 to +73. Monthly intervals are exploratory.",
+  "views": [
+    {
+      "id": "airport-quotas",
+      "label": "Airport quotas",
+      "axis": "Challenger gain with airport quotas",
+      "unit": "extra hits per 100",
+      "note": "Extra hits per 100 alerts, with paired 95% intervals from seven-day blocks.",
+      "question": "Would you deploy in January?",
+      "read": "With ten slots per hundred flights, the gain shrinks from 4.08 hits per hundred slots in Q4 to 1.69 in January. October’s interval crosses zero. Move the target to the gain needed to justify a release.",
+      "rows": [
+        [
+          "Q4 2024",
+          4.0752,
+          1.6498,
+          7.1099,
+          "+258 delays · 6,331 slots"
+        ],
+        [
+          "October",
+          1.1845,
+          -0.7175,
+          3.2772,
+          "+26 delays · 2,195 slots"
+        ],
+        [
+          "November",
+          6.7284,
+          0.883,
+          13.7739,
+          "+138 delays · 2,051 slots"
+        ],
+        [
+          "December",
+          4.5084,
+          1.8664,
+          6.8279,
+          "+94 delays · 2,085 slots"
+        ],
+        [
+          "January 2025",
+          1.6869,
+          0.2698,
+          3.1104,
+          "+32 delays · 1,897 slots"
+        ]
+      ],
+      "goal": 0,
+      "step": 0.1,
+      "precision": 2,
+      "direction": "ge"
+    },
+    {
+      "id": "pooled-queue",
+      "label": "Pooled queue",
+      "axis": "Challenger gain with one queue",
+      "unit": "extra hits per 100",
+      "note": "Extra hits per 100 alerts, with paired 95% intervals from seven-day blocks.",
+      "question": "Who competes for a slot?",
+      "read": "All six origins compete for the same slots. A score can rank flights well within an airport yet put the wrong airport first in a shared queue.",
+      "rows": [
+        [
+          "Q4 2024",
+          -0.8214,
+          -4.697,
+          3.082,
+          "-52 delays · 6,331 slots"
+        ],
+        [
+          "October",
+          -3.1435,
+          -5.7195,
+          -0.5437,
+          "-69 delays · 2,195 slots"
+        ],
+        [
+          "November",
+          0.0975,
+          -10.2125,
+          9.9673,
+          "+2 delays · 2,051 slots"
+        ],
+        [
+          "December",
+          0.7194,
+          -3.0568,
+          4.8341,
+          "+15 delays · 2,085 slots"
+        ],
+        [
+          "January 2025",
+          -5.9041,
+          -8.2227,
+          -3.8399,
+          "-112 delays · 1,897 slots"
+        ]
+      ],
+      "goal": 0,
+      "step": 0.1,
+      "precision": 2,
+      "direction": "ge"
+    },
+    {
+      "id": "interaction",
+      "label": "Interaction",
+      "axis": "Quota gain minus pooled gain",
+      "unit": "extra hits per 100",
+      "note": "Extra hits per 100 alerts, with paired 95% intervals from seven-day blocks.",
+      "question": "What is the value of the rule?",
+      "read": "Subtract the baseline from the challenger under each policy, then subtract those gains. This measures the change in relative performance when the allocation rule changes.",
+      "rows": [
+        [
+          "Q4 2024",
+          4.8965,
+          2.6215,
+          7.4483,
+          "+310 delays · 6,331 slots"
+        ],
+        [
+          "October",
+          4.328,
+          1.6651,
+          6.7718,
+          "+95 delays · 2,195 slots"
+        ],
+        [
+          "November",
+          6.6309,
+          2.6066,
+          11.8705,
+          "+136 delays · 2,051 slots"
+        ],
+        [
+          "December",
+          3.789,
+          -0.1947,
+          7.5036,
+          "+79 delays · 2,085 slots"
+        ],
+        [
+          "January 2025",
+          7.5909,
+          5.3202,
+          9.8919,
+          "+144 delays · 1,897 slots"
+        ]
+      ],
+      "goal": 0,
+      "step": 0.1,
+      "precision": 2,
+      "direction": "ge"
+    },
+    {
+      "id": "block-length",
+      "label": "Block length",
+      "axis": "January gain under different block lengths",
+      "unit": "extra hits per 100",
+      "note": "The same January estimate with three assumptions about persistence.",
+      "question": "Does the evidence depend on the resampling unit?",
+      "read": "The one-day interval includes zero. Seven-day blocks keep weekly patterns together but leave few distinct weeks. Treat the positive weekly result cautiously.",
+      "rows": [
+        [
+          "1 day",
+          1.6869,
+          -0.3786,
+          3.7574,
+          "January 2025 · quota"
+        ],
+        [
+          "7 days",
+          1.6869,
+          0.2698,
+          3.1104,
+          "January 2025 · quota"
+        ],
+        [
+          "14 days",
+          1.6869,
+          0.4331,
+          2.8826,
+          "January 2025 · quota"
+        ]
+      ],
+      "goal": 0,
+      "step": 0.1,
+      "precision": 2,
+      "direction": "ge"
+    }
+  ]
+}

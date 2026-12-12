@@ -1,0 +1,305 @@
+{
+  "Q4": {
+    "dates": 92,
+    "slots": 6331,
+    "pooled_hits": [
+      1487,
+      1435
+    ],
+    "quota_hits": [
+      1458,
+      1716
+    ],
+    "pooled_disruption_bounds": [
+      -133,
+      -12
+    ],
+    "quota_disruption_bounds": [
+      209,
+      295
+    ],
+    "pooled": {
+      "delta": -52,
+      "per100": -0.8214,
+      "positive_dates": 37,
+      "negative_dates": 53,
+      "ci95_1d": [
+        -3.1132,
+        1.5547
+      ],
+      "ci95_7d": [
+        -4.697,
+        3.082
+      ],
+      "ci95_14d": [
+        -4.9036,
+        3.425
+      ]
+    },
+    "quota": {
+      "delta": 258,
+      "per100": 4.0752,
+      "positive_dates": 58,
+      "negative_dates": 27,
+      "ci95_1d": [
+        2.2954,
+        5.9341
+      ],
+      "ci95_7d": [
+        1.6498,
+        7.1099
+      ],
+      "ci95_14d": [
+        1.6552,
+        7.1101
+      ]
+    },
+    "interaction": {
+      "delta": 310,
+      "per100": 4.8965,
+      "positive_dates": 62,
+      "negative_dates": 24,
+      "ci95_1d": [
+        3.0456,
+        6.6929
+      ],
+      "ci95_7d": [
+        2.6215,
+        7.4483
+      ],
+      "ci95_14d": [
+        2.585,
+        7.6715
+      ]
+    },
+    "scheduled": 63778
+  },
+  "2024-10": {
+    "dates": 31,
+    "slots": 2195,
+    "pooled_hits": [
+      476,
+      407
+    ],
+    "quota_hits": [
+      449,
+      475
+    ],
+    "pooled_disruption_bounds": [
+      -88,
+      -62
+    ],
+    "quota_disruption_bounds": [
+      12,
+      36
+    ],
+    "pooled": {
+      "delta": -69,
+      "per100": -3.1435,
+      "positive_dates": 9,
+      "negative_dates": 22,
+      "ci95_7d": [
+        -5.7195,
+        -0.5437
+      ]
+    },
+    "quota": {
+      "delta": 26,
+      "per100": 1.1845,
+      "positive_dates": 18,
+      "negative_dates": 9,
+      "ci95_7d": [
+        -0.7175,
+        3.2772
+      ]
+    },
+    "interaction": {
+      "delta": 95,
+      "per100": 4.328,
+      "positive_dates": 22,
+      "negative_dates": 6,
+      "ci95_7d": [
+        1.6651,
+        6.7718
+      ]
+    },
+    "scheduled": 22107
+  },
+  "2024-11": {
+    "dates": 30,
+    "slots": 2051,
+    "pooled_hits": [
+      485,
+      487
+    ],
+    "quota_hits": [
+      461,
+      599
+    ],
+    "pooled_disruption_bounds": [
+      -37,
+      29
+    ],
+    "quota_disruption_bounds": [
+      116,
+      153
+    ],
+    "pooled": {
+      "delta": 2,
+      "per100": 0.0975,
+      "positive_dates": 13,
+      "negative_dates": 16,
+      "ci95_7d": [
+        -10.2125,
+        9.9673
+      ]
+    },
+    "quota": {
+      "delta": 138,
+      "per100": 6.7284,
+      "positive_dates": 20,
+      "negative_dates": 8,
+      "ci95_7d": [
+        0.883,
+        13.7739
+      ]
+    },
+    "interaction": {
+      "delta": 136,
+      "per100": 6.6309,
+      "positive_dates": 20,
+      "negative_dates": 9,
+      "ci95_7d": [
+        2.6066,
+        11.8705
+      ]
+    },
+    "scheduled": 20671
+  },
+  "2024-12": {
+    "dates": 31,
+    "slots": 2085,
+    "pooled_hits": [
+      526,
+      541
+    ],
+    "quota_hits": [
+      548,
+      642
+    ],
+    "pooled_disruption_bounds": [
+      -8,
+      21
+    ],
+    "quota_disruption_bounds": [
+      81,
+      106
+    ],
+    "pooled": {
+      "delta": 15,
+      "per100": 0.7194,
+      "positive_dates": 15,
+      "negative_dates": 15,
+      "ci95_7d": [
+        -3.0568,
+        4.8341
+      ]
+    },
+    "quota": {
+      "delta": 94,
+      "per100": 4.5084,
+      "positive_dates": 20,
+      "negative_dates": 10,
+      "ci95_7d": [
+        1.8664,
+        6.8279
+      ]
+    },
+    "interaction": {
+      "delta": 79,
+      "per100": 3.789,
+      "positive_dates": 20,
+      "negative_dates": 9,
+      "ci95_7d": [
+        -0.1947,
+        7.5036
+      ]
+    },
+    "scheduled": 21000
+  },
+  "2025-01": {
+    "dates": 31,
+    "slots": 1897,
+    "pooled_hits": [
+      434,
+      322
+    ],
+    "quota_hits": [
+      434,
+      466
+    ],
+    "pooled_disruption_bounds": [
+      -170,
+      -103
+    ],
+    "quota_disruption_bounds": [
+      -7,
+      73
+    ],
+    "pooled": {
+      "delta": -112,
+      "per100": -5.9041,
+      "positive_dates": 5,
+      "negative_dates": 24,
+      "ci95_1d": [
+        -8.9959,
+        -2.7632
+      ],
+      "ci95_7d": [
+        -8.2227,
+        -3.8399
+      ],
+      "ci95_14d": [
+        -7.6299,
+        -4.0505
+      ]
+    },
+    "quota": {
+      "delta": 32,
+      "per100": 1.6869,
+      "positive_dates": 18,
+      "negative_dates": 11,
+      "ci95_1d": [
+        -0.3786,
+        3.7574
+      ],
+      "ci95_7d": [
+        0.2698,
+        3.1104
+      ],
+      "ci95_14d": [
+        0.4331,
+        2.8826
+      ]
+    },
+    "interaction": {
+      "delta": 144,
+      "per100": 7.5909,
+      "positive_dates": 23,
+      "negative_dates": 6,
+      "ci95_1d": [
+        4.666,
+        10.6157
+      ],
+      "ci95_7d": [
+        5.3202,
+        9.8919
+      ],
+      "ci95_14d": [
+        5.9072,
+        9.2632
+      ]
+    },
+    "scheduled": 19131
+  }
+}
