@@ -91,3 +91,13 @@ In the fourth quarter, airport quotas let the challenger flag 258 more delayed f
 Set the release and rollback dates, change an airport share and choose the queue rule. Open **Study** and select **Copy chart and run link**. The link restores the chart and its reference line. Close the chart to inspect the saved rollout, including the active tab, airport settings, date range and outcome visibility. This lets a reviewer compare an exploratory run against the fixed historical benchmark. The chart always reports the original benchmark conditions.
 
 **Compare → Copy run link** shares just the current scenario. Saved runs stay in this browser. Invalid settings revert to the original example.
+
+## Does the queue effect travel to three new origins?
+
+Across 99,854 Q2 2025 departures, the challenger missed about 15 more delays per 100 alerts at the original airports and 11 more at the new ones under pooling. With quotas, both intervals included zero.
+
+For each group and day, both scorers ranked the same flights for 10% of departures, rounded down. The quota queue splits capacity by traffic. The pooled queue ranks all departures together. Intervals resample consecutive seven-day blocks 10,000 times.
+
+The two groups have different route mixes. Unresolved arrivals stay in the queues. Their best and worst cases are in the results file.
+
+[Compare the results](https://flight-rollout.limingrui2.chatgpt.site/?replica=0.0) · [Reproduce the check](validation/replication/README.md) · [Aggregate results](validation/replication/results.json)

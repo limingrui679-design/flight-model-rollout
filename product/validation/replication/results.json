@@ -1,0 +1,522 @@
+{
+  "title": "Does the queue effect travel to three new origins?",
+  "answer": "Across 99,854 Q2 2025 departures, the challenger missed about 15 more delays per 100 alerts at the original airports and 11 more at the new ones under pooling. With quotas, both intervals included zero.",
+  "metric": "Additional late flights flagged per 100 alerts",
+  "digits": 2,
+  "unit": "",
+  "rows": [
+    [
+      "Original six · quota",
+      -0.6454,
+      "-42 hits / 6,508 slots · 95% interval -2.67 to 1.20"
+    ],
+    [
+      "Original six · pooled",
+      -15.0584,
+      "-980 hits / 6,508 slots · 95% interval -17.66 to -12.10"
+    ],
+    [
+      "New three · quota",
+      -0.6767,
+      "-23 hits / 3,399 slots · 95% interval -2.75 to 1.39"
+    ],
+    [
+      "New three · pooled",
+      -11.0621,
+      "-376 hits / 3,399 slots · 95% interval -14.73 to -7.42"
+    ]
+  ],
+  "method": "For each group and day, both scorers ranked the same flights for 10% of departures, rounded down. The quota queue splits capacity by traffic. The pooled queue ranks all departures together. Intervals resample consecutive seven-day blocks 10,000 times.",
+  "boundary": "The two groups have different route mixes. Unresolved arrivals stay in the queues. Their best and worst cases are in the results file.",
+  "source": "US BTS · Reporting Carrier On-Time Performance, Apr–Jun 2025",
+  "sourceUrl": "https://www.transtats.bts.gov/ONTIME/",
+  "details": {
+    "by_origin_group": {
+      "Original six": {
+        "dates": 91,
+        "slots": 6508,
+        "pooled_hits": [
+          2715,
+          1735
+        ],
+        "quota_hits": [
+          2470,
+          2428
+        ],
+        "pooled_disruption_bounds": [
+          -1081,
+          -946
+        ],
+        "quota_disruption_bounds": [
+          -124,
+          20
+        ],
+        "pooled": {
+          "delta": -980,
+          "per100": -15.0584,
+          "positive_dates": 11,
+          "negative_dates": 79,
+          "ci95_1d": [
+            -17.4958,
+            -12.5676
+          ],
+          "ci95_7d": [
+            -17.6605,
+            -12.0975
+          ],
+          "ci95_14d": [
+            -17.7327,
+            -12.3262
+          ]
+        },
+        "quota": {
+          "delta": -42,
+          "per100": -0.6454,
+          "positive_dates": 41,
+          "negative_dates": 40,
+          "ci95_1d": [
+            -2.3769,
+            1.1157
+          ],
+          "ci95_7d": [
+            -2.6661,
+            1.1964
+          ],
+          "ci95_14d": [
+            -2.9225,
+            1.3063
+          ]
+        },
+        "interaction": {
+          "delta": 938,
+          "per100": 14.413,
+          "positive_dates": 83,
+          "negative_dates": 7,
+          "ci95_1d": [
+            12.1005,
+            16.6895
+          ],
+          "ci95_7d": [
+            11.9247,
+            16.8035
+          ],
+          "ci95_14d": [
+            12.1859,
+            16.9149
+          ]
+        },
+        "scheduled": 65508,
+        "statuses": {
+          "completed": 64621,
+          "diverted": 207,
+          "cancelled": 677,
+          "inconsistent_clock": 3
+        },
+        "monthly": {
+          "4": {
+            "dates": 30,
+            "slots": 2043,
+            "pooled_hits": [
+              661,
+              407
+            ],
+            "quota_hits": [
+              559,
+              589
+            ],
+            "pooled_disruption_bounds": [
+              -276,
+              -241
+            ],
+            "quota_disruption_bounds": [
+              4,
+              42
+            ],
+            "pooled": {
+              "delta": -254,
+              "per100": -12.4327,
+              "positive_dates": 3,
+              "negative_dates": 27,
+              "ci95_7d": [
+                -17.1443,
+                -6.8966
+              ]
+            },
+            "quota": {
+              "delta": 30,
+              "per100": 1.4684,
+              "positive_dates": 17,
+              "negative_dates": 9,
+              "ci95_7d": [
+                -0.049,
+                3.0185
+              ]
+            },
+            "interaction": {
+              "delta": 284,
+              "per100": 13.9011,
+              "positive_dates": 27,
+              "negative_dates": 2,
+              "ci95_7d": [
+                8.5784,
+                18.6733
+              ]
+            }
+          },
+          "5": {
+            "dates": 31,
+            "slots": 2214,
+            "pooled_hits": [
+              931,
+              596
+            ],
+            "quota_hits": [
+              797,
+              819
+            ],
+            "pooled_disruption_bounds": [
+              -369,
+              -332
+            ],
+            "quota_disruption_bounds": [
+              4,
+              37
+            ],
+            "pooled": {
+              "delta": -335,
+              "per100": -15.131,
+              "positive_dates": 5,
+              "negative_dates": 26,
+              "ci95_7d": [
+                -19.2394,
+                -10.5071
+              ]
+            },
+            "quota": {
+              "delta": 22,
+              "per100": 0.9937,
+              "positive_dates": 16,
+              "negative_dates": 11,
+              "ci95_7d": [
+                -0.9941,
+                3.4127
+              ]
+            },
+            "interaction": {
+              "delta": 357,
+              "per100": 16.1247,
+              "positive_dates": 27,
+              "negative_dates": 4,
+              "ci95_7d": [
+                11.3471,
+                20.5486
+              ]
+            }
+          },
+          "6": {
+            "dates": 30,
+            "slots": 2251,
+            "pooled_hits": [
+              1123,
+              732
+            ],
+            "quota_hits": [
+              1114,
+              1020
+            ],
+            "pooled_disruption_bounds": [
+              -436,
+              -373
+            ],
+            "quota_disruption_bounds": [
+              -132,
+              -59
+            ],
+            "pooled": {
+              "delta": -391,
+              "per100": -17.3701,
+              "positive_dates": 3,
+              "negative_dates": 26,
+              "ci95_7d": [
+                -20.7597,
+                -13.8269
+              ]
+            },
+            "quota": {
+              "delta": -94,
+              "per100": -4.1759,
+              "positive_dates": 8,
+              "negative_dates": 20,
+              "ci95_7d": [
+                -7.4582,
+                -1.5038
+              ]
+            },
+            "interaction": {
+              "delta": 297,
+              "per100": 13.1941,
+              "positive_dates": 29,
+              "negative_dates": 1,
+              "ci95_7d": [
+                10.982,
+                15.1961
+              ]
+            }
+          }
+        }
+      },
+      "New three": {
+        "dates": 91,
+        "slots": 3399,
+        "pooled_hits": [
+          1120,
+          744
+        ],
+        "quota_hits": [
+          1047,
+          1024
+        ],
+        "pooled_disruption_bounds": [
+          -400,
+          -370
+        ],
+        "quota_disruption_bounds": [
+          -43,
+          -7
+        ],
+        "pooled": {
+          "delta": -376,
+          "per100": -11.0621,
+          "positive_dates": 14,
+          "negative_dates": 68,
+          "ci95_1d": [
+            -13.9241,
+            -8.3089
+          ],
+          "ci95_7d": [
+            -14.7323,
+            -7.4162
+          ],
+          "ci95_14d": [
+            -14.8564,
+            -7.1154
+          ]
+        },
+        "quota": {
+          "delta": -23,
+          "per100": -0.6767,
+          "positive_dates": 38,
+          "negative_dates": 42,
+          "ci95_1d": [
+            -2.6472,
+            1.3255
+          ],
+          "ci95_7d": [
+            -2.7542,
+            1.3938
+          ],
+          "ci95_14d": [
+            -2.8746,
+            1.3885
+          ]
+        },
+        "interaction": {
+          "delta": 353,
+          "per100": 10.3854,
+          "positive_dates": 73,
+          "negative_dates": 7,
+          "ci95_1d": [
+            8.3529,
+            12.5222
+          ],
+          "ci95_7d": [
+            7.7599,
+            12.9929
+          ],
+          "ci95_14d": [
+            7.7667,
+            12.7131
+          ]
+        },
+        "scheduled": 34346,
+        "statuses": {
+          "cancelled": 233,
+          "completed": 33996,
+          "diverted": 116,
+          "inconsistent_clock": 1
+        },
+        "monthly": {
+          "4": {
+            "dates": 30,
+            "slots": 1078,
+            "pooled_hits": [
+              264,
+              207
+            ],
+            "quota_hits": [
+              256,
+              278
+            ],
+            "pooled_disruption_bounds": [
+              -60,
+              -54
+            ],
+            "quota_disruption_bounds": [
+              19,
+              29
+            ],
+            "pooled": {
+              "delta": -57,
+              "per100": -5.2876,
+              "positive_dates": 5,
+              "negative_dates": 21,
+              "ci95_7d": [
+                -8.3799,
+                -2.0276
+              ]
+            },
+            "quota": {
+              "delta": 22,
+              "per100": 2.0408,
+              "positive_dates": 18,
+              "negative_dates": 8,
+              "ci95_7d": [
+                -0.4638,
+                4.4527
+              ]
+            },
+            "interaction": {
+              "delta": 79,
+              "per100": 7.3284,
+              "positive_dates": 24,
+              "negative_dates": 3,
+              "ci95_7d": [
+                4.4158,
+                10.1408
+              ]
+            }
+          },
+          "5": {
+            "dates": 31,
+            "slots": 1156,
+            "pooled_hits": [
+              406,
+              256
+            ],
+            "quota_hits": [
+              367,
+              352
+            ],
+            "pooled_disruption_bounds": [
+              -157,
+              -150
+            ],
+            "quota_disruption_bounds": [
+              -21,
+              -13
+            ],
+            "pooled": {
+              "delta": -150,
+              "per100": -12.9758,
+              "positive_dates": 5,
+              "negative_dates": 23,
+              "ci95_7d": [
+                -20.1387,
+                -6.4069
+              ]
+            },
+            "quota": {
+              "delta": -15,
+              "per100": -1.2976,
+              "positive_dates": 11,
+              "negative_dates": 17,
+              "ci95_7d": [
+                -4.3142,
+                1.3021
+              ]
+            },
+            "interaction": {
+              "delta": 135,
+              "per100": 11.6782,
+              "positive_dates": 24,
+              "negative_dates": 3,
+              "ci95_7d": [
+                5.7093,
+                17.2978
+              ]
+            }
+          },
+          "6": {
+            "dates": 30,
+            "slots": 1165,
+            "pooled_hits": [
+              450,
+              281
+            ],
+            "quota_hits": [
+              424,
+              394
+            ],
+            "pooled_disruption_bounds": [
+              -183,
+              -166
+            ],
+            "quota_disruption_bounds": [
+              -41,
+              -23
+            ],
+            "pooled": {
+              "delta": -169,
+              "per100": -14.5064,
+              "positive_dates": 4,
+              "negative_dates": 24,
+              "ci95_7d": [
+                -18.1974,
+                -10.0686
+              ]
+            },
+            "quota": {
+              "delta": -30,
+              "per100": -2.5751,
+              "positive_dates": 9,
+              "negative_dates": 17,
+              "ci95_7d": [
+                -6.4157,
+                1.7995
+              ]
+            },
+            "interaction": {
+              "delta": 139,
+              "per100": 11.9313,
+              "positive_dates": 25,
+              "negative_dates": 1,
+              "ci95_7d": [
+                9.3853,
+                14.5189
+              ]
+            }
+          }
+        }
+      }
+    },
+    "archive_counts": {
+      "4": {
+        "source": 583950,
+        "unique": 31420
+      },
+      "5": {
+        "source": 605648,
+        "unique": 34006
+      },
+      "6": {
+        "source": 611575,
+        "unique": 34428
+      }
+    },
+    "sha256": {
+      "4": "f3718431e988e2afd53a1714dfca37f67355b6fc06b02eb506bffa39300d608c",
+      "5": "17c3419d7169b313b2bc8ddd3fd57e1e2d4d959c35f2da17f6a5610d4bac7d63",
+      "6": "087b75e4e059516ca1181e58955d062f341933adb2706e5b2404ed10c9ecbdc6"
+    }
+  }
+}
