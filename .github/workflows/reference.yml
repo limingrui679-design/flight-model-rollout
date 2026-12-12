@@ -22,3 +22,7 @@ jobs:
           python -m unittest discover -s tests
           python -m comparisons.alert_capacity > "$RUNNER_TEMP/capacity.csv"
           diff -u comparisons/alert-capacity.csv "$RUNNER_TEMP/capacity.csv"
+      - name: Rebuild the public decision comparison
+        run: |
+          python -m comparisons.queue_disagreement > "$RUNNER_TEMP/decision-audit.csv"
+          diff -u showcase/decision-audit.csv "$RUNNER_TEMP/decision-audit.csv"

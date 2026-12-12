@@ -9,7 +9,8 @@
     />
     <title>Delay alert desk · Flight Model Rollout</title>
     <link rel="stylesheet" href="style.css" />
-  </head>
+  <link rel="stylesheet" href="decision-audit.css" />
+</head>
   <body>
     <header>
       <b>Flight Model Rollout</b>
@@ -36,7 +37,9 @@
           <div>92 service dates <span>Oct — Dec</span></div>
         </aside>
       </section>
-      <section class="board">
+      <nav class="audit-jump" aria-label="Choose a question"><a href="#existing-comparison">Compare the scenarios</a><a href="#decision-audit">Trace the queue disagreements ↓</a></nav>
+<div id="existing-comparison"></div>
+<section class="board">
         <div class="heading">
           <h2>Alert desk</h2>
           <div class="inputs">
@@ -108,7 +111,22 @@
         </nav>
       </footer>
       <p id="status" role="status"></p>
-    </main>
+    <section id="decision-audit" aria-labelledby="audit-title">
+      <h2 id="audit-title">Which swapped alerts change the decision?</h2>
+      <p>Pair the frozen baseline and challenger on each day&#x27;s identical roster and alert capacity. Shared flags cancel. Compare verified delays among flights that only one model selected. The sensitivity range lets each incomplete flight be a disruption or not; it describes the broader operational outcome.</p>
+      <div class="audit-filters"><label>Operating period<select data-audit-filter></select></label><label>Alert capacity<select data-audit-filter></select></label><label>Allocation rule<select data-audit-filter></select></label></div>
+      <h3 data-audit-live aria-live="polite">Q4 / 10% / airport</h3>
+      <p data-audit-interpretation></p>
+      <div class="audit-detail"><div><p>completed late arrivals</p><div data-audit-chart></div></div><dl></dl></div>
+      <nav class="audit-links" aria-label="Evidence for this comparison">
+        <a href="decision-audit.csv">All 24 results (CSV)</a>
+        <a href="https://github.com/limingrui679-design/flight-model-rollout/blob/main/confirmation/results/predictions.csv.gz">Flight-level predictions and outcomes</a>
+        <a href="https://github.com/limingrui679-design/flight-model-rollout/blob/main/comparisons/queue_disagreement.py">Reproduce the calculation</a>
+      </nav>
+      <script type="application/json">{"default": "Q4 / 10% / airport", "bars": ["baseline_only_delays|Delays found only by baseline", "challenger_only_delays|Delays found only by challenger"], "record": ["slots|Available slots", "both|Flights both selected", "swapped_each|Slots displaced per model", "net_completed_delays|Net verified delays", "disruption_low|Net disruptions, lower", "disruption_high|Net disruptions, upper", "baseline_example|First baseline-only delay ID", "challenger_example|First challenger-only delay ID"]}</script>
+    </section>
+</main>
     <script src="app.js" defer></script>
-  </body>
+  <script src="decision-audit.js" defer></script>
+</body>
 </html>
