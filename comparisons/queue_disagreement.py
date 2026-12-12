@@ -5,14 +5,16 @@ import gzip
 import hashlib
 import sys
 from collections import Counter, defaultdict
+from itertools import chain
 
 from .alert_capacity import ROOT, choose
+from .january_transfer import scored
 
 
 def measure():
     by_date = defaultdict(list)
     with gzip.open(ROOT / "confirmation/results/predictions.csv.gz", "rt") as f:
-        for r in csv.DictReader(f):
+        for r in chain(csv.DictReader(f), scored()):
             fid = r["flight_id"]
             r["tie"] = hashlib.sha256(("alert-desk-v1|" + fid).encode()).digest()
             by_date[fid.split("|", 1)[0]].append(r)
@@ -22,6 +24,7 @@ def measure():
             examples = {}
             for date, day in sorted(by_date.items()):
                 slots = len(day) * pct // 100
+                groups = (date[:7], "Q4") if date.startswith("2024-") else (date[:7],)
                 queues = [
                     {r["flight_id"]: r for r in choose(day, m, slots, local)}
                     for m in ("baseline", "challenger")
@@ -37,10 +40,10 @@ def measure():
                             counts[name + "_unknown"] += 1
                         elif rec["delay15"] == "1":
                             counts[name + "_delay"] += 1
-                            for period in (date[:7], "Q4"):
+                            for period in groups:
                                 examples.setdefault((period, name), fid)
-                periods[date[:7]].update(counts)
-                periods["Q4"].update(counts)
+                for period in groups:
+                    periods[period].update(counts)
             for month, g in periods.items():
                 delta = g["new_delay"] - g["base_delay"]
                 # Unfinished flights are never double-counted. They count only in the sensitivity endpoint.

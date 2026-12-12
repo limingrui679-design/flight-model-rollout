@@ -142,14 +142,14 @@ def event(row):
     ]
 
 
-def extract(raw, out, source_dir=None):
+def extract(raw, out, source_dir=None, year=2024):
     manifest = json.loads(((source_dir or ROOT / "data") / "sources.json").read_text())
     out.mkdir(parents=True, exist_ok=True)
     stats = Counter()
     unique = {}
     conflicts = set()
     for month in sorted(map(int, manifest)):
-        path = raw / f"2024-{month:02}.zip"
+        path = raw / f"{year}-{month:02}.zip"
         if (
             hashlib.sha256(path.read_bytes()).hexdigest()
             != manifest[str(month)]["sha256"]
@@ -166,6 +166,14 @@ def extract(raw, out, source_dir=None):
                     chunksize=120000,
                     encoding="utf-8-sig",
                 ):
+                    if (
+                        not chunk["FlightDate"]
+                        .str.startswith(f"{year}-{month:02}-")
+                        .all()
+                    ):
+                        raise ValueError(
+                            f"source archive contains observations outside {year}-{month:02}"
+                        )
                     stats["all_source_rows"] += len(chunk)
                     selected = chunk[
                         chunk["Origin"].isin(ZONES) & chunk["Dest"].isin(DESTINATIONS)

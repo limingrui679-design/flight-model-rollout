@@ -19,7 +19,7 @@ The replay allocates slots before using completion status. Both models rank the 
 
 ## Which swapped alerts change the decision?
 
-At 10% capacity the two models shared 1,827 of 6,331 airport-quota flags. Among their other selections, the challenger found 1,182 completed delays and the baseline found 924. Counting incomplete operations as potential disruptions gives a net range of +209 to +295 under airport quotas, compared with −133 to −12 under a pooled queue. [Inspect the comparison](https://limingrui679-design.github.io/flight-model-rollout/#decision-audit) · [Reproduce](comparisons/queue_disagreement.py)
+At 10% capacity the two models shared 1,827 of 6,331 airport-quota flags. Among their other selections, the challenger found 1,182 completed delays and the baseline found 924. Counting incomplete operations as potential disruptions gives a net range of +209 to +295 under airport quotas, compared with −133 to −12 under a pooled queue. On the next 19,131 scheduled flights (January 2025), the same airport-quota rule found 32 additional verified delays, with broader disruption bounds of −7 to +73. [January archive and extraction](data/january-2025/) · [Inspect the comparison](https://limingrui679-design.github.io/flight-model-rollout/#decision-audit) · [Reproduce](comparisons/queue_disagreement.py)
 
 ## Deploy and reproduce
 
