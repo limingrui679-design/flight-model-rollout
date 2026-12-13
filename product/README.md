@@ -101,3 +101,15 @@ For each group and day, both scorers ranked the same flights for 10% of departur
 The two groups have different route mixes. Unresolved arrivals stay in the queues. Their best and worst cases are in the results file.
 
 [Compare the results](https://flight-rollout.limingrui2.chatgpt.site/?replica=0.0) · [Reproduce the check](validation/replication/README.md) · [Aggregate results](validation/replication/results.json)
+
+## Does matching the flight schedule change the model verdict?
+
+With dates, destinations and time bands balanced, pooling lost 6.85 to 9.49 verified delays per 100 alerts in all four groups. Under airport quotas, all four intervals include zero. Neither quarter resolves a geographic difference.
+
+Match date, destination and local three-hour departure band before ranking. Each group gets the same daily alert budget. Keep January scores frozen through Q2 and Q3 2025. Compare pooling to origin quotas. Intervals resample paired seven-day blocks.
+
+Matching aligns schedules. Carriers, route lengths and airports still differ. Delays are observed outcomes in a replay, not effects of sending an alert.
+
+[Explore all 5 comparisons](https://flight-rollout.limingrui2.chatgpt.site/?test=0.0) · [Run the experiment](validation/extension/README.md) · [Inspect the results](validation/extension/results.json)
+
+Run `python3 product/validation/extension/views.py --check` from the repository root with Python 3.11+ to compare every chart with the checked results. Omit `--check` to rebuild the views.
