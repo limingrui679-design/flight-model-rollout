@@ -15,6 +15,11 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python -m pip install -r requirements.txt
       - run: make verify
+      - name: Verify tie uncertainty against the frozen flight ledger and public charts
+        run: |
+          python -B product/validation/boundary/test_boundary.py
+          python -B product/validation/boundary/boundary.py --check
+          python -B product/validation/extension/views.py --check
   reproduce:
     runs-on: ubuntu-latest
     timeout-minutes: 20

@@ -4,6 +4,8 @@
 
 Divide a fixed number of daily alerts across six airports. Reveal the delays and trace which flights changed sides.
 
+**When the cutoff is tied.** Giving each tied flight an equal chance reduces the January quota advantage from 32 verified delays to an expected 23.50. The seven-day interval now crosses zero. Q4 remains positive. [Compare the rules](https://flight-rollout.limingrui2.chatgpt.site/?test=5.0) · [Explore block length](https://flight-rollout.limingrui2.chatgpt.site/?test=7.0) · [Reproduce the tie experiment](validation/boundary/).
+
 [![Release desk · desktop screenshot](screens/desktop.png)](https://flight-rollout.limingrui2.chatgpt.site/#release)
 
 ## Try it

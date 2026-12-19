@@ -1151,6 +1151,34 @@ body[data-product="quorum"] .study-shelf button {
   outline: 3px solid #122635;
   outline-offset: 3px;
 }
+#replica .rp-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin: 16px 0;
+}
+#replica .rp-jumps strong { font-size: 13px; margin-right: 6px; }
+#replica .rp-jumps button {
+  padding: 8px 12px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.35;
+  color: var(--rp);
+  background: white;
+  border: 1px solid #83a1a7;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#replica .rp-jumps button:hover { background: #edf5f6; }
+#replica .rp-jumps button[aria-pressed=true] { background: var(--rp); color: white; }
+#replica .rp-jumps button:focus-visible { outline: 3px solid #0056b8; outline-offset: 2px; }
+@media (max-width: 720px) {
+  #replica .rp-jumps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #replica .rp-jumps strong { grid-column: 1 / -1; }
+  #replica .rp-jumps button { padding: 10px 4px; min-height: 42px; }
+}
 #replica .rp-jumps[hidden],
 #replica .rp-cue[hidden] {
   display: none;

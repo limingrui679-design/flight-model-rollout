@@ -139,7 +139,7 @@ function explorer(spec, guide, route) {
     u.searchParams.set(route, a + "." + b);
     return u;
   };
-  function chart(rows, reference, width, standalone = false, slice = "") {
+  function chart(rows, reference, width, standalone = false, slice = "", exportIndex = 0) {
     const narrow = width < 600,
       left = narrow ? 9 : Math.max(182, Math.min(245, width * 0.26));
     const right = narrow ? width - 10 : width - 108;
@@ -166,7 +166,7 @@ function explorer(spec, guide, route) {
     ];
     if (standalone)
       pieces.push(
-        text(12, 32, spec.title, 23, 700),
+        text(12, 32, spec.views[exportIndex].heading || spec.title, 23, 700),
         text(12, 63, metric + "   /   " + slice, 17, 600),
         text(
           12,
@@ -215,7 +215,8 @@ function explorer(spec, guide, route) {
     for (const [v, at, a] of ticks)
       pieces.push(text(at, lowEnd - 8, num(v, v === 0 ? 0 : digits), 12, 600, a, "#485866"));
     if (standalone)
-      pieces.push(text(12, lowEnd + 24, spec.source, 15), text(12, lowEnd + 49, spec.code, 14));
+      pieces.push(text(12, lowEnd + 24, spec.views[exportIndex].source || spec.source, 15),
+        text(12, lowEnd + 49, spec.views[exportIndex].code || spec.code, 14));
     return pieces.join("") + "</svg>";
   }
   function download(name, type, data) {
@@ -275,6 +276,7 @@ function explorer(spec, guide, route) {
  <div class="rp-links"><a target="_blank" rel="noopener noreferrer" href="${enc(spec.sourceUrl)}">${enc(spec.source)} ↗</a>
  <a target="_blank" rel="noopener noreferrer" href="${enc(spec.code)}">Reproduce on GitHub ↗</a>
  <a href="${enc(new URL(route === "test" ? "extension.json" : "replication.json", import.meta.url).href)}" download="${spec.key}-results.json">Full results (JSON)</a></div></div>`;
+    dom(d, ".rp-cue").hidden = true;
     if (!guide.actions.length) {
       dom(d, ".rp-jumps").hidden = true;
       dom(d, ".rp-cue").hidden = true;
@@ -285,6 +287,7 @@ function explorer(spec, guide, route) {
       plot = el("plot"),
       note = dom(d, ".rp-msg");
     let cur, rows;
+    const links = d.querySelectorAll(".rp-body > .rp-links:last-child a");
     const draw = () => {
       if (plot.clientWidth > 0)
         plot.innerHTML = chart(rows, ref, plot.clientWidth, false, cur.name);
@@ -303,6 +306,15 @@ function explorer(spec, guide, route) {
     function update(index, choice) {
       idx = index;
       cur = spec.views[idx];
+      dom(d, "#replica-title").textContent = cur.heading || spec.title;
+      dom(d, ".rp-find").textContent = cur.finding || spec.answer;
+      dom(d, ".rp-head span").textContent = cur.file ? "Oct 2024 – Jan 2025" : spec.tag;
+      dom(d, ".rp-context div:first-child p").textContent = cur.method || spec.method;
+      dom(d, ".rp-context div:last-child p").textContent = cur.boundary || spec.boundary;
+      links[0].textContent = (cur.source || spec.source) + " ↗";
+      links[1].href = cur.code || spec.code;
+      links[2].href = new URL(cur.file || (route === "test" ? "extension.json" : "replication.json"), import.meta.url).href;
+      links[2].download = spec.key + (cur.file ? "-boundary" : "-results") + ".json";
       digits = cur.digits ?? spec.digits;
       rows = cur.rows;
       metric = cur.metric || spec.metric;
@@ -325,7 +337,7 @@ function explorer(spec, guide, route) {
       dom(d, ".rp-cue span").textContent = reading;
       jumps.forEach((b, i) => {
         const [slice, base] = guide.actions[i];
-        b.setAttribute("aria-pressed", String(idx === slice && ref === base));
+        b.setAttribute("aria-pressed", String(idx === slice));
       });
       el("base").textContent = label;
       el("list").innerHTML = rows
@@ -420,7 +432,7 @@ function explorer(spec, guide, route) {
       download(
         "comparison.svg",
         "image/svg+xml;charset=utf-8",
-        chart(rows, ref, 1160, true, cur.name),
+        chart(rows, ref, 1160, true, cur.name, idx),
       );
       note.textContent = "Saved the chart with labels and source.";
     };
@@ -467,7 +479,12 @@ function start() {
       return true;
     };
   }
-  const current = link("new", "test", latest, emptyGuide);
+  const current = link("new", "test", latest, {
+    label: "Explore",
+    groups: [["Schedule matching · 2025", 0, 5], ["Cutoff ties · Q4 and January", 5, 12]],
+    actions: [[0, 0, "Schedules"], [5, 0, "Tied scores"], [7, 0, "Block length"],
+      [8, 0, "Alert budget"], [10, 0, "Allocation"], [11, 0, "Tie lottery"]],
+  });
   const earlier = link("rp", "replica", spec, emptyGuide);
   function enter() {
     if (new URL(location.href).searchParams.has("study")) return;

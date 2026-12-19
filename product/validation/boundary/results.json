@@ -1,0 +1,1500 @@
+{
+  "Q4": {
+    "dates": 92,
+    "slots": 6331,
+    "pooled": {
+      "fixed": {
+        "delta": -52,
+        "per100": -0.821355,
+        "positive_dates": 37,
+        "negative_dates": 53,
+        "ci95_1d": [
+          -3.113171,
+          1.554654
+        ],
+        "ci95_7d": [
+          -4.696993,
+          3.082021
+        ],
+        "ci95_14d": [
+          -4.903584,
+          3.425016
+        ],
+        "disruption_bounds": [
+          -133.0,
+          -12.0
+        ]
+      },
+      "averaged": {
+        "delta": -55.890877,
+        "per100": -0.882813,
+        "positive_dates": 36,
+        "negative_dates": 56,
+        "ci95_1d": [
+          -3.199061,
+          1.505013
+        ],
+        "ci95_7d": [
+          -4.692918,
+          2.98078
+        ],
+        "ci95_14d": [
+          -4.89262,
+          3.284678
+        ],
+        "disruption_bounds": [
+          -135.632319,
+          -16.001988
+        ]
+      },
+      "fixed_hits": [
+        1487,
+        1435
+      ],
+      "ties": {
+        "cells": 92,
+        "split_cells": 91,
+        "tied_flights": 1851,
+        "tied_slots": 1018,
+        "challenger_tied_slots": 0
+      },
+      "lottery": {
+        "support": [
+          -196,
+          115
+        ],
+        "q025": -70,
+        "median": -56,
+        "q975": -41,
+        "p_win": 1.4447001951029447e-14,
+        "p_tie": 2.6469019550038602e-14,
+        "p_loss": 0.999999999999959
+      }
+    },
+    "quota": {
+      "fixed": {
+        "delta": 258,
+        "per100": 4.075186,
+        "positive_dates": 58,
+        "negative_dates": 27,
+        "ci95_1d": [
+          2.295421,
+          5.934139
+        ],
+        "ci95_7d": [
+          1.649799,
+          7.109945
+        ],
+        "ci95_14d": [
+          1.655209,
+          7.110087
+        ],
+        "disruption_bounds": [
+          209.0,
+          295.0
+        ]
+      },
+      "averaged": {
+        "delta": 274.702813,
+        "per100": 4.339011,
+        "positive_dates": 63,
+        "negative_dates": 29,
+        "ci95_1d": [
+          2.732894,
+          6.003674
+        ],
+        "ci95_7d": [
+          2.132484,
+          7.071737
+        ],
+        "ci95_14d": [
+          2.120002,
+          7.043009
+        ],
+        "disruption_bounds": [
+          229.880136,
+          312.470279
+        ]
+      },
+      "fixed_hits": [
+        1458,
+        1716
+      ],
+      "ties": {
+        "cells": 552,
+        "split_cells": 532,
+        "tied_flights": 10095,
+        "tied_slots": 5413,
+        "challenger_tied_slots": 0
+      },
+      "lottery": {
+        "support": [
+          -687,
+          1359
+        ],
+        "q025": 237,
+        "median": 275,
+        "q975": 312,
+        "p_win": 1.0,
+        "p_tie": 8.803876550531736e-48,
+        "p_loss": 7.492692999195557e-48
+      }
+    },
+    "interaction": {
+      "fixed": {
+        "delta": 310,
+        "per100": 4.896541,
+        "positive_dates": 62,
+        "negative_dates": 24,
+        "ci95_1d": [
+          3.045576,
+          6.69292
+        ],
+        "ci95_7d": [
+          2.621505,
+          7.448342
+        ],
+        "ci95_14d": [
+          2.585041,
+          7.671476
+        ]
+      },
+      "averaged": {
+        "delta": 330.59369,
+        "per100": 5.221824,
+        "positive_dates": 68,
+        "negative_dates": 24,
+        "ci95_1d": [
+          3.399748,
+          7.010327
+        ],
+        "ci95_7d": [
+          2.908675,
+          7.917193
+        ],
+        "ci95_14d": [
+          2.986498,
+          8.013525
+        ]
+      }
+    },
+    "scheduled": 63778
+  },
+  "2024-10": {
+    "dates": 31,
+    "slots": 2195,
+    "pooled": {
+      "fixed": {
+        "delta": -69,
+        "per100": -3.143508,
+        "positive_dates": 9,
+        "negative_dates": 22,
+        "ci95_7d": [
+          -5.719538,
+          -0.5437
+        ],
+        "disruption_bounds": [
+          -88.0,
+          -62.0
+        ]
+      },
+      "averaged": {
+        "delta": -70.555184,
+        "per100": -3.214359,
+        "positive_dates": 9,
+        "negative_dates": 22,
+        "ci95_7d": [
+          -5.57519,
+          -0.767006
+        ],
+        "disruption_bounds": [
+          -87.429217,
+          -63.555184
+        ]
+      },
+      "fixed_hits": [
+        476,
+        407
+      ],
+      "ties": {
+        "cells": 31,
+        "split_cells": 31,
+        "tied_flights": 657,
+        "tied_slots": 351,
+        "challenger_tied_slots": 0
+      },
+      "lottery": {
+        "support": [
+          -119,
+          -12
+        ],
+        "q025": -79,
+        "median": -71,
+        "q975": -62,
+        "p_win": 0.0,
+        "p_tie": 0.0,
+        "p_loss": 1.0
+      }
+    },
+    "quota": {
+      "fixed": {
+        "delta": 26,
+        "per100": 1.18451,
+        "positive_dates": 18,
+        "negative_dates": 9,
+        "ci95_7d": [
+          -0.717505,
+          3.277173
+        ],
+        "disruption_bounds": [
+          12.0,
+          36.0
+        ]
+      },
+      "averaged": {
+        "delta": 28.341992,
+        "per100": 1.291207,
+        "positive_dates": 18,
+        "negative_dates": 13,
+        "ci95_7d": [
+          -0.269997,
+          2.903368
+        ],
+        "disruption_bounds": [
+          16.571566,
+          40.081885
+        ]
+      },
+      "fixed_hits": [
+        449,
+        475
+      ],
+      "ties": {
+        "cells": 186,
+        "split_cells": 184,
+        "tied_flights": 3603,
+        "tied_slots": 1908,
+        "challenger_tied_slots": 0
+      },
+      "lottery": {
+        "support": [
+          -294,
+          388
+        ],
+        "q025": 6,
+        "median": 28,
+        "q975": 50,
+        "p_win": 0.9933179534258648,
+        "p_tie": 0.0014934926691240666,
+        "p_loss": 0.005188553905011111
+      }
+    },
+    "interaction": {
+      "fixed": {
+        "delta": 95,
+        "per100": 4.328018,
+        "positive_dates": 22,
+        "negative_dates": 6,
+        "ci95_7d": [
+          1.665092,
+          6.771805
+        ]
+      },
+      "averaged": {
+        "delta": 98.897176,
+        "per100": 4.505566,
+        "positive_dates": 23,
+        "negative_dates": 8,
+        "ci95_7d": [
+          2.238031,
+          6.524025
+        ]
+      }
+    },
+    "scheduled": 22107
+  },
+  "2024-11": {
+    "dates": 30,
+    "slots": 2051,
+    "pooled": {
+      "fixed": {
+        "delta": 2,
+        "per100": 0.097513,
+        "positive_dates": 13,
+        "negative_dates": 16,
+        "ci95_7d": [
+          -10.212515,
+          9.967344
+        ],
+        "disruption_bounds": [
+          -37.0,
+          29.0
+        ]
+      },
+      "averaged": {
+        "delta": 0.904078,
+        "per100": 0.04408,
+        "positive_dates": 14,
+        "negative_dates": 16,
+        "ci95_7d": [
+          -10.216843,
+          9.774813
+        ],
+        "disruption_bounds": [
+          -38.082851,
+          27.792966
+        ]
+      },
+      "fixed_hits": [
+        485,
+        487
+      ],
+      "ties": {
+        "cells": 30,
+        "split_cells": 29,
+        "tied_flights": 547,
+        "tied_slots": 346,
+        "challenger_tied_slots": 0
+      },
+      "lottery": {
+        "support": [
+          -28,
+          47
+        ],
+        "q025": -6,
+        "median": 1,
+        "q975": 8,
+        "p_win": 0.5406314251753077,
+        "p_tie": 0.1048157469875687,
+        "p_loss": 0.35455282783712355
+      }
+    },
+    "quota": {
+      "fixed": {
+        "delta": 138,
+        "per100": 6.728425,
+        "positive_dates": 20,
+        "negative_dates": 8,
+        "ci95_7d": [
+          0.882993,
+          13.773884
+        ],
+        "disruption_bounds": [
+          116.0,
+          153.0
+        ]
+      },
+      "averaged": {
+        "delta": 137.595802,
+        "per100": 6.708718,
+        "positive_dates": 21,
+        "negative_dates": 9,
+        "ci95_7d": [
+          1.634978,
+          12.919424
+        ],
+        "disruption_bounds": [
+          117.693162,
+          151.974459
+        ]
+      },
+      "fixed_hits": [
+        461,
+        599
+      ],
+      "ties": {
+        "cells": 180,
+        "split_cells": 175,
+        "tied_flights": 3349,
+        "tied_slots": 1728,
+        "challenger_tied_slots": 0
+      },
+      "lottery": {
+        "support": [
+          -170,
+          465
+        ],
+        "q025": 117,
+        "median": 138,
+        "q975": 159,
+        "p_win": 1.0,
+        "p_tie": 1.3621059421422443e-39,
+        "p_loss": 5.054432648375737e-40
+      }
+    },
+    "interaction": {
+      "fixed": {
+        "delta": 136,
+        "per100": 6.630912,
+        "positive_dates": 20,
+        "negative_dates": 9,
+        "ci95_7d": [
+          2.60658,
+          11.870472
+        ]
+      },
+      "averaged": {
+        "delta": 136.691725,
+        "per100": 6.664638,
+        "positive_dates": 23,
+        "negative_dates": 7,
+        "ci95_7d": [
+          1.732157,
+          12.877188
+        ]
+      }
+    },
+    "scheduled": 20671
+  },
+  "2024-12": {
+    "dates": 31,
+    "slots": 2085,
+    "pooled": {
+      "fixed": {
+        "delta": 15,
+        "per100": 0.719424,
+        "positive_dates": 15,
+        "negative_dates": 15,
+        "ci95_7d": [
+          -3.056795,
+          4.834141
+        ],
+        "disruption_bounds": [
+          -8.0,
+          21.0
+        ]
+      },
+      "averaged": {
+        "delta": 13.76023,
+        "per100": 0.659963,
+        "positive_dates": 13,
+        "negative_dates": 18,
+        "ci95_7d": [
+          -2.98171,
+          4.612521
+        ],
+        "disruption_bounds": [
+          -10.120252,
+          19.76023
+        ]
+      },
+      "fixed_hits": [
+        526,
+        541
+      ],
+      "ties": {
+        "cells": 31,
+        "split_cells": 31,
+        "tied_flights": 647,
+        "tied_slots": 321,
+        "challenger_tied_slots": 0
+      },
+      "lottery": {
+        "support": [
+          -49,
+          80
+        ],
+        "q025": 4,
+        "median": 14,
+        "q975": 23,
+        "p_win": 0.9973776695373456,
+        "p_tie": 0.0012898528695211764,
+        "p_loss": 0.0013324775931331532
+      }
+    },
+    "quota": {
+      "fixed": {
+        "delta": 94,
+        "per100": 4.508393,
+        "positive_dates": 20,
+        "negative_dates": 10,
+        "ci95_7d": [
+          1.866373,
+          6.827886
+        ],
+        "disruption_bounds": [
+          81.0,
+          106.0
+        ]
+      },
+      "averaged": {
+        "delta": 108.765018,
+        "per100": 5.216548,
+        "positive_dates": 24,
+        "negative_dates": 7,
+        "ci95_7d": [
+          2.552741,
+          7.611401
+        ],
+        "disruption_bounds": [
+          95.615408,
+          120.413936
+        ]
+      },
+      "fixed_hits": [
+        548,
+        642
+      ],
+      "ties": {
+        "cells": 186,
+        "split_cells": 173,
+        "tied_flights": 3143,
+        "tied_slots": 1777,
+        "challenger_tied_slots": 0
+      },
+      "lottery": {
+        "support": [
+          -223,
+          506
+        ],
+        "q025": 87,
+        "median": 109,
+        "q975": 131,
+        "p_win": 1.0,
+        "p_tie": 6.560709914864495e-23,
+        "p_loss": 4.429671178408257e-23
+      }
+    },
+    "interaction": {
+      "fixed": {
+        "delta": 79,
+        "per100": 3.788969,
+        "positive_dates": 20,
+        "negative_dates": 9,
+        "ci95_7d": [
+          -0.19467,
+          7.503639
+        ]
+      },
+      "averaged": {
+        "delta": 95.004789,
+        "per100": 4.556585,
+        "positive_dates": 22,
+        "negative_dates": 9,
+        "ci95_7d": [
+          0.567468,
+          8.18703
+        ]
+      }
+    },
+    "scheduled": 21000
+  },
+  "2025-01": {
+    "dates": 31,
+    "slots": 1897,
+    "pooled": {
+      "fixed": {
+        "delta": -112,
+        "per100": -5.904059,
+        "positive_dates": 5,
+        "negative_dates": 24,
+        "ci95_1d": [
+          -8.995907,
+          -2.763206
+        ],
+        "ci95_7d": [
+          -8.222714,
+          -3.839864
+        ],
+        "ci95_14d": [
+          -7.629933,
+          -4.0505
+        ],
+        "disruption_bounds": [
+          -170.0,
+          -103.0
+        ]
+      },
+      "averaged": {
+        "delta": -108.80788,
+        "per100": -5.735787,
+        "positive_dates": 5,
+        "negative_dates": 26,
+        "ci95_1d": [
+          -8.682579,
+          -2.765646
+        ],
+        "ci95_7d": [
+          -7.850464,
+          -3.733534
+        ],
+        "ci95_14d": [
+          -7.25112,
+          -4.080615
+        ],
+        "disruption_bounds": [
+          -167.746552,
+          -99.80788
+        ]
+      },
+      "fixed_hits": [
+        434,
+        322
+      ],
+      "ties": {
+        "cells": 31,
+        "split_cells": 30,
+        "tied_flights": 587,
+        "tied_slots": 297,
+        "challenger_tied_slots": 0
+      },
+      "lottery": {
+        "support": [
+          -148,
+          -64
+        ],
+        "q025": -116,
+        "median": -109,
+        "q975": -101,
+        "p_win": 0.0,
+        "p_tie": 0.0,
+        "p_loss": 1.0
+      }
+    },
+    "quota": {
+      "fixed": {
+        "delta": 32,
+        "per100": 1.686874,
+        "positive_dates": 18,
+        "negative_dates": 11,
+        "ci95_1d": [
+          -0.378604,
+          3.757381
+        ],
+        "ci95_7d": [
+          0.269833,
+          3.110426
+        ],
+        "ci95_14d": [
+          0.433135,
+          2.882637
+        ],
+        "disruption_bounds": [
+          -7.0,
+          73.0
+        ]
+      },
+      "averaged": {
+        "delta": 23.502259,
+        "per100": 1.238917,
+        "positive_dates": 20,
+        "negative_dates": 11,
+        "ci95_1d": [
+          -0.83378,
+          3.297015
+        ],
+        "ci95_7d": [
+          -0.210073,
+          2.818901
+        ],
+        "ci95_14d": [
+          0.15061,
+          2.34266
+        ],
+        "disruption_bounds": [
+          -17.35937,
+          63.441168
+        ]
+      },
+      "fixed_hits": [
+        434,
+        466
+      ],
+      "ties": {
+        "cells": 186,
+        "split_cells": 170,
+        "tied_flights": 2695,
+        "tied_slots": 1471,
+        "challenger_tied_slots": 0
+      },
+      "lottery": {
+        "support": [
+          -219,
+          306
+        ],
+        "q025": 5,
+        "median": 23,
+        "q975": 43,
+        "p_win": 0.9913250762171648,
+        "p_tie": 0.0021610948364118795,
+        "p_loss": 0.006513828946423313
+      }
+    },
+    "interaction": {
+      "fixed": {
+        "delta": 144,
+        "per100": 7.590933,
+        "positive_dates": 23,
+        "negative_dates": 6,
+        "ci95_1d": [
+          4.665951,
+          10.615738
+        ],
+        "ci95_7d": [
+          5.320232,
+          9.891889
+        ],
+        "ci95_14d": [
+          5.907173,
+          9.263169
+        ]
+      },
+      "averaged": {
+        "delta": 132.310138,
+        "per100": 6.974704,
+        "positive_dates": 24,
+        "negative_dates": 7,
+        "ci95_1d": [
+          4.331983,
+          9.789273
+        ],
+        "ci95_7d": [
+          4.618251,
+          9.450551
+        ],
+        "ci95_14d": [
+          5.350885,
+          8.604226
+        ]
+      }
+    },
+    "scheduled": 19131
+  },
+  "capacity_sensitivity": {
+    "5": {
+      "Q4": {
+        "dates": 92,
+        "slots": 3139,
+        "pooled": {
+          "fixed": {
+            "delta": -138,
+            "per100": -4.396305,
+            "positive_dates": 26,
+            "negative_dates": 63,
+            "ci95_1d": [
+              -7.610474,
+              -1.143058
+            ],
+            "ci95_7d": [
+              -9.281958,
+              0.53897
+            ],
+            "ci95_14d": [
+              -9.601183,
+              0.746188
+            ],
+            "disruption_bounds": [
+              -205.0,
+              -125.0
+            ]
+          },
+          "averaged": {
+            "delta": -135.0029,
+            "per100": -4.300825,
+            "positive_dates": 28,
+            "negative_dates": 64,
+            "ci95_1d": [
+              -7.483238,
+              -1.107994
+            ],
+            "ci95_7d": [
+              -9.294043,
+              0.667621
+            ],
+            "ci95_14d": [
+              -9.5248,
+              0.814287
+            ],
+            "disruption_bounds": [
+              -201.540179,
+              -121.574329
+            ]
+          },
+          "fixed_hits": [
+            795,
+            657
+          ],
+          "ties": {
+            "cells": 92,
+            "split_cells": 81,
+            "tied_flights": 1004,
+            "tied_slots": 503,
+            "challenger_tied_slots": 0
+          },
+          "lottery": {
+            "support": [
+              -223,
+              -50
+            ],
+            "q025": -146,
+            "median": -135,
+            "q975": -124,
+            "p_win": 0.0,
+            "p_tie": 0.0,
+            "p_loss": 1.0
+          }
+        },
+        "quota": {
+          "fixed": {
+            "delta": 187,
+            "per100": 5.957311,
+            "positive_dates": 57,
+            "negative_dates": 25,
+            "ci95_1d": [
+              3.426171,
+              8.495735
+            ],
+            "ci95_7d": [
+              2.707055,
+              9.863905
+            ],
+            "ci95_14d": [
+              2.744579,
+              9.862798
+            ],
+            "disruption_bounds": [
+              153.0,
+              209.0
+            ]
+          },
+          "averaged": {
+            "delta": 198.616584,
+            "per100": 6.327384,
+            "positive_dates": 69,
+            "negative_dates": 23,
+            "ci95_1d": [
+              4.317227,
+              8.391392
+            ],
+            "ci95_7d": [
+              3.473072,
+              9.701356
+            ],
+            "ci95_14d": [
+              3.468242,
+              9.679992
+            ],
+            "disruption_bounds": [
+              171.64001,
+              219.400966
+            ]
+          },
+          "fixed_hits": [
+            724,
+            911
+          ],
+          "ties": {
+            "cells": 552,
+            "split_cells": 542,
+            "tied_flights": 9728,
+            "tied_slots": 2945,
+            "challenger_tied_slots": 0
+          },
+          "lottery": {
+            "support": [
+              -966,
+              852
+            ],
+            "q025": 164,
+            "median": 199,
+            "q975": 233,
+            "p_win": 1.0,
+            "p_tie": 1.2903113363453363e-28,
+            "p_loss": 1.5446012863401408e-28
+          }
+        },
+        "interaction": {
+          "fixed": {
+            "delta": 325,
+            "per100": 10.353616,
+            "positive_dates": 63,
+            "negative_dates": 22,
+            "ci95_1d": [
+              7.181436,
+              13.605672
+            ],
+            "ci95_7d": [
+              6.629978,
+              15.014852
+            ],
+            "ci95_14d": [
+              6.65807,
+              15.312716
+            ]
+          },
+          "averaged": {
+            "delta": 333.619484,
+            "per100": 10.628209,
+            "positive_dates": 70,
+            "negative_dates": 22,
+            "ci95_1d": [
+              7.644148,
+              13.764647
+            ],
+            "ci95_7d": [
+              6.900133,
+              15.245199
+            ],
+            "ci95_14d": [
+              7.062332,
+              15.321906
+            ]
+          }
+        },
+        "scheduled": 63778
+      },
+      "2025-01": {
+        "dates": 31,
+        "slots": 940,
+        "pooled": {
+          "fixed": {
+            "delta": -102,
+            "per100": -10.851064,
+            "positive_dates": 6,
+            "negative_dates": 22,
+            "ci95_1d": [
+              -16.016037,
+              -5.668247
+            ],
+            "ci95_7d": [
+              -14.877853,
+              -6.586169
+            ],
+            "ci95_14d": [
+              -13.661287,
+              -7.805907
+            ],
+            "disruption_bounds": [
+              -148.0,
+              -100.0
+            ]
+          },
+          "averaged": {
+            "delta": -103.3502,
+            "per100": -10.994702,
+            "positive_dates": 6,
+            "negative_dates": 23,
+            "ci95_1d": [
+              -16.021493,
+              -5.844513
+            ],
+            "ci95_7d": [
+              -14.94497,
+              -6.940409
+            ],
+            "ci95_14d": [
+              -13.765174,
+              -8.053551
+            ],
+            "disruption_bounds": [
+              -149.266866,
+              -101.3502
+            ]
+          },
+          "fixed_hits": [
+            228,
+            126
+          ],
+          "ties": {
+            "cells": 31,
+            "split_cells": 28,
+            "tied_flights": 250,
+            "tied_slots": 125,
+            "challenger_tied_slots": 0
+          },
+          "lottery": {
+            "support": [
+              -117,
+              -92
+            ],
+            "q025": -108,
+            "median": -103,
+            "q975": -99,
+            "p_win": 0.0,
+            "p_tie": 0.0,
+            "p_loss": 1.0
+          }
+        },
+        "quota": {
+          "fixed": {
+            "delta": 19,
+            "per100": 2.021277,
+            "positive_dates": 18,
+            "negative_dates": 10,
+            "ci95_1d": [
+              -1.253918,
+              5.130893
+            ],
+            "ci95_7d": [
+              -0.329317,
+              4.426606
+            ],
+            "ci95_14d": [
+              0.109766,
+              3.954214
+            ],
+            "disruption_bounds": [
+              -5.0,
+              40.0
+            ]
+          },
+          "averaged": {
+            "delta": 14.650858,
+            "per100": 1.558602,
+            "positive_dates": 19,
+            "negative_dates": 12,
+            "ci95_1d": [
+              -1.086069,
+              4.138129
+            ],
+            "ci95_7d": [
+              -1.30278,
+              4.34031
+            ],
+            "ci95_14d": [
+              0.021142,
+              3.300755
+            ],
+            "disruption_bounds": [
+              -9.548315,
+              37.329906
+            ]
+          },
+          "fixed_hits": [
+            216,
+            235
+          ],
+          "ties": {
+            "cells": 186,
+            "split_cells": 185,
+            "tied_flights": 2684,
+            "tied_slots": 908,
+            "challenger_tied_slots": 0
+          },
+          "lottery": {
+            "support": [
+              -297,
+              208
+            ],
+            "q025": -4,
+            "median": 15,
+            "q975": 33,
+            "p_win": 0.9326597868041121,
+            "p_tie": 0.012659950751891549,
+            "p_loss": 0.05468026244399633
+          }
+        },
+        "interaction": {
+          "fixed": {
+            "delta": 121,
+            "per100": 12.87234,
+            "positive_dates": 18,
+            "negative_dates": 7,
+            "ci95_1d": [
+              6.403244,
+              19.401562
+            ],
+            "ci95_7d": [
+              6.805652,
+              18.552521
+            ],
+            "ci95_14d": [
+              8.653615,
+              16.808511
+            ]
+          },
+          "averaged": {
+            "delta": 118.001058,
+            "per100": 12.553304,
+            "positive_dates": 21,
+            "negative_dates": 10,
+            "ci95_1d": [
+              6.500234,
+              18.59995
+            ],
+            "ci95_7d": [
+              6.206513,
+              18.446549
+            ],
+            "ci95_14d": [
+              8.907825,
+              15.984171
+            ]
+          }
+        },
+        "scheduled": 19131
+      }
+    },
+    "20": {
+      "Q4": {
+        "dates": 92,
+        "slots": 12716,
+        "pooled": {
+          "fixed": {
+            "delta": 124,
+            "per100": 0.975149,
+            "positive_dates": 44,
+            "negative_dates": 47,
+            "ci95_1d": [
+              -0.564374,
+              2.555429
+            ],
+            "ci95_7d": [
+              -1.17213,
+              3.338663
+            ],
+            "ci95_14d": [
+              -1.33601,
+              3.483736
+            ],
+            "disruption_bounds": [
+              51.0,
+              185.0
+            ]
+          },
+          "averaged": {
+            "delta": 115.428214,
+            "per100": 0.90774,
+            "positive_dates": 44,
+            "negative_dates": 48,
+            "ci95_1d": [
+              -0.649386,
+              2.491787
+            ],
+            "ci95_7d": [
+              -1.243709,
+              3.279952
+            ],
+            "ci95_14d": [
+              -1.41467,
+              3.428669
+            ],
+            "disruption_bounds": [
+              42.333364,
+              177.309637
+            ]
+          },
+          "fixed_hits": [
+            2974,
+            3098
+          ],
+          "ties": {
+            "cells": 92,
+            "split_cells": 88,
+            "tied_flights": 1875,
+            "tied_slots": 1092,
+            "challenger_tied_slots": 0
+          },
+          "lottery": {
+            "support": [
+              -7,
+              277
+            ],
+            "q025": 102,
+            "median": 115,
+            "q975": 129,
+            "p_win": 1.0,
+            "p_tie": 2.5353900932383083e-75,
+            "p_loss": 3.545842293658088e-77
+          }
+        },
+        "quota": {
+          "fixed": {
+            "delta": 293,
+            "per100": 2.304184,
+            "positive_dates": 55,
+            "negative_dates": 30,
+            "ci95_1d": [
+              1.203381,
+              3.436622
+            ],
+            "ci95_7d": [
+              0.839365,
+              3.997809
+            ],
+            "ci95_14d": [
+              0.68859,
+              4.058017
+            ],
+            "disruption_bounds": [
+              236.0,
+              358.0
+            ]
+          },
+          "averaged": {
+            "delta": 309.327744,
+            "per100": 2.432587,
+            "positive_dates": 58,
+            "negative_dates": 34,
+            "ci95_1d": [
+              1.33141,
+              3.554873
+            ],
+            "ci95_7d": [
+              0.977249,
+              4.155489
+            ],
+            "ci95_14d": [
+              0.84677,
+              4.160768
+            ],
+            "disruption_bounds": [
+              256.373977,
+              374.427497
+            ]
+          },
+          "fixed_hits": [
+            2890,
+            3183
+          ],
+          "ties": {
+            "cells": 552,
+            "split_cells": 484,
+            "tied_flights": 7934,
+            "tied_slots": 3471,
+            "challenger_tied_slots": 0
+          },
+          "lottery": {
+            "support": [
+              -222,
+              782
+            ],
+            "q025": 284,
+            "median": 309,
+            "q975": 335,
+            "p_win": 1.0,
+            "p_tie": 7.139031955666978e-127,
+            "p_loss": 1.1795049894833315e-127
+          }
+        },
+        "interaction": {
+          "fixed": {
+            "delta": 169,
+            "per100": 1.329034,
+            "positive_dates": 56,
+            "negative_dates": 31,
+            "ci95_1d": [
+              0.354204,
+              2.322138
+            ],
+            "ci95_7d": [
+              0.249474,
+              2.516381
+            ],
+            "ci95_14d": [
+              0.20835,
+              2.611499
+            ]
+          },
+          "averaged": {
+            "delta": 193.89953,
+            "per100": 1.524847,
+            "positive_dates": 58,
+            "negative_dates": 34,
+            "ci95_1d": [
+              0.549504,
+              2.509733
+            ],
+            "ci95_7d": [
+              0.420749,
+              2.76491
+            ],
+            "ci95_14d": [
+              0.348692,
+              2.909706
+            ]
+          }
+        },
+        "scheduled": 63778
+      },
+      "2025-01": {
+        "dates": 31,
+        "slots": 3812,
+        "pooled": {
+          "fixed": {
+            "delta": -73,
+            "per100": -1.915005,
+            "positive_dates": 10,
+            "negative_dates": 20,
+            "ci95_1d": [
+              -3.771615,
+              -0.025895
+            ],
+            "ci95_7d": [
+              -4.067028,
+              -0.124719
+            ],
+            "ci95_14d": [
+              -3.567625,
+              -0.431931
+            ],
+            "disruption_bounds": [
+              -156.0,
+              -52.0
+            ]
+          },
+          "averaged": {
+            "delta": -77.474493,
+            "per100": -2.032384,
+            "positive_dates": 10,
+            "negative_dates": 21,
+            "ci95_1d": [
+              -3.817487,
+              -0.169169
+            ],
+            "ci95_7d": [
+              -4.048587,
+              -0.299416
+            ],
+            "ci95_14d": [
+              -3.559072,
+              -0.65774
+            ],
+            "disruption_bounds": [
+              -158.992477,
+              -55.992037
+            ]
+          },
+          "fixed_hits": [
+            875,
+            802
+          ],
+          "ties": {
+            "cells": 31,
+            "split_cells": 29,
+            "tied_flights": 590,
+            "tied_slots": 308,
+            "challenger_tied_slots": 0
+          },
+          "lottery": {
+            "support": [
+              -122,
+              -29
+            ],
+            "q025": -85,
+            "median": -77,
+            "q975": -69,
+            "p_win": 0.0,
+            "p_tie": 0.0,
+            "p_loss": 1.0
+          }
+        },
+        "quota": {
+          "fixed": {
+            "delta": 54,
+            "per100": 1.416579,
+            "positive_dates": 17,
+            "negative_dates": 13,
+            "ci95_1d": [
+              -0.07823,
+              2.921694
+            ],
+            "ci95_7d": [
+              0.323535,
+              2.634339
+            ],
+            "ci95_14d": [
+              0.324939,
+              2.482093
+            ],
+            "disruption_bounds": [
+              -9.0,
+              103.0
+            ]
+          },
+          "averaged": {
+            "delta": 60.099924,
+            "per100": 1.576598,
+            "positive_dates": 20,
+            "negative_dates": 11,
+            "ci95_1d": [
+              0.244087,
+              2.913799
+            ],
+            "ci95_7d": [
+              0.601594,
+              2.645161
+            ],
+            "ci95_14d": [
+              0.606057,
+              2.535849
+            ],
+            "disruption_bounds": [
+              -2.043504,
+              108.156028
+            ]
+          },
+          "fixed_hits": [
+            858,
+            912
+          ],
+          "ties": {
+            "cells": 186,
+            "split_cells": 154,
+            "tied_flights": 2280,
+            "tied_slots": 630,
+            "challenger_tied_slots": 0
+          },
+          "lottery": {
+            "support": [
+              -107,
+              156
+            ],
+            "q025": 47,
+            "median": 60,
+            "q975": 73,
+            "p_win": 1.0,
+            "p_tie": 2.378735067566151e-19,
+            "p_loss": 8.523799461792297e-20
+          }
+        },
+        "interaction": {
+          "fixed": {
+            "delta": 127,
+            "per100": 3.331584,
+            "positive_dates": 24,
+            "negative_dates": 4,
+            "ci95_1d": [
+              1.717935,
+              5.007767
+            ],
+            "ci95_7d": [
+              1.583937,
+              5.334747
+            ],
+            "ci95_14d": [
+              2.157322,
+              4.478785
+            ]
+          },
+          "averaged": {
+            "delta": 137.574417,
+            "per100": 3.608983,
+            "positive_dates": 25,
+            "negative_dates": 6,
+            "ci95_1d": [
+              2.123197,
+              5.145025
+            ],
+            "ci95_7d": [
+              1.93745,
+              5.467905
+            ],
+            "ci95_14d": [
+              2.577985,
+              4.65132
+            ]
+          }
+        },
+        "scheduled": 19131
+      }
+    }
+  },
+  "design": {
+    "percent": 10,
+    "draws": 10000,
+    "seed_plus_block_length": 20241212,
+    "scorer_sha256": "156ca49508eaa302361858dc8bbb97dc4b709b80e56991d27f70c47d9619f56c",
+    "published_sha256": "13e05875774500969fa425200a2b6340b0352b4c4d770eb3ca10b11c61a059eb"
+  }
+}

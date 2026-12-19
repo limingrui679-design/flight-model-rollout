@@ -40,9 +40,26 @@ export default async function verifyExtension(page) {
   assert.equal(await menu.inputValue(), "0");
 
   const choices = await menu.locator("option").allTextContents();
-  assert(choices.length >= 2);
+  assert.equal(choices.length, 12);
+  const results = JSON.parse(readFileSync(new URL("../boundary/results.json", import.meta.url), "utf8"));
+  const jsonLink = d.locator(".rp-body > .rp-links a[download]");
+  const bound = results["2025-01"].quota;
+  await d.locator('button[data-jump="1"]').click();
+  assert.equal(await menu.inputValue(), "5");
+  assert.equal(await pick.inputValue(), "0");
+  assert((await d.locator(".rp-find").textContent()).includes(bound.ties.tied_slots.toLocaleString("en-US")));
+  const desc = await plot.getAttribute("aria-label");
+  assert(desc.includes(bound.averaged.per100.toFixed(2)));
+  assert(desc.includes(bound.fixed.per100.toFixed(2)));
+  assert.equal(await d.locator(".rp-jumps button[aria-pressed=true]").count(), 1);
+  assert((await d.locator('.rp-body > .rp-links a').nth(1).getAttribute('href')).endsWith('/boundary'));
+  await d.locator('button[data-jump="5"]').click();
+  assert.equal(await menu.inputValue(), "11");
+  assert((await d.locator(".rp-find").textContent()).includes((bound.lottery.p_win * 100).toFixed(2)));
   for (const [i, title] of choices.entries()) {
     await menu.selectOption(String(i));
+    assert((await jsonLink.getAttribute("href")).endsWith(i >= 5 ? "/boundary.json" : "/extension.json"));
+    assert.equal((await d.locator("h2").textContent()) === study.title, i < 5);
     assert((await d.locator(".rp-key").innerText()).includes(title));
     assert((await d.locator(".rp-reading").innerText()).length > 15);
     assert.equal(await pick.locator("option").count(), await labels.count());
