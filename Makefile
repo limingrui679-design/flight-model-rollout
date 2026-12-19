@@ -1,6 +1,7 @@
 PYTHON ?= python
 .PHONY: verify reproduce sources analyze
 verify:
+	$(PYTHON) -B product/validation/replication/test_download.py
 	$(PYTHON) -m tools.verify
 	$(PYTHON) -m tools.verify --q4 --model confirmation/artifacts/model.json --out confirmation/results
 reproduce:

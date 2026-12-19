@@ -8,8 +8,12 @@ import runpy
 import sys
 from collections import Counter, defaultdict
 from datetime import date, timedelta
+from http.client import IncompleteRead
 from pathlib import Path
+from tempfile import TemporaryDirectory
+from time import sleep
 from unittest.mock import patch
+from urllib.error import HTTPError, URLError
 from urllib.request import urlopen
 from zipfile import ZipFile
 
@@ -34,19 +38,48 @@ def require(cond, why):
         raise ValueError(why)
 
 
-def load_month(month, cache, ext):
+def download(month):
+    """Repeat a short or transiently failed transfer, always from byte zero."""
+    url = SOURCE.format(month)
+    for attempt in range(4):
+        try:
+            with urlopen(url, timeout=240) as stream:
+                expected = stream.headers.get("Content-Length")
+                data = bytearray()
+                while chunk := stream.read(1024 * 1024):
+                    data.extend(chunk)
+                if expected and len(data) < int(expected):
+                    raise IncompleteRead(data, int(expected) - len(data))
+                return data
+        except HTTPError as exc:
+            exc.close()
+            if exc.code not in {408, 429, 500, 502, 503, 504} or attempt == 3:
+                raise
+        except (IncompleteRead, URLError, TimeoutError, ConnectionError):
+            if attempt == 3:
+                raise
+        sleep(2**attempt)
+
+
+def archive(month, cache):
+    """Verify the publisher digest before parsing or publishing a cache entry."""
     file = cache / f"{month}.zip" if cache else None
-    if file and file.exists():
-        data = file.read_bytes()
-    else:
-        with urlopen(SOURCE.format(month), timeout=240) as stream:
-            data = stream.read()
+    cached = file is not None and file.exists()
+    data = file.read_bytes() if cached else download(month)
     require(
         hashlib.sha256(data).hexdigest() == DIGEST[month], f"source changed: {month}"
     )
-    if file and not file.exists():
+    if file and not cached:
         file.parent.mkdir(parents=True, exist_ok=True)
-        file.write_bytes(data)
+        with TemporaryDirectory(dir=file.parent) as tmp:
+            pending = Path(tmp) / file.name
+            pending.write_bytes(data)
+            pending.replace(file)
+    return data
+
+
+def load_month(month, cache, ext):
+    data = archive(month, cache)
     counts = Counter()
     seen = {}
     with ZipFile(io.BytesIO(data)) as z, patch.dict(ext.ZONES, OTHER):

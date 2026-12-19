@@ -20,3 +20,5 @@ python3 -B experiment.py --root ../../.. --check
 ```
 
 Add `--cache PATH` for offline replay with the six original ZIPs named `4.zip` through `9.zip`. The command downloads any missing archives from BTS. See [design.txt](design.txt) for the analysis choices. Daily audit rows list the two groups in original/new order. Each vector contains slots, pooled incumbent and challenger hits, quota incumbent and challenger hits, then unverified incumbent-only and challenger-only counts under pooling and quotas.
+
+Use the same cache when resuming. The [shared monthly reader](../replication/README.md#reproduce) retries interrupted downloads and saves only verified archives.
