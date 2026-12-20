@@ -8,6 +8,30 @@ Divide a fixed number of daily alerts across six airports. Reveal the delays and
 
 [![Release desk · desktop screenshot](screens/desktop.png)](https://flight-rollout.limingrui2.chatgpt.site/#release)
 
+## Which airports should switch first?
+
+[Allow three switches](https://flight-rollout.limingrui2.chatgpt.site/?view=launch#release) · [Require a nonnegative result at each airport](https://flight-rollout.limingrui2.chatgpt.site/?view=launch&budget=3&rule=each&seed=0#release) · [Inspect the nine-airport ledger](https://github.com/limingrui679-design/flight-model-rollout/tree/7ef616a0d592d7f7ce8c3893e41fec708731075a/comparisons/rollout_gate)
+
+The historical hit rule chose DEN, JFK and SFO. They found 246 more verified delays in October–December 2025 using the same 9,612 alerts. Protecting the worst historical block picked SFO alone and gained 96. The airport-by-airport safeguard produced the same decisions at every cap. The extra safeguard was redundant in this sample.
+
+| Limit | Selected on past hits | Worst historical change per 100 slots | Q4 change | Q4 incomplete-outcome bounds | Best Q4 change in hindsight |
+|---:|---|---:|---:|---:|---:|
+| 1 | SFO | +0.32 | +96 | +90 to +104 | +190 |
+| 2 | JFK, SFO | −0.09 | +130 | +107 to +152 | +306 |
+| 3 | DEN, JFK, SFO | −0.19 | +246 | +216 to +277 | +402 |
+
+**Selection.** Compare every subset of nine origins, including no switches. Fit on April–June and July–August, then leave September out. A switch means using the candidate ranking for that airport at its existing daily quota. The earlier six-airport experiment on the main desk uses a separate roster.
+
+* Past hits maximises the verified gain over both blocks using the original tie order.
+* Worst block maximises the smallest gain per 100 network slots over two blocks and 16 deterministic tie orders. For the lower endpoint, debit every unknown flagged only by the incumbent. The upper endpoint credits the candidate's unmatched unknowns. Shared alerts cancel.
+* Each airport adds a constraint that every switched origin must have a nonnegative lower endpoint in each block and order. Equal objectives favour higher historical hits, fewer switches, then alphabetical order. The original tie order sets the secondary hit total.
+
+**Evaluation.** Freeze the set before opening the 96,563 Q4 departures. The tie selector changes Q4 scoring alone. At a cap of three, the past-hit plan gains 209–246 across the 16 orders. Hindsight sums the largest positive verified changes at the same cap after observing Q4. These are sensitivity checks on one roster. [BTS inputs](https://github.com/limingrui679-design/flight-model-rollout/tree/7ef616a0d592d7f7ce8c3893e41fec708731075a/comparisons/rollout_gate/sources.json) and the [original analysis plan](https://github.com/limingrui679-design/flight-model-rollout/tree/7ef616a0d592d7f7ce8c3893e41fec708731075a/comparisons/rollout_gate/PLAN.md) describe the schedule and the reporting-delay approximation.
+
+**View rows** opens the comparison table. **Export CSV** downloads these values. **Share view** opens a link with the current choices. From `product/`, `python3 -I -B -S decisions/check.py` regenerates the data in memory. `node decisions/independent.mjs` repeats the calculation independently. `npm test` also runs the [boundary tests](decisions/edge_cases.py). Use Python 3.11+ and Node 22.
+
+[![Comparison with the starting settings](screens/decisions.png)](https://flight-rollout.limingrui2.chatgpt.site/?view=launch#release)
+
 ## Try it
 
 Use 10% daily capacity in the Q4 replay. With the same 6,331 alert slots, the challenger captures 258 additional delays under airport quotas and 52 fewer under one pooled queue. Inspect the alert ledger to see which flights account for the reversal.

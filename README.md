@@ -4,6 +4,8 @@
 
 Divide a fixed number of daily alerts across six airports. Reveal the delays and trace which flights changed sides.
 
+[Limit rollout to three airports](https://flight-rollout.limingrui2.chatgpt.site/?view=launch#release). A nine-airport replay finds 246 additional verified delays when choosing on historical hits. Optimising for the worst earlier block gains 96 at the same alert budget.
+
 <details>
 <summary>Preview on desktop and mobile</summary>
 
