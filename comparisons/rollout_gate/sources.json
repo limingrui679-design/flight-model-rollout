@@ -1,0 +1,59 @@
+{
+  "10": {
+    "eligible": 33523,
+    "sha256": "05d14d3fd67fa3e04b97c4d6bc7386f4a6c1cda13d2506cf0e9f0a6c620ed111",
+    "source": 605844,
+    "unique": 33523,
+    "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_10.zip"
+  },
+  "11": {
+    "bad_schedule": 1,
+    "eligible": 31190,
+    "sha256": "6d5b68eea3ebb25f3cb2843e701a6c809b5455301b3bbd7802a20d522ed770c8",
+    "source": 570550,
+    "unique": 31191,
+    "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_11.zip"
+  },
+  "12": {
+    "eligible": 31850,
+    "sha256": "a2af96d186bc9997fef47382b8589198281c9a722286d88f30032af8ee7dcd0f",
+    "source": 582304,
+    "unique": 31850,
+    "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_12.zip"
+  },
+  "4": {
+    "eligible": 31420,
+    "sha256": "f3718431e988e2afd53a1714dfca37f67355b6fc06b02eb506bffa39300d608c",
+    "source": 583950,
+    "unique": 31420,
+    "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_4.zip"
+  },
+  "5": {
+    "eligible": 34006,
+    "sha256": "17c3419d7169b313b2bc8ddd3fd57e1e2d4d959c35f2da17f6a5610d4bac7d63",
+    "source": 605648,
+    "unique": 34006,
+    "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_5.zip"
+  },
+  "6": {
+    "eligible": 34428,
+    "sha256": "087b75e4e059516ca1181e58955d062f341933adb2706e5b2404ed10c9ecbdc6",
+    "source": 611575,
+    "unique": 34428,
+    "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_6.zip"
+  },
+  "7": {
+    "eligible": 35312,
+    "sha256": "74309a3a734d5104b4c212390c06eb3acacff15124b9cea49ba7d69a609a0d19",
+    "source": 631428,
+    "unique": 35312,
+    "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_7.zip"
+  },
+  "8": {
+    "eligible": 34094,
+    "sha256": "405668b8a807266236a635efbc1e9364abfb756db1a5c895e45abc9c7b7684f1",
+    "source": 602378,
+    "unique": 34094,
+    "url": "https://www.transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_8.zip"
+  }
+}

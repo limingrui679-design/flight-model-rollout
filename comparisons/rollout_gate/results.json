@@ -1,0 +1,1283 @@
+[
+  {
+    "seed": 0,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3035,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 0,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 480,
+    "low": 350,
+    "high": 597,
+    "paired_per100": 4.9938,
+    "block_interval": [
+      2.3581,
+      7.5378
+    ]
+  },
+  {
+    "seed": 0,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3281,
+    "delta": 246,
+    "low": 216,
+    "high": 277,
+    "paired_per100": 2.5593,
+    "block_interval": [
+      1.8763,
+      3.2876
+    ]
+  },
+  {
+    "seed": 0,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3131,
+    "delta": 96,
+    "low": 90,
+    "high": 104,
+    "paired_per100": 0.9988,
+    "block_interval": [
+      0.6552,
+      1.3346
+    ]
+  },
+  {
+    "seed": 1,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3105,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 1,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 410,
+    "low": 287,
+    "high": 522,
+    "paired_per100": 4.2655,
+    "block_interval": [
+      1.7344,
+      6.7204
+    ]
+  },
+  {
+    "seed": 1,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3314,
+    "delta": 209,
+    "low": 180,
+    "high": 238,
+    "paired_per100": 2.1744,
+    "block_interval": [
+      1.4841,
+      2.8791
+    ]
+  },
+  {
+    "seed": 1,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3195,
+    "delta": 90,
+    "low": 85,
+    "high": 97,
+    "paired_per100": 0.9363,
+    "block_interval": [
+      0.5786,
+      1.2825
+    ]
+  },
+  {
+    "seed": 2,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3099,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 2,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 416,
+    "low": 280,
+    "high": 530,
+    "paired_per100": 4.3279,
+    "block_interval": [
+      1.9593,
+      6.5951
+    ]
+  },
+  {
+    "seed": 2,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3324,
+    "delta": 225,
+    "low": 193,
+    "high": 258,
+    "paired_per100": 2.3408,
+    "block_interval": [
+      1.6729,
+      2.9987
+    ]
+  },
+  {
+    "seed": 2,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3192,
+    "delta": 93,
+    "low": 88,
+    "high": 100,
+    "paired_per100": 0.9675,
+    "block_interval": [
+      0.5953,
+      1.339
+    ]
+  },
+  {
+    "seed": 3,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3085,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 3,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 430,
+    "low": 302,
+    "high": 549,
+    "paired_per100": 4.4736,
+    "block_interval": [
+      1.8777,
+      7.1137
+    ]
+  },
+  {
+    "seed": 3,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3301,
+    "delta": 216,
+    "low": 185,
+    "high": 245,
+    "paired_per100": 2.2472,
+    "block_interval": [
+      1.4579,
+      3.0647
+    ]
+  },
+  {
+    "seed": 3,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3181,
+    "delta": 96,
+    "low": 90,
+    "high": 103,
+    "paired_per100": 0.9988,
+    "block_interval": [
+      0.6186,
+      1.3749
+    ]
+  },
+  {
+    "seed": 4,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3027,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 4,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 488,
+    "low": 355,
+    "high": 601,
+    "paired_per100": 5.077,
+    "block_interval": [
+      2.7393,
+      7.3481
+    ]
+  },
+  {
+    "seed": 4,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3265,
+    "delta": 238,
+    "low": 207,
+    "high": 271,
+    "paired_per100": 2.4761,
+    "block_interval": [
+      1.7572,
+      3.2043
+    ]
+  },
+  {
+    "seed": 4,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3123,
+    "delta": 96,
+    "low": 90,
+    "high": 103,
+    "paired_per100": 0.9988,
+    "block_interval": [
+      0.606,
+      1.3911
+    ]
+  },
+  {
+    "seed": 5,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3069,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 5,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 446,
+    "low": 327,
+    "high": 563,
+    "paired_per100": 4.64,
+    "block_interval": [
+      2.0735,
+      7.1827
+    ]
+  },
+  {
+    "seed": 5,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3278,
+    "delta": 209,
+    "low": 178,
+    "high": 242,
+    "paired_per100": 2.1744,
+    "block_interval": [
+      1.5127,
+      2.8186
+    ]
+  },
+  {
+    "seed": 5,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3162,
+    "delta": 93,
+    "low": 88,
+    "high": 101,
+    "paired_per100": 0.9675,
+    "block_interval": [
+      0.5932,
+      1.3325
+    ]
+  },
+  {
+    "seed": 6,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3046,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 6,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 469,
+    "low": 332,
+    "high": 588,
+    "paired_per100": 4.8793,
+    "block_interval": [
+      2.2164,
+      7.4879
+    ]
+  },
+  {
+    "seed": 6,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3275,
+    "delta": 229,
+    "low": 193,
+    "high": 262,
+    "paired_per100": 2.3824,
+    "block_interval": [
+      1.6974,
+      3.091
+    ]
+  },
+  {
+    "seed": 6,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3145,
+    "delta": 99,
+    "low": 94,
+    "high": 106,
+    "paired_per100": 1.03,
+    "block_interval": [
+      0.6797,
+      1.3713
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3059,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 456,
+    "low": 337,
+    "high": 575,
+    "paired_per100": 4.7441,
+    "block_interval": [
+      2.1243,
+      7.3923
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3285,
+    "delta": 226,
+    "low": 199,
+    "high": 259,
+    "paired_per100": 2.3512,
+    "block_interval": [
+      1.5943,
+      3.1764
+    ]
+  },
+  {
+    "seed": 7,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3150,
+    "delta": 91,
+    "low": 86,
+    "high": 98,
+    "paired_per100": 0.9467,
+    "block_interval": [
+      0.5923,
+      1.2939
+    ]
+  },
+  {
+    "seed": 8,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3059,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 8,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 456,
+    "low": 335,
+    "high": 568,
+    "paired_per100": 4.7441,
+    "block_interval": [
+      2.3834,
+      7.0516
+    ]
+  },
+  {
+    "seed": 8,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3289,
+    "delta": 230,
+    "low": 200,
+    "high": 260,
+    "paired_per100": 2.3928,
+    "block_interval": [
+      1.6941,
+      3.0805
+    ]
+  },
+  {
+    "seed": 8,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3157,
+    "delta": 98,
+    "low": 93,
+    "high": 105,
+    "paired_per100": 1.0196,
+    "block_interval": [
+      0.6414,
+      1.4023
+    ]
+  },
+  {
+    "seed": 9,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3066,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 9,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 449,
+    "low": 321,
+    "high": 566,
+    "paired_per100": 4.6712,
+    "block_interval": [
+      2.2344,
+      7.0726
+    ]
+  },
+  {
+    "seed": 9,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "MCO",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3304,
+    "delta": 238,
+    "low": 199,
+    "high": 286,
+    "paired_per100": 2.4761,
+    "block_interval": [
+      1.5818,
+      3.3222
+    ]
+  },
+  {
+    "seed": 9,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3163,
+    "delta": 97,
+    "low": 93,
+    "high": 105,
+    "paired_per100": 1.0092,
+    "block_interval": [
+      0.6285,
+      1.3863
+    ]
+  },
+  {
+    "seed": 10,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3077,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 10,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 438,
+    "low": 317,
+    "high": 559,
+    "paired_per100": 4.5568,
+    "block_interval": [
+      1.9261,
+      7.2241
+    ]
+  },
+  {
+    "seed": 10,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3304,
+    "delta": 227,
+    "low": 198,
+    "high": 260,
+    "paired_per100": 2.3616,
+    "block_interval": [
+      1.6341,
+      3.1273
+    ]
+  },
+  {
+    "seed": 10,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3172,
+    "delta": 95,
+    "low": 91,
+    "high": 103,
+    "paired_per100": 0.9883,
+    "block_interval": [
+      0.6379,
+      1.334
+    ]
+  },
+  {
+    "seed": 11,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3073,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 11,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 442,
+    "low": 308,
+    "high": 556,
+    "paired_per100": 4.5984,
+    "block_interval": [
+      2.1813,
+      7.0683
+    ]
+  },
+  {
+    "seed": 11,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3300,
+    "delta": 227,
+    "low": 194,
+    "high": 257,
+    "paired_per100": 2.3616,
+    "block_interval": [
+      1.666,
+      3.0871
+    ]
+  },
+  {
+    "seed": 11,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3175,
+    "delta": 102,
+    "low": 97,
+    "high": 109,
+    "paired_per100": 1.0612,
+    "block_interval": [
+      0.7185,
+      1.4054
+    ]
+  },
+  {
+    "seed": 12,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3058,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 12,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 457,
+    "low": 337,
+    "high": 569,
+    "paired_per100": 4.7545,
+    "block_interval": [
+      2.5055,
+      6.9545
+    ]
+  },
+  {
+    "seed": 12,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3284,
+    "delta": 226,
+    "low": 194,
+    "high": 253,
+    "paired_per100": 2.3512,
+    "block_interval": [
+      1.6571,
+      3.0379
+    ]
+  },
+  {
+    "seed": 12,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3150,
+    "delta": 92,
+    "low": 85,
+    "high": 99,
+    "paired_per100": 0.9571,
+    "block_interval": [
+      0.5864,
+      1.3195
+    ]
+  },
+  {
+    "seed": 13,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3107,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 13,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 408,
+    "low": 275,
+    "high": 522,
+    "paired_per100": 4.2447,
+    "block_interval": [
+      1.6081,
+      6.8137
+    ]
+  },
+  {
+    "seed": 13,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3319,
+    "delta": 212,
+    "low": 179,
+    "high": 244,
+    "paired_per100": 2.2056,
+    "block_interval": [
+      1.4556,
+      2.9479
+    ]
+  },
+  {
+    "seed": 13,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3203,
+    "delta": 96,
+    "low": 91,
+    "high": 103,
+    "paired_per100": 0.9988,
+    "block_interval": [
+      0.6604,
+      1.332
+    ]
+  },
+  {
+    "seed": 14,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3099,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 14,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 416,
+    "low": 279,
+    "high": 533,
+    "paired_per100": 4.3279,
+    "block_interval": [
+      1.7067,
+      6.9127
+    ]
+  },
+  {
+    "seed": 14,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3319,
+    "delta": 220,
+    "low": 187,
+    "high": 253,
+    "paired_per100": 2.2888,
+    "block_interval": [
+      1.503,
+      3.085
+    ]
+  },
+  {
+    "seed": 14,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3186,
+    "delta": 87,
+    "low": 82,
+    "high": 95,
+    "paired_per100": 0.9051,
+    "block_interval": [
+      0.5258,
+      1.2726
+    ]
+  },
+  {
+    "seed": 15,
+    "policy": "baseline",
+    "switches": [],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3081,
+    "delta": 0,
+    "low": 0,
+    "high": 0,
+    "paired_per100": 0.0,
+    "block_interval": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "seed": 15,
+    "policy": "candidate",
+    "switches": [
+      "ATL",
+      "DEN",
+      "DFW",
+      "JFK",
+      "LAX",
+      "MCO",
+      "ORD",
+      "SEA",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3515,
+    "delta": 434,
+    "low": 309,
+    "high": 554,
+    "paired_per100": 4.5152,
+    "block_interval": [
+      1.9182,
+      7.0905
+    ]
+  },
+  {
+    "seed": 15,
+    "policy": "past_gain",
+    "switches": [
+      "DEN",
+      "JFK",
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3296,
+    "delta": 215,
+    "low": 186,
+    "high": 247,
+    "paired_per100": 2.2368,
+    "block_interval": [
+      1.5362,
+      2.9547
+    ]
+  },
+  {
+    "seed": 15,
+    "policy": "two_blocks",
+    "switches": [
+      "SFO"
+    ],
+    "departures": 96563,
+    "slots": 9612,
+    "verified_hits": 3175,
+    "delta": 94,
+    "low": 89,
+    "high": 101,
+    "paired_per100": 0.9779,
+    "block_interval": [
+      0.6067,
+      1.3414
+    ]
+  }
+]
